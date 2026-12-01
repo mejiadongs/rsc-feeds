@@ -3,7 +3,21 @@
 <title>RSC - Physical Chemistry Chemical Physics</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/cp</link>
 <description>RSC - Physical Chemistry Chemical Physics (via Crossref)</description>
-<lastBuildDate>Mon, 30 Nov 2026 08:40:32 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 02:31:59 +0000</lastBuildDate>
+<item>
+<title>XC100: A Wavefunction-Derived Exchange-Correlation Energy Dataset for Atomic and Molecular Species</title>
+<link>https://doi.org/10.1039/d6cp03822k</link>
+<guid isPermaLink="false">10.1039/d6cp03822k</guid>
+<pubDate>Mon, 30 Nov 2026 13:43:13 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Vaibhav Khanna, Paul Zimmerman</p><p>A workflow is introduced for constructing accurate, wavefunction-derived Kohn-Sham (KS) exchange-correlation (XC) energies across atomic and molecular species. Correlated total energies and densities are obtained from configuration interaction wavefunctions in...</p><p>DOI: 10.1039/d6cp03822k</p>]]></description>
+</item>
+<item>
+<title>From Cluster Formation to CO2 Electroreduction: Thermodynamic Insights into Oxide Clusters</title>
+<link>https://doi.org/10.1039/d6cp03813a</link>
+<guid isPermaLink="false">10.1039/d6cp03813a</guid>
+<pubDate>Mon, 30 Nov 2026 11:43:04 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Yimeng Sun, Tao Lin, Meixu Lu, Shitong Nie, Davoud Dastan, Li-Xiang Li, Baigang An, Yaqiong Su</p><p>Electrochemical CO 2 reduction (CO 2 RR) provides a sustainable pathway for mitigating atmospheric CO 2 emissions and realizing carbon recycling powered by renewable electricity. In computational investigations of supported...</p><p>DOI: 10.1039/d6cp03813a</p>]]></description>
+</item>
 <item>
 <title>Tunable anisotropic borophene-based metasurface absorber for optical telecommunication band</title>
 <link>https://doi.org/10.1039/d6cp02267g</link>
@@ -264,11 +278,11 @@
 <description><![CDATA[<p><b>Authors:</b> Biao Jiang, Ling Qin, Tong Guo, Tongfang Wang, Chao Wang, Yongming Tu, Gabriel Sas</p><p>Geopolymer materials exhibit low carbon emissions, high-temperature resistance, and corrosion resistance, but their intrinsic hydrophilicity and pore-related defects limit long-term durability. Polydimethylsiloxane (PDMS) can effectively enhance surface hydrophobicity, yet insufficient...</p><p>DOI: 10.1039/d6cp03968e</p>]]></description>
 </item>
 <item>
-<title>Infrared Spectroscopic Insights into the Molecular Basis of High-Pressure Inactivation in Aspergillus niger</title>
+<title>Infrared spectroscopic insights into the molecular basis of high-pressure inactivation in Aspergillus niger</title>
 <link>https://doi.org/10.1039/d6cp03472a</link>
 <guid isPermaLink="false">10.1039/d6cp03472a</guid>
 <pubDate>Tue, 24 Nov 2026 07:43:17 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Wei-Chiang Shen, Yao-En Chang, Yu-An Chen, Cheng-Ping Hsu, Hai-Chou Chang, Pi-Tai Chou</p><p>High-pressure processing has been widely adopted in the food industry to inactivate microorganisms. However, the molecular mechanisms underlying pressure-induced microbial inactivation remain poorly understood. Here, we report the first application...</p><p>DOI: 10.1039/d6cp03472a</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Wei-Chiang Shen, Yao-En Chang, Yu-An Chen, Cheng-Ping Hsu, Hai-Chou Chang, Pi-Tai Chou</p><p>High-pressure treatment disrupts the ordered packing of lipids in A. niger and promotes intermolecular β-sheet formation and dihedral-angle adjustments in proteins.</p><p>DOI: 10.1039/d6cp03472a</p>]]></description>
 </item>
 <item>
 <title>Layer-Selective Valley-Spin Coupling Controlled by Sliding Ferroelectricity in Bilayer Janus CeClBr</title>
@@ -313,11 +327,11 @@
 <description><![CDATA[<p><b>Authors:</b> Hsuan-Yi Lin, Shiang-Tai Lin</p><p>Amphiphilic molecules can promote clathrate hydrate formation, yet how their molecular structure modifies the hydrate–liquid interface to accelerate nucleation remains poorly understood. Here, molecular dynamics simulations are conducted to investigate...</p><p>DOI: 10.1039/d6cp03418g</p>]]></description>
 </item>
 <item>
-<title>Surface Work Function Tuning in Out-of-Plane Polarized Two-Dimensional Ferroelectric α-In2Se3</title>
+<title>Surface work function tuning in out-of-plane polarized two-dimensional ferroelectric α-In 2 Se 3</title>
 <link>https://doi.org/10.1039/d6cp03020c</link>
 <guid isPermaLink="false">10.1039/d6cp03020c</guid>
 <pubDate>Mon, 23 Nov 2026 14:23:27 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jiaqing Yu, Chun-sheng Liu, Shaohui Yu, Xiaohong Zheng, Weiyang Wang, Hua Hao</p><p>α-In2Se3, as a two-dimensional ferroelectric material with robust out-of-plane polarization, holds great promise for nonvolatile memory, tunnel junctions, and gas sensing devices. The work function of its surface plays a...</p><p>DOI: 10.1039/d6cp03020c</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Jiaqing Yu, Chun-Sheng Liu, Shaohui Yu, Xiaohong Zheng, Weiyang Wang, Hua Hao</p><p>Surface adsorption coupled with ferroelectric polarization reversal effectively tunes the work function of α-In 2 Se 3 . Metal adsorbates induce interfacial metallization, while polar HF molecules enable orientation-controlled work-function engineering.</p><p>DOI: 10.1039/d6cp03020c</p>]]></description>
 </item>
 <item>
 <title>Topological Fermi states in SiC nanoslabs driven by surface magnetism</title>
@@ -327,11 +341,11 @@
 <description><![CDATA[<p><b>Authors:</b> Dinesh Thapa, Yulun Han, Dmitri Kilin, Sakineh Chabi, Sergei Tretiak, Svetlana Kilina</p><p>Low-dimensional materials, particularly nanoscale slabs, have emerged as promising candidates for the next-generation semiconductors, energy-conversion devices, thermal management, and integrated quantum-photonic platforms. Computational modeling provides a powerful approach to understanding...</p><p>DOI: 10.1039/d6cp04222h</p>]]></description>
 </item>
 <item>
-<title>Field-Programmable Skyrmions in Carrier-Doped Chiral Antiferromagnet</title>
+<title>Field-programmable skyrmions in a carrier-doped chiral antiferromagnet</title>
 <link>https://doi.org/10.1039/d6cp02005d</link>
 <guid isPermaLink="false">10.1039/d6cp02005d</guid>
 <pubDate>Mon, 23 Nov 2026 14:03:36 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Liyenda Gogoi, P. Deb</p><p>Realization of controllable reconfigurable skyrmions in monolayer limit is a challenging endeavor, as it essentially requires reversible changes to intrinsic magnetic properties to favor skyrmion nucleation. Here, in this article,...</p><p>DOI: 10.1039/d6cp02005d</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Liyenda Gogoi, Pritam Deb</p><p>Hole-doping-induced nucleation of skyrmions in a chiral antiferromagnet with magnetic-field-driven reversible reconfigurability.</p><p>DOI: 10.1039/d6cp02005d</p>]]></description>
 </item>
 <item>
 <title>Engineering Heterotypic Biomolecular Condensates with Synthetic Peptides for Controlled Spatial Organization and Liquid-like Nature</title>
@@ -341,11 +355,11 @@
 <description><![CDATA[<p><b>Authors:</b> Sudhriti Roy, Deepak Sharma, Milan Hazra</p><p>Sequence heterogeneity is a defining feature of cellular biomolecular condensates, yet how competing interaction motifs encode their thermodynamic stability, internal organization, and dynamics remains poorly understood. Here, we systematically tune...</p><p>DOI: 10.1039/d6cp03284b</p>]]></description>
 </item>
 <item>
-<title>Prediction of Solid-Liquid Equilibria under Nanoconfinement: A Model for Predicting Freezing Points of Pure Fluids and Eutectic Points of Mixtures</title>
+<title>Prediction of solid–liquid equilibria under nanoconfinement: a model for predicting freezing points of pure fluids and eutectic points of mixtures</title>
 <link>https://doi.org/10.1039/d6cp03376h</link>
 <guid isPermaLink="false">10.1039/d6cp03376h</guid>
 <pubDate>Mon, 23 Nov 2026 13:42:57 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Aliakbar akbar Roosta, Hamid R Godini</p><p>A thermodynamic framework was developed to predict solid-liquid equilibria under nanoconfinement for both pure fluids and eutectic mixtures. The model relates the chemical potentials of the confined liquid and solid...</p><p>DOI: 10.1039/d6cp03376h</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Aliakbar Roosta, Hamid Reza Godini</p><p>A thermodynamic framework was developed to predict solid–liquid equilibria under nanoconfinement for both pure fluids and eutectic mixtures.</p><p>DOI: 10.1039/d6cp03376h</p>]]></description>
 </item>
 <item>
 <title>Wide-concentration HCl corrosion inhibition of carbon steel by a triazine compound with protonation-induced efficiency decline revealed by experiments and molecular dynamics</title>
@@ -429,7 +443,7 @@
 <link>https://doi.org/10.1039/d6cp02740g</link>
 <guid isPermaLink="false">10.1039/d6cp02740g</guid>
 <pubDate>Thu, 19 Nov 2026 13:43:26 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Ramandeep Kaur, Shaina Dhamija, Garima Bhutani, Amit Kumar, Arijit Kumar De</p><p>Vibrational wavepacket dynamics in the ground (X0_g^+) and excited (B0_u^+) electronic states of iodine (in carbon tetrachloride) under impulsive-pump/broadband-probe excitation are revisited. A method for accurate chirp correction, necessary to...</p><p>DOI: 10.1039/d6cp02740g</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Ramandeep Kaur, Shaina Dhamija, Garima Bhutani, Amit Kumar, Arijit K. De</p><p>Impulsive stimulated Raman spectroscopy quantifies state-specific vibronic coupling, while wavelet analysis reveals vibrational coherence transfer between electronic states via nonadiabatic coupling in molecular iodine.</p><p>DOI: 10.1039/d6cp02740g</p>]]></description>
 </item>
 <item>
 <title>Sparse dynamic and dense immobile states of Li-ions in graphite staging as seen by 7 Li NMR relaxation</title>
@@ -626,96 +640,5 @@
 <guid isPermaLink="false">10.1039/d6cp03404g</guid>
 <pubDate>Tue, 17 Nov 2026 07:53:27 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Fenglei Guo, Haoyi Yang, Jiusheng Li</p><p>We design a terahertz metasurface based on the electric dipole–toroidal dipole (ED–TD) coupling mechanism.</p><p>DOI: 10.1039/d6cp03404g</p>]]></description>
-</item>
-<item>
-<title>Linking Length to Strength: A Molecular Dynamics Perspective on the Mechanical and Barrier Properties of Polydisperse Polyethylene Systems for Hydrogen Storage</title>
-<link>https://doi.org/10.1039/d6cp01332e</link>
-<guid isPermaLink="false">10.1039/d6cp01332e</guid>
-<pubDate>Mon, 16 Nov 2026 17:43:27 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Candice Divine-Ayela, Matteo Salvalaglio, Alberto Striolo</p><p>The use of polyethylene (PE) as an effective liner for hydrogen (H2) storage necessitates a deeper understanding of how polymer chain length and polydispersity affect mechanical properties and barrier performance....</p><p>DOI: 10.1039/d6cp01332e</p>]]></description>
-</item>
-<item>
-<title>Reparameterization of AMOEBA09 force field for monohydroxy alcohols yields accurate temperature trends in dielectric spectra</title>
-<link>https://doi.org/10.1039/d6cp03461f</link>
-<guid isPermaLink="false">10.1039/d6cp03461f</guid>
-<pubDate>Mon, 16 Nov 2026 15:29:54 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Rebecca A. Bone, Kathleen Schwarz</p><p>We developed a strategy to reparameterize a force field using dielectric and physical properties. We used this approach to investigate temperature trends in physical and dielectric properties of alcohols.</p><p>DOI: 10.1039/d6cp03461f</p>]]></description>
-</item>
-<item>
-<title>Rotational-state-controlled dissociative ionization dynamics in CF 2 I 2</title>
-<link>https://doi.org/10.1039/d6cp03078e</link>
-<guid isPermaLink="false">10.1039/d6cp03078e</guid>
-<pubDate>Mon, 16 Nov 2026 15:09:54 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Nidin Vadassery, Ivo S. Vinklárek, Sebastian Trippel, Jochen Küpper</p><p>Branching ratios for the CF 2 I 2 ion channels as a function of the relative position in the molecular beam.</p><p>DOI: 10.1039/d6cp03078e</p>]]></description>
-</item>
-<item>
-<title>Anomalous high-pressure phase transition from sp 3 to sp 2 hybridization in carbon materials</title>
-<link>https://doi.org/10.1039/d6cp03177c</link>
-<guid isPermaLink="false">10.1039/d6cp03177c</guid>
-<pubDate>Mon, 16 Nov 2026 15:06:31 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Huatao Yang, Xuechun Xu, Yin Li, Yingxiang Cai</p><p>Anomalous high-pressure phase transition of carbon materials from 4-fold to 3-fold coordination.</p><p>DOI: 10.1039/d6cp03177c</p>]]></description>
-</item>
-<item>
-<title>Unraveling ultrafast exciton dynamics underlying charge-transfer doping induced photoluminescence enhancement in monolayer MoS 2</title>
-<link>https://doi.org/10.1039/d6cp02346k</link>
-<guid isPermaLink="false">10.1039/d6cp02346k</guid>
-<pubDate>Mon, 16 Nov 2026 15:03:36 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Yu-Xi Shen, Li Dong, Shun-Qiang Chang, Kai Wang, Ping Wang, Yao Zhang, Yang Zhang, Zhen-Chao Dong</p><p>The photoluminescence enhancement in p-type doped MoS 2 under high excitations is found to be driven primarily by an increased radiative quantum efficiency, originating from an enhanced exciton oscillator strength.</p><p>DOI: 10.1039/d6cp02346k</p>]]></description>
-</item>
-<item>
-<title>Ordered Stone–Wales defects on grazynes: a computational study</title>
-<link>https://doi.org/10.1039/d6cp03478k</link>
-<guid isPermaLink="false">10.1039/d6cp03478k</guid>
-<pubDate>Mon, 16 Nov 2026 15:03:07 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Cong Wang, Adrià Calzada, Francesc Viñes, Pablo Gamallo</p><p>Fully acetylene-saturated [ n ],[1]-grazynes act as transition states, promoting ring rearrangements into 5–7 or 7–5 configurations (Stone–Wales defects) corresponding to energetically stable minima.</p><p>DOI: 10.1039/d6cp03478k</p>]]></description>
-</item>
-<item>
-<title>A theoretical study on the adsorption and separation performance of SF 6 /N 2 via linkage-type modulation of m -TetPB-COF frameworks</title>
-<link>https://doi.org/10.1039/d6cp03370a</link>
-<guid isPermaLink="false">10.1039/d6cp03370a</guid>
-<pubDate>Mon, 16 Nov 2026 13:57:02 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Rui Zhao, Shumin Chen, Jitao Chen, Kunqi Gao, Jingwei Zheng, Longqiang Xiao, Linxi Hou</p><p>The linkage type of covalent organic frameworks (COFs) is a key factor in modulating their structure and gas separation performance.</p><p>DOI: 10.1039/d6cp03370a</p>]]></description>
-</item>
-<item>
-<title>Inverse theoretical spectroscopy via Monte Carlo sampling: from spectra to ensembles of molecular conformations</title>
-<link>https://doi.org/10.1039/d6cp02481e</link>
-<guid isPermaLink="false">10.1039/d6cp02481e</guid>
-<pubDate>Mon, 16 Nov 2026 12:08:28 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Erik Tsvetaev, Christoph R. Jacob</p><p>Which molecular structures are consistent with a given spectrum? Spectral Monte Carlo sampling provides an ensemble-based answer, mapping the space of spectroscopically indistinguishable structures.</p><p>DOI: 10.1039/d6cp02481e</p>]]></description>
-</item>
-<item>
-<title>Origin of the dependence of critical point on salt concentrations in NaCl solution: in situ Raman spectroscopic study</title>
-<link>https://doi.org/10.1039/d6cp03561b</link>
-<guid isPermaLink="false">10.1039/d6cp03561b</guid>
-<pubDate>Mon, 16 Nov 2026 09:03:22 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Yuzhen Liu, Qiang Sun</p><p>The addition of NaCl increases the critical point (CP) relative to that of pure water. This is due to the reinforcement of tetrahedral hydrogen bondings at high temperature and pressure, which is related to the association of Na + and Cl − ions.</p><p>DOI: 10.1039/d6cp03561b</p>]]></description>
-</item>
-<item>
-<title>Exploring perovskite nitrides LaWN 3 for oxygen evolution reaction: nitrogen engineering toward high activity and mechanistic insights</title>
-<link>https://doi.org/10.1039/d6cp03325c</link>
-<guid isPermaLink="false">10.1039/d6cp03325c</guid>
-<pubDate>Mon, 16 Nov 2026 07:23:40 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Zhenyun Lan, Cenfeng Fu, Rulong Zhou</p><p>Enhancing the oxygen evolution reaction activity of nitride perovskites through nitrogen engineering.</p><p>DOI: 10.1039/d6cp03325c</p>]]></description>
-</item>
-<item>
-<title>Channel- and time-resolved dynamics of the vinyl bromide cation via ultrafast strong field ionization–photofragmentation combined with velocity map imaging</title>
-<link>https://doi.org/10.1039/d6cp03147a</link>
-<guid isPermaLink="false">10.1039/d6cp03147a</guid>
-<pubDate>Mon, 16 Nov 2026 07:23:29 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Qi Chen, Yang Liu, Wei Yang, Hang Lv, Haifeng Xu</p><p>We employ strong field ionization–photofragmentation combined with velocity map imaging (SFI-PF-VMI) to study channel- and time-resolved dynamics of vinyl bromide (C 2 H 3 Br) cation under femtosecond laser fields.</p><p>DOI: 10.1039/d6cp03147a</p>]]></description>
-</item>
-<item>
-<title>Linker functionalization and pH tuning enhance solar-driven catalytic CO 2 reduction in MOF-5</title>
-<link>https://doi.org/10.1039/d6cp03674k</link>
-<guid isPermaLink="false">10.1039/d6cp03674k</guid>
-<pubDate>Mon, 16 Nov 2026 07:23:29 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Julia Santana-Andreo, Joshua Edzards, Surender Kumar, Caterina Cocchi</p><p>Our first-principles calculations show linker functionalization can narrow the MOF-5 band gap into the visible range, while pH tunes CO₂-reduction energetics, highlighting Sr- and Ba-based COOH frameworks as promising visible-light photocatalysts.</p><p>DOI: 10.1039/d6cp03674k</p>]]></description>
-</item>
-<item>
-<title>A First-Principles Quantum Modeling Strategy for Cost-Effective Green Energy Materials: Lead-Free AHf4Bi4O15 (A = Ca, Ba, Sr) Aurivillius Phases</title>
-<link>https://doi.org/10.1039/d6cp01578f</link>
-<guid isPermaLink="false">10.1039/d6cp01578f</guid>
-<pubDate>Mon, 16 Nov 2026 07:04:09 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> A. Alqahtani, Rajesh Haldhar, Zeesham Abbas, Samar S Almojadah, Amna Parveen, Safwat  A Mahmoud, Abdullah Almohammedi</p><p>Layered lead-free Aurivillius perovskites AHf4Bi4O15 (A= Ca, Sr, Ba) were systematically investigated by employing first-principles density functional theory to assess their structural, electronic, optical, thermodynamic, and thermoelectric properties. Precise ground-state...</p><p>DOI: 10.1039/d6cp01578f</p>]]></description>
 </item>
 </channel></rss>

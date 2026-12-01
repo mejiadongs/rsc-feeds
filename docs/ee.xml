@@ -3,7 +3,7 @@
 <title>RSC - Energy &amp; Environmental Science</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/ee</link>
 <description>RSC - Energy &amp; Environmental Science (via Crossref)</description>
-<lastBuildDate>Mon, 30 Nov 2026 08:40:07 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 02:31:47 +0000</lastBuildDate>
 <item>
 <title>Catalyst-ionomer co-assembly engineering enables uniform electrode architectures for durable anion-exchange membrane electrolysis</title>
 <link>https://doi.org/10.1039/d6ee04479d</link>
@@ -103,11 +103,11 @@
 <description><![CDATA[<p><b>Authors:</b> Nan Sun, Vahdet Özyahni, Gaosheng Huang, Dennis Barton, Benjamin Klingebiel, A Jalil, Inhee Park, Rüdiger-A. Eichel, Florian Hausen, Juergen Huepkes, Alexander Eberst, Christoph J Brabec, Thomas Kirchartz, Kaining Ding</p><p>Ultrathin transparent conductive oxide (TCO) interlayers offer a promising route to reduce parasitic absorption and improve photocurrent generation in monolithic perovskite-silicon tandem solar cells. However, their integration places magnetron sputtering...</p><p>DOI: 10.1039/d6ee06151f</p>]]></description>
 </item>
 <item>
-<title>Exploring Atom Economy in a Structured Rh-Ce-La Catalyst for Industrial-Pressure Ethanol Oxidative Steam Reforming</title>
+<title>Exploring atom economy in a structured Rh–Ce–La catalyst for industrial-pressure ethanol oxidative steam reforming</title>
 <link>https://doi.org/10.1039/d6ee06111g</link>
 <guid isPermaLink="false">10.1039/d6ee06111g</guid>
 <pubDate>Tue, 24 Nov 2026 07:43:23 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Xue Han, Tianxiang Li, Bo Li, Xiaoyang Liu, Shaohua Wang, Xiaochen Liu, Yuanfang Wu, Yanyan Fu, Jing Mi, Yafei Wang</p><p>Transportation decarbonization is characterized by international relevance, urgency, and limited available technical solutions. We report a catalyst for ethanol oxidative steam reforming, demonstrated in a fixed-bed reactor and proposed for...</p><p>DOI: 10.1039/d6ee06111g</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Xue Han, Tianxiang Li, Bo Li, Xiaoyang Liu, Shaohua Wang, Xiaochen Liu, Yuanfang Wu, Yanyan Fu, Jing Mi, Yafei Wang</p><p>An ultralow Rh loading of 750 ppm enables efficient bio-ethanol reforming, proposed for on-board H 2 production via Pd-membrane reactors to advance atom economy in industrial catalysis.</p><p>DOI: 10.1039/d6ee06111g</p>]]></description>
 </item>
 <item>
 <title>Beyond Bending: Application-driven durability targets for flexible photovoltaics</title>
@@ -117,11 +117,11 @@
 <description><![CDATA[<p><b>Authors:</b> Reece Henry, Abdullah Al Shafe, Brendan T. O'Connor</p><p>Flexible photovoltaic (FPV) cells offer a combination of low weight and flexibility that could enable solar power in applications poorly served by conventional photovoltaic technologies. However, the mechanical requirements associated...</p><p>DOI: 10.1039/d6ee05362a</p>]]></description>
 </item>
 <item>
-<title>Machine Learning and Symbolic Regression Enabled Process-Performance Prediction and Inverse Design for TOPCon Solar Cells</title>
+<title>Machine learning and symbolic regression enabled process–performance prediction and inverse design for TOPCon solar cells</title>
 <link>https://doi.org/10.1039/d6ee06674g</link>
 <guid isPermaLink="false">10.1039/d6ee06674g</guid>
 <pubDate>Fri, 20 Nov 2026 12:43:01 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Chenhui Zhang, Qianhong Gao, Zhenhai Yang, Changlei Wang, Kun Cao, Kaiyuan Zheng, Jiaxing Li, Guoyang Cao, Linling Qin, Xiaofeng Li, Yaohui Zhan</p><p>Tunnel oxide passivated contact (TOPCon) solar cells dominate crystalline silicon photovoltaics, yet linking production process parameters, doping–defect profiles and device performance remains challenging. We propose a process–profile–performance cross-scale design framework...</p><p>DOI: 10.1039/d6ee06674g</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Chenhui Zhang, Qianhong Gao, Zhenhai Yang, Changlei Wang, Kun Cao, Kaiyuan Zheng, Jiaxing Li, Guoyang Cao, Linling Qin, Xiaofeng Li, Yaohui Zhan</p><p>Two-stage machine learning and symbolic regression on a 10 159-sample TCAD dataset enable interpretable inverse design of n-TOPCon boron diffusion, achieving 27.0% PCE and transferable formulas.</p><p>DOI: 10.1039/d6ee06674g</p>]]></description>
 </item>
 <item>
 <title>A tri-phase fuel electrode enabling low-temperature co-firing of high-performance reversible protonic ceramic cells</title>
@@ -192,19 +192,5 @@
 <guid isPermaLink="false">10.1039/d6ee07369g</guid>
 <pubDate>Tue, 17 Nov 2026 08:03:57 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Ziyuan Lyu, Jian Wang, Dominik Stępień, Yixuan Guo, Chi-Cheung Su, Xinlin Li, Khalil Amine, Jinyu Chen, Maider Zarrabeitia, Stefano Passerini, Dominic Bresser</p><p>Cycle-resolved voltage clustering resolves lithium–metal evolution into four stages that reveal where cycle-life gains and losses arise.</p><p>DOI: 10.1039/d6ee07369g</p>]]></description>
-</item>
-<item>
-<title>Chemically modified hydrogels to improve geothermal reservoir performance by enabling flow control via size-shifting microspheres</title>
-<link>https://doi.org/10.1039/d6ee06493k</link>
-<guid isPermaLink="false">10.1039/d6ee06493k</guid>
-<pubDate>Mon, 16 Nov 2026 14:53:38 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Aaron M. Baxter, Danni Tang, Bryan H. Abdulaziz, Reeby J. Puthur, Patrick M. Fulton, Sarah Hormozi, Christopher C. Alabi, Ulrich B. Wiesner, Jefferson W. Tester, Adam J. Hawkins</p><p>Stimuli-responsive “active” tracers may reduce technical and financial risks in geothermal utilization by dynamically controlling subsurface fluid flow paths in-between injection and production wells.</p><p>DOI: 10.1039/d6ee06493k</p>]]></description>
-</item>
-<item>
-<title>Redissolution pathway governed solution-state and crystallization kinetics for scalable perovskite photovoltaics</title>
-<link>https://doi.org/10.1039/d6ee06440j</link>
-<guid isPermaLink="false">10.1039/d6ee06440j</guid>
-<pubDate>Mon, 16 Nov 2026 07:03:43 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Bowen Xue, Wenbo Peng, Bo Jiang, Xia Lei, Deng Wang, Shichu Peng, Ting Xue, Yanling Yang, Sijia Liu, Yulong Lv, Zheng Liang, Sixia Hu, Ziyue Liu, Peide Zhu, Xingzhu Wang, Baomin Xu</p><p>A pre-organized perovskite precursor solution (POPP) derived from microcrystal redissolution exhibits higher vapor pressure, weaker solvent coordination and larger clusters, enabling large-area blade coating to deliver a module with a PCE of 22.80%.</p><p>DOI: 10.1039/d6ee06440j</p>]]></description>
 </item>
 </channel></rss>
