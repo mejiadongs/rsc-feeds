@@ -3,7 +3,21 @@
 <title>RSC - Chemical Society Reviews</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/cs</link>
 <description>RSC - Chemical Society Reviews (via Crossref)</description>
-<lastBuildDate>Tue, 01 Dec 2026 02:32:04 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 03:00:13 +0000</lastBuildDate>
+<item>
+<title>n D/2D mixed heterostructures for advanced opto-electronic applications</title>
+<link>https://doi.org/10.1039/d4cs00252k</link>
+<guid isPermaLink="false">10.1039/d4cs00252k</guid>
+<pubDate>Tue, 01 Dec 2026 14:52:36 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Francesca Urban, Siyuan Li, Antonio Gaetano Ricciardulli, Paolo Samorì</p><p>n D/2D heterostructures integrate nanoscale materials to control charge transfer, band alignment, and light–matter interactions. This review highlights the fabrication, characterization and fundamental properties of emerging optoelectronic devices.</p><p>DOI: 10.1039/d4cs00252k</p>]]></description>
+</item>
+<item>
+<title>Metal–organic frameworks for adsorptive separation of C5/C6 alkane isomers</title>
+<link>https://doi.org/10.1039/d6cs00735j</link>
+<guid isPermaLink="false">10.1039/d6cs00735j</guid>
+<pubDate>Tue, 01 Dec 2026 09:59:36 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Adriano Henrique, Mohammad Wahiduzzaman, Alírio E. Rodrigues, Guillaume Maurin, José A. C. Silva, Christian Serre</p><p>This review surveys two decades of MOF-based adsorptive separation of C5/C6 alkane isomers. It highlights mechanisms driven by structure–property relations, tailored MOF design, process development, and challenges for future industrial application.</p><p>DOI: 10.1039/d6cs00735j</p>]]></description>
+</item>
 <item>
 <title>Inside front cover</title>
 <link>https://doi.org/10.1039/d6cs90095j</link>
@@ -143,19 +157,5 @@
 <guid isPermaLink="false">10.1039/d6cs00975a</guid>
 <pubDate>Wed, 18 Nov 2026 16:15:07 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Bartosz Godlewski, Olena Vakuliuk, Wojciech D. Petrykowski, Beata Koszarna, Krzysztof Górski, Mariusz Tasior, Yevgen M. Poronik, Krzysztof J. Kochanowski, Łukasz W. Ciszewski, Anna M. Grabarz, Denis Jacquemin, Daniel T. Gryko</p><p>Room temperature luminescent radicals stormed the literature in the last decade. Structure-properties relationship as well as synthetic and computational aspects are reviewed. Overview of applications is presented.</p><p>DOI: 10.1039/d6cs00975a</p>]]></description>
-</item>
-<item>
-<title>Radical addition approaches for 2m/2π-intermolecular reactions of alkenes and alkynes</title>
-<link>https://doi.org/10.1039/d6cs00676k</link>
-<guid isPermaLink="false">10.1039/d6cs00676k</guid>
-<pubDate>Tue, 17 Nov 2026 15:42:29 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Nikita S. Shlapakov, Andrey D. Kobelev, Valentine P. Ananikov</p><p>This review organizes radical intermolecular reactions of two π-components through the 2m/2π-synthon framework, highlighting the main strategies used to sort alkene and alkyne partners.</p><p>DOI: 10.1039/d6cs00676k</p>]]></description>
-</item>
-<item>
-<title>Contemporary synthetic tools for the total synthesis of natural products</title>
-<link>https://doi.org/10.1039/d5cs01517k</link>
-<guid isPermaLink="false">10.1039/d5cs01517k</guid>
-<pubDate>Tue, 17 Nov 2026 10:31:41 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Finlay Blackwell, Ben Harper, Himani Mistry, Ivan Zlatkov, Peilin Tian, Edward A. Anderson</p><p>This Tutorial Review discusses uses of modern synthetic tools in the total synthesis of natural products over the last five years, including photocatalysis, electrochemistry, biocatalysis, skeletal editing, flow chemistry and mechanochemistry.</p><p>DOI: 10.1039/d5cs01517k</p>]]></description>
 </item>
 </channel></rss>
