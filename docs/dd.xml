@@ -3,7 +3,14 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Wed, 02 Dec 2026 03:00:17 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 07:47:31 +0000</lastBuildDate>
+<item>
+<title>QMzyme: a Python package for automated and systematic QM-based enzyme modeling</title>
+<link>https://doi.org/10.1039/d6dd00327c</link>
+<guid isPermaLink="false">10.1039/d6dd00327c</guid>
+<pubDate>Wed, 02 Dec 2026 17:57:28 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Arkanil Roy, Young Woo Kim, Heidi Klem</p><p>QMzyme is a Python package that automates systematic generation of QM-based enzyme models, enabling rigorous evaluation of how model construction decisions affect computed outcomes while improving reproducibility and transparency.</p><p>DOI: 10.1039/d6dd00327c</p>]]></description>
+</item>
 <item>
 <title>Synthesis-constrained molecular design with direct optimization of reaction conditions</title>
 <link>https://doi.org/10.1039/d6dd00391e</link>
@@ -26,11 +33,11 @@
 <description><![CDATA[<p><b>Authors:</b> Jack Stephen Baker, Gaurav Saxena, Thi Ha Kyaw</p><p>Performing quantum simulations in the first-quantized formalism is an attractive resource-efficient alternative to second-quantized methods when using a large number $d$ of single-particle basis states. However, preparing initial states within...</p><p>DOI: 10.1039/d6dd00529b</p>]]></description>
 </item>
 <item>
-<title>Machine Learning-Guided Tuning of Coordination Environment in Tungsten Single-Atom Catalysts for Enhanced Polysulfide Conversion in Li-S Batteries</title>
+<title>Machine learning-guided tuning of coordination environment in tungsten single-atom catalysts for enhanced polysulfide conversion in Li–S batteries</title>
 <link>https://doi.org/10.1039/d6dd00509h</link>
 <guid isPermaLink="false">10.1039/d6dd00509h</guid>
 <pubDate>Fri, 27 Nov 2026 12:02:46 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Wenwu Zhang, Hailin Gong, Zijun Yang, Yan Dong, Jiayi Qin, Zelin Chen, Yang Wang, Haozhi Wang, Yida Deng</p><p>DFT calculations and machine learning were combined to study coordination effects in tungsten single-atom catalysts. By screening 81 WXαYβ structures, BPBP was identified with the lowest polysulfide conversion barrier. A...</p><p>DOI: 10.1039/d6dd00509h</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Wenwu Zhang, Hailin Gong, Zijun Yang, Yan Dong, Jiayi Qin, Zelin Chen, Yang Wang, Haozhi Wang, Yida Deng</p><p>A SISSO-derived descriptor links local coordination with activity, offering guidance for designing efficient Li–S battery cathode catalysts.</p><p>DOI: 10.1039/d6dd00509h</p>]]></description>
 </item>
 <item>
 <title>Fragment-Constrained Ionic Liquid Screening with a Compositional Gaussian Process Surrogate and an Uncertainty-Aware Multi-Objective Acquisition Function</title>
@@ -129,12 +136,5 @@
 <guid isPermaLink="false">10.1039/d6dd00225k</guid>
 <pubDate>Thu, 19 Nov 2026 00:03:55 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Mitchell Baumer, Liliana C. Gallegos, Dylan M. Anstine, Andrew Kubaney, Jose Emilio A. Regio, Olexandr Isayev, Stefan Bernhard, Gabe Gomes</p><p>A 3D-printed, camera-based reactor reads pH-indicator color changes to measure second-order rate constants in parallel. The 363 amide-coupling rate constants, validated by 19 F NMR, train a two-stage model that predicts reactivity and rate constant.</p><p>DOI: 10.1039/d6dd00225k</p>]]></description>
-</item>
-<item>
-<title>Pocket-based 3D molecular generation: binding-environment representations and pocket adaptability</title>
-<link>https://doi.org/10.1039/d6dd00558f</link>
-<guid isPermaLink="false">10.1039/d6dd00558f</guid>
-<pubDate>Wed, 18 Nov 2026 02:43:43 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Rong Qian, Tingfei Zhu, Jiacai Yi, Woruo Chen, Lei Wang, Yanjing Duan, Ling Zhang, Jin Liu, Aiping Lyu, Dongsheng Cao, Bo Huang</p><p>Richer pocket representations and receptor adaptation require evaluation beyond docking scores. Matched baselines and claim-specific tests should assess interaction recovery, pocket fit and conformational plausibility.</p><p>DOI: 10.1039/d6dd00558f</p>]]></description>
 </item>
 </channel></rss>
