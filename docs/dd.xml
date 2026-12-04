@@ -3,7 +3,28 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Thu, 03 Dec 2026 07:47:31 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 08:02:09 +0000</lastBuildDate>
+<item>
+<title>Strongly correlated chemical test systems for quantum algorithms</title>
+<link>https://doi.org/10.1039/d6dd00873a</link>
+<guid isPermaLink="false">10.1039/d6dd00873a</guid>
+<pubDate>Thu, 03 Dec 2026 21:43:25 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Srivathsan Poyyapakkam Sundar, Vibin Abraham, Bo Peng, Ayush Asthana</p><p>Progress in quantum algorithms for quantum chemistry requires not only algorithmic advances, but also the identification of chemically meaningful problems whose correlation structures provide controlled tests of quantum algorithms. Here,...</p><p>DOI: 10.1039/d6dd00873a</p>]]></description>
+</item>
+<item>
+<title>A traceable agentic framework for chemistry research query and analysis with ThermoML database</title>
+<link>https://doi.org/10.1039/d6dd00753h</link>
+<guid isPermaLink="false">10.1039/d6dd00753h</guid>
+<pubDate>Thu, 03 Dec 2026 16:22:59 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Yunkai Sun, Adwaith Ravichandran, Hassan Harb, Rajeev Surendran Assary, Brian J Ingram, Zhenzhen Yang</p><p>Reliable use of thermophysical databases in exploratory chemistry requires resolving heterogeneous identifiers, reconciling experimental conditions, and preserving numerical provenance across large, nested records. We present a hierarchical large language model...</p><p>DOI: 10.1039/d6dd00753h</p>]]></description>
+</item>
+<item>
+<title>Functional groups as chemical information in digital organic synthesis</title>
+<link>https://doi.org/10.1039/d6dd00792a</link>
+<guid isPermaLink="false">10.1039/d6dd00792a</guid>
+<pubDate>Thu, 03 Dec 2026 15:31:07 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Miguel Alberto Flores-Ortiz, Andrés Aguilar-Granda</p><p>Functional groups provide a chemically meaningful link between molecular structure and reactivity.</p><p>DOI: 10.1039/d6dd00792a</p>]]></description>
+</item>
 <item>
 <title>QMzyme: a Python package for automated and systematic QM-based enzyme modeling</title>
 <link>https://doi.org/10.1039/d6dd00327c</link>
@@ -75,11 +96,11 @@
 <description><![CDATA[<p><b>Authors:</b> Matteo Orlandi, Vinicius Firmino Firmino dos Santos, Henrique Cesar, Marco Pagliai, Thereza A. Soares, Michele Cascella</p><p>Driven by advanced high-performance computing architectures and GPU acceleration, classical molecular dynamics simulations are steadily breaking their boundaries in both time and size domains. However, their predictive fidelity remains anchored...</p><p>DOI: 10.1039/d6dd00485g</p>]]></description>
 </item>
 <item>
-<title>NAffinity: A Nucleic Acid–Ligand Binding Affinity Classifier</title>
+<title>NAffinity: a nucleic acid–ligand binding affinity classifier</title>
 <link>https://doi.org/10.1039/d6dd00214e</link>
 <guid isPermaLink="false">10.1039/d6dd00214e</guid>
 <pubDate>Wed, 25 Nov 2026 16:40:41 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jason Andrew Andrew Amburn, Mood Mohan, Jerry M Parks, Jeremy C Smith</p><p>Nucleic acids are now recognized as critical therapeutic targets, yet tools for predicting the binding affinity of ligands to RNA and DNA remain limited in accuracy. Here, we introduce NAffinity,...</p><p>DOI: 10.1039/d6dd00214e</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Jason Andrew Amburn, Mood Mohan, Jerry M. Parks, Jeremy C. Smith</p><p>NAffinity uses machine learning and 3D structures to distinguish strong from weak binding in RNA-ligand and DNA-ligand complexes. It achieved 81.2% accuracy on 117 held-out test complexes.</p><p>DOI: 10.1039/d6dd00214e</p>]]></description>
 </item>
 <item>
 <title>A general deep learning processing scheme for high-fidelity enhancement of Raman spectra</title>
@@ -89,11 +110,11 @@
 <description><![CDATA[<p><b>Authors:</b> Ze-Heng Xia, yuanyuan Niu, Jinchang Xu, Zhenyou Wang, Guangyou Fang</p><p>Raman spectroscopy, as a pivotal molecular analysis tool, has a wide range of applications in multiple fields. The surge in Raman data generated during the experimental processes makes the automated...</p><p>DOI: 10.1039/d6dd00181e</p>]]></description>
 </item>
 <item>
-<title>Multi-Objective Inverse Design of High-Performance Polymers via Contrastive-Pretrained Graph Attention Networks and NSGA-II</title>
+<title>Multi-objective inverse design of high-performance polymers via contrastive-pretrained graph attention networks and NSGA-II</title>
 <link>https://doi.org/10.1039/d6dd00106h</link>
 <guid isPermaLink="false">10.1039/d6dd00106h</guid>
 <pubDate>Tue, 24 Nov 2026 15:22:08 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Qinyu Ma, Zelin Wu, Yuhao Zhou, Junpo He, Jianfeng Li</p><p>The simultaneous optimization of low dielectric constant (k) and high glass transition temperature (Tg) remains a fundamental challenge in the design of high-performance polymer materials for advanced electronic applications, as...</p><p>DOI: 10.1039/d6dd00106h</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Qinyu Ma, Zelin Wu, Yuhao Zhou, Junpo He, Jianfeng Li</p><p>Contrastive-pretrained GATs coupled with NSGA-II enable interpretable, data-efficient multi-objective inverse design of polymer materials for advanced electronic applications.</p><p>DOI: 10.1039/d6dd00106h</p>]]></description>
 </item>
 <item>
 <title>AEGISS: Atomic Orbital and Entropy-Guided Inference for Active Space Selection in Quantum Chemistry</title>
@@ -122,19 +143,5 @@
 <guid isPermaLink="false">10.1039/d6dd00383d</guid>
 <pubDate>Fri, 20 Nov 2026 04:03:27 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Lida Wang, Donghui Long</p><p>PoCo learns polymer representations from chemically equivalent SMILES through contrastive learning. The compact model rivals state-of-the-art predictors while revealing chemically meaningful substructures for fragment-level interpretation.</p><p>DOI: 10.1039/d6dd00383d</p>]]></description>
-</item>
-<item>
-<title>PSE-RepairBench: a simulator-grounded benchmark for evaluating large language model-based setpoint correction in executable chemical process flowsheets</title>
-<link>https://doi.org/10.1039/d6dd00673f</link>
-<guid isPermaLink="false">10.1039/d6dd00673f</guid>
-<pubDate>Thu, 19 Nov 2026 10:25:01 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Wataru Takahara, Ryu Suganuma, Souta Miyamoto, Katsuaki Tanabe</p><p>Model rankings on general-purpose benchmarks did not carry over to chemical process repair, and most successful repairs differed from the reference answer, highlighting the value of simulator-verified evaluation.</p><p>DOI: 10.1039/d6dd00673f</p>]]></description>
-</item>
-<item>
-<title>Democratizing reaction kinetics through machine vision and learning</title>
-<link>https://doi.org/10.1039/d6dd00225k</link>
-<guid isPermaLink="false">10.1039/d6dd00225k</guid>
-<pubDate>Thu, 19 Nov 2026 00:03:55 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Mitchell Baumer, Liliana C. Gallegos, Dylan M. Anstine, Andrew Kubaney, Jose Emilio A. Regio, Olexandr Isayev, Stefan Bernhard, Gabe Gomes</p><p>A 3D-printed, camera-based reactor reads pH-indicator color changes to measure second-order rate constants in parallel. The 363 amide-coupling rate constants, validated by 19 F NMR, train a two-stage model that predicts reactivity and rate constant.</p><p>DOI: 10.1039/d6dd00225k</p>]]></description>
 </item>
 </channel></rss>

@@ -3,7 +3,14 @@
 <title>RSC - Materials Horizons</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/mh</link>
 <description>RSC - Materials Horizons (via Crossref)</description>
-<lastBuildDate>Thu, 03 Dec 2026 07:47:09 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 08:01:48 +0000</lastBuildDate>
+<item>
+<title>Electrochemical access to tough thermoplastics by multigram-scale macromolecular electrolysis</title>
+<link>https://doi.org/10.1039/d6mh01669c</link>
+<guid isPermaLink="false">10.1039/d6mh01669c</guid>
+<pubDate>Thu, 03 Dec 2026 13:31:31 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Graham C. Gilchrist, Joshua D. Marquez, Kyle P. Stiles-Ryan, Nikta Izadi, Sean R. Gitter, Rhys W. Hughes, Chase M. Hartquist, Brent S. Sumerlin, Austin M. Evans</p><p>Herein, we report a multigram-scale electrochemical post-polymerization modification strategy for generating poly(styrene- co -ethylene) from redox-active styrenic copolymer precursors.</p><p>DOI: 10.1039/d6mh01669c</p>]]></description>
+</item>
 <item>
 <title>Self-powered wearable electronics with flexible thermoelectrics: materials-interface-device co-design</title>
 <link>https://doi.org/10.1039/d6mh01558a</link>
@@ -138,11 +145,11 @@
 <description><![CDATA[<p><b>Authors:</b> Hongyun Liu, Feihe Ma, Wenyi Gui, Shijia Chen, Linqi Shi</p><p>Nanochaperone-mediated strategy for dynamic protection of protein conformation enables efficient degradation of PLA waste with high-purity l -lactic acid recovery for closed-loop plastic upcycling.</p><p>DOI: 10.1039/d6mh01570k</p>]]></description>
 </item>
 <item>
-<title>Dual-mode Tunable Gaussian Organic Electrochemical Transistors Enabling Gaussian Attention and Dendritic Computation</title>
+<title>Dual-mode tunable Gaussian organic electrochemical transistors enabling Gaussian attention and dendritic computation</title>
 <link>https://doi.org/10.1039/d6mh01113f</link>
 <guid isPermaLink="false">10.1039/d6mh01113f</guid>
 <pubDate>Thu, 26 Nov 2026 09:02:47 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Lichao Peng, Sai Jiang, Jiandong Yan, Jinrui Sun, Chaoran Wu, Xinyu Chen, Ziyan Zhang, Sheng Li, Qijing Wang, Huafei Guo, Jianhua Qiu, Yun Li</p><p>Gaussian functions are core computational primitives for probabilistic inference, attention, and dendritic integration in next-generation neuromorphic systems. However, hardware that can physically instantiate and quantitatively program Gaussian kernels in a...</p><p>DOI: 10.1039/d6mh01113f</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Lichao Peng, Sai Jiang, Jiandong Yan, Jinrui Sun, Chaoran Wu, Xingyu Chen, Ziyan Zhang, Sheng Li, Qijing Wang, Huafei Guo, Jianhua Qiu, Yun Li</p><p>Organic electrochemical transistors achieve tunable Gaussian functions through ionic dynamics, thereby enabling bioinspired and low-voltage neural computing.</p><p>DOI: 10.1039/d6mh01113f</p>]]></description>
 </item>
 <item>
 <title>Blue light-emitting photo-crosslinker enables high-resolution photolithographic patterning of polymer display</title>
@@ -332,19 +339,5 @@
 <guid isPermaLink="false">10.1039/d6mh02173e</guid>
 <pubDate>Fri, 20 Nov 2026 01:43:02 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Haiyang Li, Jing Zhou, Jiayu Li, Yujing Ruan, Yongyou Mo, Qingqing Liu, Wenxuan Li, Yina Zheng, Peng Xiao, Tipeng Zhao, Sui-Dong Wang, Nianqing Fu, Qifan Xue, Dongxiang Luo, Cuong Dang, Xueqing Xu, Baiquan Liu</p><p>For cadmium-free deep-blue quantum-dots, it is challenging to combine ultra-narrow spectra, efficient radiative recombination, and resistance to multicarrier losses.</p><p>DOI: 10.1039/d6mh02173e</p>]]></description>
-</item>
-<item>
-<title>Metal–organic frameworks: from materials design to integrated sensing systems</title>
-<link>https://doi.org/10.1039/d6mh02104b</link>
-<guid isPermaLink="false">10.1039/d6mh02104b</guid>
-<pubDate>Thu, 19 Nov 2026 14:02:57 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Ziying Yi, Zhonghui Chen, Pengfei Song, Liwei Han, Wanglin Zhang, Hongye Yuan</p><p>This review provides a unified perspective and a new roadmap for the development of robust, adaptive, and intelligent MOF-based gas-sensing systems.</p><p>DOI: 10.1039/d6mh02104b</p>]]></description>
-</item>
-<item>
-<title>Giant room-temperature multi-state electroresistance in layered nickelate heterostructures</title>
-<link>https://doi.org/10.1039/d6mh01655c</link>
-<guid isPermaLink="false">10.1039/d6mh01655c</guid>
-<pubDate>Thu, 19 Nov 2026 12:24:33 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jie Zou, Yanan Zhao, Ping Li, Lukang Wang, Yufei Yao, Guohua Dong, Yun Liang, Bin Peng, Jinghong Guo, Ming Liu</p><p>Layered nickelate/PMN–PT heterostructures show reversible room-temperature electroresistance modulation up to 296% across eight distinct resistance states, enabling VGG-integrated hardware encryption with 98.46% authorized recognition accuracy.</p><p>DOI: 10.1039/d6mh01655c</p>]]></description>
 </item>
 </channel></rss>
