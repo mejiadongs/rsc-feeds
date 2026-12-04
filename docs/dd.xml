@@ -3,7 +3,14 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Fri, 04 Dec 2026 08:02:09 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 20:58:35 +0000</lastBuildDate>
+<item>
+<title>Surrogate-Gated Generation and Foundation-Model Embeddings for Bayesian Materials Design</title>
+<link>https://doi.org/10.1039/d6dd00590j</link>
+<guid isPermaLink="false">10.1039/d6dd00590j</guid>
+<pubDate>Fri, 04 Dec 2026 14:03:01 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Sk Md Ahnaf Akif Alvi, Jan Janssen, Danny Perez, Douglas Allaire, Raymundo Arroyave</p><p>Closed-loop materials discovery iterates between proposing candidate structures and evaluating their properties, and property evaluation dominates the cost. In the generative variant, a learned prior proposes candidate crystals and a...</p><p>DOI: 10.1039/d6dd00590j</p>]]></description>
+</item>
 <item>
 <title>Strongly correlated chemical test systems for quantum algorithms</title>
 <link>https://doi.org/10.1039/d6dd00873a</link>
@@ -61,18 +68,18 @@
 <description><![CDATA[<p><b>Authors:</b> Wenwu Zhang, Hailin Gong, Zijun Yang, Yan Dong, Jiayi Qin, Zelin Chen, Yang Wang, Haozhi Wang, Yida Deng</p><p>A SISSO-derived descriptor links local coordination with activity, offering guidance for designing efficient Li–S battery cathode catalysts.</p><p>DOI: 10.1039/d6dd00509h</p>]]></description>
 </item>
 <item>
-<title>Fragment-Constrained Ionic Liquid Screening with a Compositional Gaussian Process Surrogate and an Uncertainty-Aware Multi-Objective Acquisition Function</title>
+<title>Fragment-constrained ionic liquid screening with a compositional Gaussian process surrogate and an uncertainty-aware multi-objective acquisition function</title>
 <link>https://doi.org/10.1039/d6dd00373g</link>
 <guid isPermaLink="false">10.1039/d6dd00373g</guid>
 <pubDate>Thu, 26 Nov 2026 15:22:51 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Zeting Wu, Haoyang Li, Shifa Zhong</p><p>Multi-objective screening of ionic liquids (ILs) for CO₂ capture combines two primary design objectives, absorption capacity and viscosity, with toxicity as a tertiary constraint, over a cation-anion combinatorial space too...</p><p>DOI: 10.1039/d6dd00373g</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Zeting Wu, Haoyang Li, Shifa Zhong</p><p>CF-BILD combines fragment-constrained ion-pair enumeration, compositional Gaussian-process uncertainty, feasibility-weighted multiobjective ranking and transparent stability triage for ionic-liquid screening.</p><p>DOI: 10.1039/d6dd00373g</p>]]></description>
 </item>
 <item>
 <title>Evidence guides relation-specific transfer of experimental knowledge in materials science</title>
 <link>https://doi.org/10.1039/d6dd00666c</link>
 <guid isPermaLink="false">10.1039/d6dd00666c</guid>
 <pubDate>Thu, 26 Nov 2026 14:50:46 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Sissi Feng, Ethan Han, Yang Bai</p><p>Experimental datasets may contain reusable knowledge, but relatedness alone does not reveal what remains valid in a new experimental program when context is incompletely recorded. We introduce a relation-specific framework...</p><p>DOI: 10.1039/d6dd00666c</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Sissi Feng, Yuchen Han, Yang Bai</p><p>A model trained on 22 lithium salts predicted the conductivity of an unseen salt within the temperature and concentration ranges of the source data. A few data points from the new system show whether such transfer can be trusted.</p><p>DOI: 10.1039/d6dd00666c</p>]]></description>
 </item>
 <item>
 <title>Formulator-pen: a modular dispensing mechanism and automated robotic platform for high-viscosity liquid handling in self-driving laboratories</title>
