@@ -3,7 +3,7 @@
 <title>RSC - Physical Chemistry Chemical Physics</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/cp</link>
 <description>RSC - Physical Chemistry Chemical Physics (via Crossref)</description>
-<lastBuildDate>Fri, 04 Dec 2026 20:58:29 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 08:00:37 +0000</lastBuildDate>
 <item>
 <title>Anode Chemisorption and Interfacial Charge Transfer: A Mechanistic Picture of HAT-CN as a Hole-Injection Layer in OLEDs</title>
 <link>https://doi.org/10.1039/d6cp03971e</link>
@@ -131,18 +131,18 @@
 <description><![CDATA[<p><b>Authors:</b> G. Tejaswini, Anjana E Sudheer, Amrendra Kumar, Muthu Vallinayagam, Pavan Kumar Perepu, Attila Cangi, Mani Lokamani, M Posselt, Matthias Zschornak, C Kamal, D. Amaranatha Reddy, D. Murali</p><p>Janus derivatives of 2H MX 2 (M = Mo/W; X = S/Se), namely MSSe, have already been experimentally realized and explored for applications in photocatalysis, photovoltaics, and optoelectronics. Focusing on...</p><p>DOI: 10.1039/d6cp02641a</p>]]></description>
 </item>
 <item>
-<title>High thermoelectric performance of single-layer CdAsSe 3 enabled by strong anharmonic phonon scattering†</title>
-<link>https://doi.org/10.1039/d6cp03912j</link>
-<guid isPermaLink="false">10.1039/d6cp03912j</guid>
-<pubDate>Thu, 03 Dec 2026 08:23:27 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Won Seok Yun, Sang Wook Han, Myoung-Jae Lee</p><p>The exploration of two-dimensional (2D) materials with intrinsically low lattice thermal conductivity and excellent carrier transport has become an effective strategy for developing high-performance thermoelectric materials. In this work, we...</p><p>DOI: 10.1039/d6cp03912j</p>]]></description>
-</item>
-<item>
 <title>Theoretical insights into endohedral-metal-regulated bonding and charge transport in polymeric C 60</title>
 <link>https://doi.org/10.1039/d6cp03867k</link>
 <guid isPermaLink="false">10.1039/d6cp03867k</guid>
 <pubDate>Thu, 03 Dec 2026 08:23:27 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Dingyi Zhou, Zhiyong Wang</p><p>Covalently connected fullerene sheets extend molecular C 60 into low-dimensional solids, yet how encapsulated metals alter intermolecular bonding and charge-transport properties remains unresolved. Herein, density functional theory (DFT) calculations are employed...</p><p>DOI: 10.1039/d6cp03867k</p>]]></description>
+</item>
+<item>
+<title>High thermoelectric performance of single-layer CdAsSe 3 enabled by strong anharmonic phonon scattering†</title>
+<link>https://doi.org/10.1039/d6cp03912j</link>
+<guid isPermaLink="false">10.1039/d6cp03912j</guid>
+<pubDate>Thu, 03 Dec 2026 08:23:27 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Won Seok Yun, Sang Wook Han, Myoung-Jae Lee</p><p>The exploration of two-dimensional (2D) materials with intrinsically low lattice thermal conductivity and excellent carrier transport has become an effective strategy for developing high-performance thermoelectric materials. In this work, we...</p><p>DOI: 10.1039/d6cp03912j</p>]]></description>
 </item>
 <item>
 <title>Predictive Multiscale Quantum-Chemical Design of MOF-Based Optical Sensors</title>
@@ -675,54 +675,5 @@
 <guid isPermaLink="false">10.1039/d6cp03417a</guid>
 <pubDate>Sat, 21 Nov 2026 13:03:17 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Yutong Han, Yueyue Zhang, Danyang Liu, Ailin Zhang, Yixuan Gu, Hongmin Yu, Ming Dong, Zhao Wang, Hao Sun</p><p>A first-principles investigation shows that functionalized graphene quantum dots can enhance polysulfide conversion kinetics and lower the Li 2 S decomposition barrier, thereby mitigating shuttling from the source and improving sulfur utilization.</p><p>DOI: 10.1039/d6cp03417a</p>]]></description>
-</item>
-<item>
-<title>Source-disjoint validation and descriptor stability in literature-derived Ru-catalysed CO 2 methanation</title>
-<link>https://doi.org/10.1039/d6cp03975h</link>
-<guid isPermaLink="false">10.1039/d6cp03975h</guid>
-<pubDate>Fri, 20 Nov 2026 23:43:22 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Wenhao Xu, Ning Tu, Jianhui Sang, Yulin Li, Hong Zhao</p><p>DOI-grouped CV gives lower scores than random CV. Leave-one-DOI-out SHAP compares centered profiles for CH 4 selectivity ≥95% with their training profiles over shared temperature ranges.</p><p>DOI: 10.1039/d6cp03975h</p>]]></description>
-</item>
-<item>
-<title>Conformational control of collective liquid-state properties in polar fluids</title>
-<link>https://doi.org/10.1039/d6cp02422j</link>
-<guid isPermaLink="false">10.1039/d6cp02422j</guid>
-<pubDate>Fri, 20 Nov 2026 21:43:23 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Valeria García-Melgarejo, Edgar Núñez-Rojas, Samantha Mendoza, Abraham García, José Alejandre</p><p>Molecular conformation contributes to the collective behavior of liquids. In 1,2-dimethoxyethane, different conformers exhibit distinct dielectric responses and favor either water miscibility or liquid–liquid phase separation.</p><p>DOI: 10.1039/d6cp02422j</p>]]></description>
-</item>
-<item>
-<title>Predictive design of dual-atom photocatalysts for nonoxidative coupling of methane via a d–p orbital hybridization descriptor</title>
-<link>https://doi.org/10.1039/d6cp04043h</link>
-<guid isPermaLink="false">10.1039/d6cp04043h</guid>
-<pubDate>Fri, 20 Nov 2026 16:44:57 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Wenyi Zhang, Wenqian Zeng, Zhenyun Lan, Dongdong Li, Rulong Zhou, Cen-Feng Fu</p><p>Screening transition-metal dimers on C 2 N identifies Cu 2 /C 2 N, Ag 2 /C 2 N and Au 2 /C 2 N as efficient methane-coupling photocatalysts, and a d–p band-centre difference that predicts the C–C barrier from the reactant state alone.</p><p>DOI: 10.1039/d6cp04043h</p>]]></description>
-</item>
-<item>
-<title>Correlated shifted-start real-time Λ -coupled-cluster theory of nonlocal valence screening following core ionization of the water dimer</title>
-<link>https://doi.org/10.1039/d6cp03428d</link>
-<guid isPermaLink="false">10.1039/d6cp03428d</guid>
-<pubDate>Fri, 20 Nov 2026 16:23:02 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Vibin Abraham, Bo Peng</p><p>Correlated shifted-start RT-ΛCC combines neutral-state correlation and Λ projection to reveal how proton displacement redistributes local and intermolecular screening following core ionization of the water dimer.</p><p>DOI: 10.1039/d6cp03428d</p>]]></description>
-</item>
-<item>
-<title>Tunable quantum anomalous Hall effect in the GdN 2 monolayer with a large band gap</title>
-<link>https://doi.org/10.1039/d6cp02756c</link>
-<guid isPermaLink="false">10.1039/d6cp02756c</guid>
-<pubDate>Fri, 20 Nov 2026 15:50:24 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Shusong Du, Dalong Jin, Le Fang, Wei Ren</p><p>The search for two-dimensional intrinsic quantum anomalous Hall insulators with large band gaps and tunable properties remains a key challenge.</p><p>DOI: 10.1039/d6cp02756c</p>]]></description>
-</item>
-<item>
-<title>Antiparallel to Parallel β-Sheet Transition of Amyloid-β1-40 is Promoted by Interaction with Bilayer Lipid Membranes</title>
-<link>https://doi.org/10.1039/d6cp03705d</link>
-<guid isPermaLink="false">10.1039/d6cp03705d</guid>
-<pubDate>Fri, 20 Nov 2026 11:22:48 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Saskia Heermant, Ronja Rabea Paschke, Jacek Kozuch</p><p>Alzheimer's disease is closely associated with the misfolding of amyloid-β (Aβ) peptides towards β-sheet-rich fibrils. Increasing evidence suggests that early-stage Aβ oligomers formed along the misfolding trajectory exert neurodegenerative effects...</p><p>DOI: 10.1039/d6cp03705d</p>]]></description>
-</item>
-<item>
-<title>The dynamic landscape of the mucin-1 β subunit is altered upon the binding of a peptide mimicking mucin-1 α</title>
-<link>https://doi.org/10.1039/d6cp02461k</link>
-<guid isPermaLink="false">10.1039/d6cp02461k</guid>
-<pubDate>Fri, 20 Nov 2026 08:48:52 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Eva Magnouloux, Gilles Lemercier, Céline Frochot, Florent Barbault, Antonio Monari</p><p>We performed µs-scale molecular dynamics simulations that revealed changes in the conformational landscape of the Muc-1 β-receptor embedded in a lipid bilayer upon binding to a peptide, mimicking the Muc-1 α-unit consensus sequence.</p><p>DOI: 10.1039/d6cp02461k</p>]]></description>
 </item>
 </channel></rss>

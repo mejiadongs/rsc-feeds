@@ -3,7 +3,14 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Fri, 04 Dec 2026 20:58:35 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 08:00:48 +0000</lastBuildDate>
+<item>
+<title>Rongzai agent: A Large Language Model-Based Autonomous Assistant for Rietveld Refinement of Neutron Diffraction Data</title>
+<link>https://doi.org/10.1039/d6dd00489j</link>
+<guid isPermaLink="false">10.1039/d6dd00489j</guid>
+<pubDate>Fri, 04 Dec 2026 22:43:42 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Qingmeng LI, Hao Wang, Dongbo Xiong, rong Du, Zhengde ZHANG, Jiajun Zhong, Wenhai Ji, Hao Hu, Yiyu Zhang, Bolun Zhang, Hong Wang, Yongfeng Zhu, Fazhi QI, Junrong Zhang</p><p>Neutron diffraction (ND) is essential for determining atomic positions, thereby revealing microscopic structures. However, traditional Rietveld refinement of ND data is manual and expertise-dependent, hindering automated analysis. To address this...</p><p>DOI: 10.1039/d6dd00489j</p>]]></description>
+</item>
 <item>
 <title>Surrogate-Gated Generation and Foundation-Model Embeddings for Bayesian Materials Design</title>
 <link>https://doi.org/10.1039/d6dd00590j</link>
@@ -136,19 +143,5 @@
 <guid isPermaLink="false">10.1039/d6dd00059b</guid>
 <pubDate>Mon, 23 Nov 2026 12:22:52 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Saffron Luxford, Connor Williamson, Shayantan Chaudhuri, Alex M. Ganose, Valerio Giuffrida, Julie Greensmith, Katherine Inzani</p><p>Beyond model architecture, training data largely determines the performance of machine-learned force fields. We review dataset generation and curation methods and propose an iterative workflow for developing force fields for functional materials.</p><p>DOI: 10.1039/d6dd00059b</p>]]></description>
-</item>
-<item>
-<title>POINT 2 : a polymer informatics training and testing database</title>
-<link>https://doi.org/10.1039/d5dd00447k</link>
-<guid isPermaLink="false">10.1039/d5dd00447k</guid>
-<pubDate>Fri, 20 Nov 2026 13:42:56 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jiaxin Xu, Gang Liu, Ruilan Guo, Meng Jiang, Tengfei Luo</p><p>POINT 2 is an open polymer informatics benchmark: ten property datasets with fixed splits, five-seed baselines with uncertainty quantification, model interpretation, and retrosynthesis-based synthesizability scoring.</p><p>DOI: 10.1039/d5dd00447k</p>]]></description>
-</item>
-<item>
-<title>Contrastive representation learning for polymer informatics</title>
-<link>https://doi.org/10.1039/d6dd00383d</link>
-<guid isPermaLink="false">10.1039/d6dd00383d</guid>
-<pubDate>Fri, 20 Nov 2026 04:03:27 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Lida Wang, Donghui Long</p><p>PoCo learns polymer representations from chemically equivalent SMILES through contrastive learning. The compact model rivals state-of-the-art predictors while revealing chemically meaningful substructures for fragment-level interpretation.</p><p>DOI: 10.1039/d6dd00383d</p>]]></description>
 </item>
 </channel></rss>

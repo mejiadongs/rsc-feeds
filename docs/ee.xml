@@ -3,7 +3,14 @@
 <title>RSC - Energy &amp; Environmental Science</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/ee</link>
 <description>RSC - Energy &amp; Environmental Science (via Crossref)</description>
-<lastBuildDate>Fri, 04 Dec 2026 20:58:21 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 08:00:20 +0000</lastBuildDate>
+<item>
+<title>Quantitative correlation of solvent molecular structure with solvating power for electrolyte design in lithium metal batteries</title>
+<link>https://doi.org/10.1039/d6ee06061g</link>
+<guid isPermaLink="false">10.1039/d6ee06061g</guid>
+<pubDate>Sat, 05 Dec 2026 02:03:21 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Dong-Hao Zhan, Zhao Zheng, Xue-Qiang Zhang, Xue-Yi Yan, Ya-Nan Wang, Jia-Lin Li, Wen-Jun Feng, Yao-Peng Chen, Jia-Qi Huang</p><p>High-performance electrolytes are pivotal for achieving high-energy-density and long-cycling lithium (Li) metal batteries, and rational solvent design constitutes an indispensable piece of this puzzle. However, a quantitative correlation between the...</p><p>DOI: 10.1039/d6ee06061g</p>]]></description>
+</item>
 <item>
 <title>Flash recycling of waste cement</title>
 <link>https://doi.org/10.1039/d6ee05413g</link>
@@ -199,26 +206,5 @@
 <guid isPermaLink="false">10.1039/d6ee06111g</guid>
 <pubDate>Tue, 24 Nov 2026 07:43:23 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Xue Han, Tianxiang Li, Bo Li, Xiaoyang Liu, Shaohua Wang, Xiaochen Liu, Yuanfang Wu, Yanyan Fu, Jing Mi, Yafei Wang</p><p>An ultralow Rh loading of 750 ppm enables efficient bio-ethanol reforming, proposed for on-board H 2 production via Pd-membrane reactors to advance atom economy in industrial catalysis.</p><p>DOI: 10.1039/d6ee06111g</p>]]></description>
-</item>
-<item>
-<title>Beyond bending: application-driven durability targets for flexible photovoltaics</title>
-<link>https://doi.org/10.1039/d6ee05362a</link>
-<guid isPermaLink="false">10.1039/d6ee05362a</guid>
-<pubDate>Fri, 20 Nov 2026 15:02:52 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Reece Henry, Abdullah Al Shafe, Brendan T. O’Connor</p><p>Mechanical performance targets and a suite of test methods are presented to benchmark the reliability of flexible photovoltaics and guide their development toward the demands of real-world applications.</p><p>DOI: 10.1039/d6ee05362a</p>]]></description>
-</item>
-<item>
-<title>Machine learning and symbolic regression enabled process–performance prediction and inverse design for TOPCon solar cells</title>
-<link>https://doi.org/10.1039/d6ee06674g</link>
-<guid isPermaLink="false">10.1039/d6ee06674g</guid>
-<pubDate>Fri, 20 Nov 2026 12:43:01 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Chenhui Zhang, Qianhong Gao, Zhenhai Yang, Changlei Wang, Kun Cao, Kaiyuan Zheng, Jiaxing Li, Guoyang Cao, Linling Qin, Xiaofeng Li, Yaohui Zhan</p><p>Two-stage machine learning and symbolic regression on a 10 159-sample TCAD dataset enable interpretable inverse design of n-TOPCon boron diffusion, achieving 27.0% PCE and transferable formulas.</p><p>DOI: 10.1039/d6ee06674g</p>]]></description>
-</item>
-<item>
-<title>A tri-phase fuel electrode enabling low-temperature co-firing of high-performance reversible protonic ceramic cells</title>
-<link>https://doi.org/10.1039/d6ee05087e</link>
-<guid isPermaLink="false">10.1039/d6ee05087e</guid>
-<pubDate>Fri, 20 Nov 2026 08:03:06 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Kwangho Park, Minkyeong Jo, Hyun-Seung Kim, Jun-Young Park, Pei-Chen Su</p><p>An optimized Ni-BZCYYb-BCFZY tri-phase fuel electrode enhanced electrochemical performance and durability in protonic cermic cells through improved catalytic activity and charge transport.</p><p>DOI: 10.1039/d6ee05087e</p>]]></description>
 </item>
 </channel></rss>

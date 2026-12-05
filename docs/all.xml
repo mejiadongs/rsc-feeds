@@ -3,7 +3,28 @@
 <title>RSC - All subscribed journals</title>
 <link>https://pubs.rsc.org</link>
 <description>RSC - All subscribed journals (via Crossref)</description>
-<lastBuildDate>Fri, 04 Dec 2026 20:58:39 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 08:00:56 +0000</lastBuildDate>
+<item>
+<title>[EE] Quantitative correlation of solvent molecular structure with solvating power for electrolyte design in lithium metal batteries</title>
+<link>https://doi.org/10.1039/d6ee06061g</link>
+<guid isPermaLink="false">10.1039/d6ee06061g</guid>
+<pubDate>Sat, 05 Dec 2026 02:03:21 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Dong-Hao Zhan, Zhao Zheng, Xue-Qiang Zhang, Xue-Yi Yan, Ya-Nan Wang, Jia-Lin Li, Wen-Jun Feng, Yao-Peng Chen, Jia-Qi Huang</p><p>High-performance electrolytes are pivotal for achieving high-energy-density and long-cycling lithium (Li) metal batteries, and rational solvent design constitutes an indispensable piece of this puzzle. However, a quantitative correlation between the...</p><p>DOI: 10.1039/d6ee06061g</p>]]></description>
+</item>
+<item>
+<title>[DD] Rongzai agent: A Large Language Model-Based Autonomous Assistant for Rietveld Refinement of Neutron Diffraction Data</title>
+<link>https://doi.org/10.1039/d6dd00489j</link>
+<guid isPermaLink="false">10.1039/d6dd00489j</guid>
+<pubDate>Fri, 04 Dec 2026 22:43:42 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Qingmeng LI, Hao Wang, Dongbo Xiong, rong Du, Zhengde ZHANG, Jiajun Zhong, Wenhai Ji, Hao Hu, Yiyu Zhang, Bolun Zhang, Hong Wang, Yongfeng Zhu, Fazhi QI, Junrong Zhang</p><p>Neutron diffraction (ND) is essential for determining atomic positions, thereby revealing microscopic structures. However, traditional Rietveld refinement of ND data is manual and expertise-dependent, hindering automated analysis. To address this...</p><p>DOI: 10.1039/d6dd00489j</p>]]></description>
+</item>
+<item>
+<title>[TA] Naturally Driven Materials and Nature-Inspired Strategies for Sustainable Architecture: A Review with a Building Lifecycle Framework</title>
+<link>https://doi.org/10.1039/d6ta08477j</link>
+<guid isPermaLink="false">10.1039/d6ta08477j</guid>
+<pubDate>Fri, 04 Dec 2026 21:23:16 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Heeeun Chang, Seung Won Kim, Jaewon Cha, Doyeon Lee, Jechan Lee</p><p>Naturally driven materials and nature-inspired architectural strategies provide complementary pathways for improving resource efficiency, environmental performance, and building adaptability. This narrative review examines both approaches and proposes a framework for...</p><p>DOI: 10.1039/d6ta08477j</p>]]></description>
+</item>
 <item>
 <title>[TA] Solution-Processed, Highly Ionically Conductive Li-Carborane Solid Electrolyte</title>
 <link>https://doi.org/10.1039/d6ta05697k</link>
@@ -824,18 +845,18 @@
 <description><![CDATA[<p><b>Authors:</b> Qing Chen, Qianqian Su, Jin-Wen Zhao, Sihan Peng, Caixia Zhou, Hui Xia, Fang Yang, Sheng-Tao Yang, Mengtian Li, Fujian Xu</p><p>Aptamer-driven amplification enables ultrasensitive microplastic detection, but nonspecific background reduces reliability. This study developed a fluorescent aptasensor combining magnetic separation with toehold-mediated strand displacement reaction and primer exchange reaction cascade...</p><p>DOI: 10.1039/d6cc06472h</p>]]></description>
 </item>
 <item>
-<title>[CP] High thermoelectric performance of single-layer CdAsSe 3 enabled by strong anharmonic phonon scattering†</title>
-<link>https://doi.org/10.1039/d6cp03912j</link>
-<guid isPermaLink="false">10.1039/d6cp03912j</guid>
-<pubDate>Thu, 03 Dec 2026 08:23:27 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Won Seok Yun, Sang Wook Han, Myoung-Jae Lee</p><p>The exploration of two-dimensional (2D) materials with intrinsically low lattice thermal conductivity and excellent carrier transport has become an effective strategy for developing high-performance thermoelectric materials. In this work, we...</p><p>DOI: 10.1039/d6cp03912j</p>]]></description>
-</item>
-<item>
 <title>[CP] Theoretical insights into endohedral-metal-regulated bonding and charge transport in polymeric C 60</title>
 <link>https://doi.org/10.1039/d6cp03867k</link>
 <guid isPermaLink="false">10.1039/d6cp03867k</guid>
 <pubDate>Thu, 03 Dec 2026 08:23:27 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Dingyi Zhou, Zhiyong Wang</p><p>Covalently connected fullerene sheets extend molecular C 60 into low-dimensional solids, yet how encapsulated metals alter intermolecular bonding and charge-transport properties remains unresolved. Herein, density functional theory (DFT) calculations are employed...</p><p>DOI: 10.1039/d6cp03867k</p>]]></description>
+</item>
+<item>
+<title>[CP] High thermoelectric performance of single-layer CdAsSe 3 enabled by strong anharmonic phonon scattering†</title>
+<link>https://doi.org/10.1039/d6cp03912j</link>
+<guid isPermaLink="false">10.1039/d6cp03912j</guid>
+<pubDate>Thu, 03 Dec 2026 08:23:27 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Won Seok Yun, Sang Wook Han, Myoung-Jae Lee</p><p>The exploration of two-dimensional (2D) materials with intrinsically low lattice thermal conductivity and excellent carrier transport has become an effective strategy for developing high-performance thermoelectric materials. In this work, we...</p><p>DOI: 10.1039/d6cp03912j</p>]]></description>
 </item>
 <item>
 <title>[TA] Cu-Mediated Lattice Engineering of Alluaudite-Type Sodium Iron Sulfate Cathode For Fast-Charging and Durable Sodium-Ion Batteries</title>
@@ -2294,18 +2315,18 @@
 <description><![CDATA[<p><b>Authors:</b> Yimeng Sun, Lin Tao, Meixu Lu, Shitong Nie, Davoud Dastan, Lixiang Li, Baigang An, Yaqiong Su</p><p>Not all (CuO) n cluster sizes are thermodynamically accessible. Among the thermodynamically accessible sizes, (CuO) 4 and (CuO) 6 stand out with distinct CO and HCOOH selectivity in CO 2 electroreduction.</p><p>DOI: 10.1039/d6cp03813a</p>]]></description>
 </item>
 <item>
-<title>[CC] Oxygen-Coordinated Activation and Radical-Mediated Pathways in Copper-Catalyzed Electrochemical CO2 Reduction</title>
-<link>https://doi.org/10.1039/d6cc06830h</link>
-<guid isPermaLink="false">10.1039/d6cc06830h</guid>
-<pubDate>Mon, 30 Nov 2026 11:42:59 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Youyi Sun, You-li Sun, Ruiquan Yu</p><p>We demonstrate that CO2 initially coordinates to metallic copper through oxygen, spontaneously undergoing thermochemical dissociation to produce Cu-O and CO . Concurrently, the primary electrochemical step might reduce protons to...</p><p>DOI: 10.1039/d6cc06830h</p>]]></description>
-</item>
-<item>
 <title>[CC] Pd-Catalyzed defluorinative allylation with gemdifluorocyclopropanes: Access to C3-quaternary oxindoles bearing monofluoroalkenes</title>
 <link>https://doi.org/10.1039/d6cc06303a</link>
 <guid isPermaLink="false">10.1039/d6cc06303a</guid>
 <pubDate>Mon, 30 Nov 2026 11:42:59 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Surya Narayana Pala, Bhargavi Dodda, Krishna Swaroop Desireddy, Saikrishna Ganji, Nagender Punna</p><p>We report a Pd-catalyzed defluorinative allylation of 3aryloxindoles using readily available gem-difluorocyclopropanes as fluoroallyl precursors. The method enables simultaneous installation of monofluoroalkene motifs and C3 all-carbon quaternary centers, affording structurally...</p><p>DOI: 10.1039/d6cc06303a</p>]]></description>
+</item>
+<item>
+<title>[CC] Oxygen-Coordinated Activation and Radical-Mediated Pathways in Copper-Catalyzed Electrochemical CO2 Reduction</title>
+<link>https://doi.org/10.1039/d6cc06830h</link>
+<guid isPermaLink="false">10.1039/d6cc06830h</guid>
+<pubDate>Mon, 30 Nov 2026 11:42:59 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Youyi Sun, You-li Sun, Ruiquan Yu</p><p>We demonstrate that CO2 initially coordinates to metallic copper through oxygen, spontaneously undergoing thermochemical dissociation to produce Cu-O and CO . Concurrently, the primary electrochemical step might reduce protons to...</p><p>DOI: 10.1039/d6cc06830h</p>]]></description>
 </item>
 <item>
 <title>[CS] Reactive surface reconstruction in light-driven catalysts</title>
@@ -4324,18 +4345,18 @@
 <description><![CDATA[<p><b>Authors:</b> Xin Zhou, Rongsheng Chen, Yougen Yi</p><p>A VO₂/SiO₂/Au metasurface enables thermally switched broadband terahertz absorption (&gt;90% over 4.53–11.82 THz) and narrowband refractive-index sensing, with a sensitivity of 3.00 THz RIU −1 .</p><p>DOI: 10.1039/d6tc02797k</p>]]></description>
 </item>
 <item>
-<title>[TA] A Ready-to-Use Multifunctional Non-Newtonian Fluid as a Sustainable Electrolyte for in situ Electrochemical Studies</title>
-<link>https://doi.org/10.1039/d6ta03622h</link>
-<guid isPermaLink="false">10.1039/d6ta03622h</guid>
-<pubDate>Tue, 24 Nov 2026 07:03:45 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Anu Renjith, V. Lakshminarayanan, Harish Barshilia</p><p>Electrolytes combining superior wettability and strippability with optimized ionic profiles are in high demand for biomedical, electrochemical, stress-strain, and wearable sensors. The study introduces and comprehensively analyzes an optimized formulation...</p><p>DOI: 10.1039/d6ta03622h</p>]]></description>
-</item>
-<item>
 <title>[TA] 3D-printable amino acid-based antifreezing conductive hydrogels for impact-protection and strain sensors</title>
 <link>https://doi.org/10.1039/d6ta08047b</link>
 <guid isPermaLink="false">10.1039/d6ta08047b</guid>
 <pubDate>Tue, 24 Nov 2026 07:03:45 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Amul Jain, Ankit Kumar Kaushik, Priyank Sinha, Onkarnath Verma, Sanjib Banerjee</p><p>Glutamic acid-engineered conductive hydrogels combine enhanced mechanical strength, controlled swelling, and stable strain sensing, enabling reproducible monitoring of human motion for wearable electronics and healthcare.</p><p>DOI: 10.1039/d6ta08047b</p>]]></description>
+</item>
+<item>
+<title>[TA] A Ready-to-Use Multifunctional Non-Newtonian Fluid as a Sustainable Electrolyte for in situ Electrochemical Studies</title>
+<link>https://doi.org/10.1039/d6ta03622h</link>
+<guid isPermaLink="false">10.1039/d6ta03622h</guid>
+<pubDate>Tue, 24 Nov 2026 07:03:45 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Anu Renjith, V. Lakshminarayanan, Harish Barshilia</p><p>Electrolytes combining superior wettability and strippability with optimized ionic profiles are in high demand for biomedical, electrochemical, stress-strain, and wearable sensors. The study introduces and comprehensively analyzes an optimized formulation...</p><p>DOI: 10.1039/d6ta03622h</p>]]></description>
 </item>
 <item>
 <title>[CP] Silicon anode–carbonate electrolyte interfaces: intact chemisorption, facet-dependent surface reconstruction, and charge-sensitive Li + transport</title>
@@ -4854,460 +4875,5 @@
 <guid isPermaLink="false">10.1039/d6mh02296k</guid>
 <pubDate>Sat, 21 Nov 2026 01:03:31 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Wei-Bin Chen, Qi-Jun Sun, Wen-Tao Guo, Xin-Gui Tang, Vellaisamy A. L. Roy, Ye Zhou</p><p>A fingertip-skin-inspired tactile sensing array is proposed, providing a new type of material choice for tactile sensing devices and expanding new strategies for constructing high-resolution tactile perception systems.</p><p>DOI: 10.1039/d6mh02296k</p>]]></description>
-</item>
-<item>
-<title>[CP] Source-disjoint validation and descriptor stability in literature-derived Ru-catalysed CO 2 methanation</title>
-<link>https://doi.org/10.1039/d6cp03975h</link>
-<guid isPermaLink="false">10.1039/d6cp03975h</guid>
-<pubDate>Fri, 20 Nov 2026 23:43:22 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Wenhao Xu, Ning Tu, Jianhui Sang, Yulin Li, Hong Zhao</p><p>DOI-grouped CV gives lower scores than random CV. Leave-one-DOI-out SHAP compares centered profiles for CH 4 selectivity ≥95% with their training profiles over shared temperature ranges.</p><p>DOI: 10.1039/d6cp03975h</p>]]></description>
-</item>
-<item>
-<title>[CP] Conformational control of collective liquid-state properties in polar fluids</title>
-<link>https://doi.org/10.1039/d6cp02422j</link>
-<guid isPermaLink="false">10.1039/d6cp02422j</guid>
-<pubDate>Fri, 20 Nov 2026 21:43:23 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Valeria García-Melgarejo, Edgar Núñez-Rojas, Samantha Mendoza, Abraham García, José Alejandre</p><p>Molecular conformation contributes to the collective behavior of liquids. In 1,2-dimethoxyethane, different conformers exhibit distinct dielectric responses and favor either water miscibility or liquid–liquid phase separation.</p><p>DOI: 10.1039/d6cp02422j</p>]]></description>
-</item>
-<item>
-<title>[TA] MXenes vs. graphene for electrocatalytic H 2 S splitting: a comparative review of current progress, future prospects, and the road to next-generation electrocatalysts</title>
-<link>https://doi.org/10.1039/d6ta06236a</link>
-<guid isPermaLink="false">10.1039/d6ta06236a</guid>
-<pubDate>Fri, 20 Nov 2026 17:42:52 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Zoraiz Arshad, Muhammad Tahir</p><p>Electrochemical splitting of hydrogen sulfide (H 2 S) provides an appealing method that combines desulfurization with the creation of green hydrogen.</p><p>DOI: 10.1039/d6ta06236a</p>]]></description>
-</item>
-<item>
-<title>[CC] Light-gated structural control of a zinc bicarbonate complex</title>
-<link>https://doi.org/10.1039/d6cc06211c</link>
-<guid isPermaLink="false">10.1039/d6cc06211c</guid>
-<pubDate>Fri, 20 Nov 2026 17:39:26 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Karen M. Russell, Arya I. Lall, Ankan Kundu, Lauren Way, Jan-Niklas Boyn, Elizabeth K. Neumann, Bronte J. Charette</p><p>Photoisomerization of an azobenzene-appended tripicolylamine ligand selectively positions an aniline H-bond donor in [ZnL] 2+ .</p><p>DOI: 10.1039/d6cc06211c</p>]]></description>
-</item>
-<item>
-<title>[TA] Regulating zinc interfacial chemistry and iodine redox behavior via a dual-site electrolyte additive for aqueous zinc–iodine batteries</title>
-<link>https://doi.org/10.1039/d6ta07321b</link>
-<guid isPermaLink="false">10.1039/d6ta07321b</guid>
-<pubDate>Fri, 20 Nov 2026 17:36:11 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Shuang Hou, Yang Liang, Xinyue Chen, Zicong Huang, Xiaoyun Lin, Tianwen Huang, Kai Zhang, Huan Liu, Jie Yang, Tingting Liu, Lingzhi Zhao</p><p>A dual-site electrolyte strategy stabilizes both interfaces in Zn–I 2 batteries. Triethyl borate modulates Zn plating/stripping and iodine redox. It delivers reversible Zn cycling at high current density and ultralong Zn–I 2 cycling over 30 000 cycles.</p><p>DOI: 10.1039/d6ta07321b</p>]]></description>
-</item>
-<item>
-<title>[MH] Artificial intelligence-driven sustainable polymers research: a lifecycle-integrated perspective</title>
-<link>https://doi.org/10.1039/d6mh01944g</link>
-<guid isPermaLink="false">10.1039/d6mh01944g</guid>
-<pubDate>Fri, 20 Nov 2026 16:47:51 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Haoxiang Li, Zhiyuan Ma, Chenxi Huyan, Dong Liu, Fei Chen, Jiangxuan Song, Jun Liu, Liqun Zhang</p><p>AI can connect polymer design, processing, use and recycling through shared data, model outputs and experimental feedback, bringing environmental and economic assessment into circular polymer development.</p><p>DOI: 10.1039/d6mh01944g</p>]]></description>
-</item>
-<item>
-<title>[CP] Predictive design of dual-atom photocatalysts for nonoxidative coupling of methane via a d–p orbital hybridization descriptor</title>
-<link>https://doi.org/10.1039/d6cp04043h</link>
-<guid isPermaLink="false">10.1039/d6cp04043h</guid>
-<pubDate>Fri, 20 Nov 2026 16:44:57 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Wenyi Zhang, Wenqian Zeng, Zhenyun Lan, Dongdong Li, Rulong Zhou, Cen-Feng Fu</p><p>Screening transition-metal dimers on C 2 N identifies Cu 2 /C 2 N, Ag 2 /C 2 N and Au 2 /C 2 N as efficient methane-coupling photocatalysts, and a d–p band-centre difference that predicts the C–C barrier from the reactant state alone.</p><p>DOI: 10.1039/d6cp04043h</p>]]></description>
-</item>
-<item>
-<title>[TA] Binder-free high-entropy NiCoCuAlFe LDH nanosheets intercalated with isopolyoxovanadate thin films for enhanced oxygen evolution performance</title>
-<link>https://doi.org/10.1039/d6ta05290h</link>
-<guid isPermaLink="false">10.1039/d6ta05290h</guid>
-<pubDate>Fri, 20 Nov 2026 16:42:27 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Navnath S. Padalkar, Shivam Kansara, Jang-Yeon Hwang, Jayshri A. Shingade, Y. Veera Manohara Reddy, Jong Pil Park</p><p>High-entropy LDH intercalated with iPOV is syntheisezed by electrodeposition. iPOV expands interlayer spacing and promotes mesoporosity, ion transport, structural stability, and active site accessibility, enhancing OER performance.</p><p>DOI: 10.1039/d6ta05290h</p>]]></description>
-</item>
-<item>
-<title>[CP] Correlated shifted-start real-time Λ -coupled-cluster theory of nonlocal valence screening following core ionization of the water dimer</title>
-<link>https://doi.org/10.1039/d6cp03428d</link>
-<guid isPermaLink="false">10.1039/d6cp03428d</guid>
-<pubDate>Fri, 20 Nov 2026 16:23:02 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Vibin Abraham, Bo Peng</p><p>Correlated shifted-start RT-ΛCC combines neutral-state correlation and Λ projection to reveal how proton displacement redistributes local and intermolecular screening following core ionization of the water dimer.</p><p>DOI: 10.1039/d6cp03428d</p>]]></description>
-</item>
-<item>
-<title>[MH] Intrinsic plasmon–exciton coupling enables enhanced and tunable photoluminescence in Zn-doped AgIn 5 S 8 nanoparticles</title>
-<link>https://doi.org/10.1039/d6mh01779g</link>
-<guid isPermaLink="false">10.1039/d6mh01779g</guid>
-<pubDate>Fri, 20 Nov 2026 16:22:52 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Biljana Pejova, Julio A. do Nascimento, Rola Moussa, Adam Kerrigan, Leonardo Lari, Richard Douthwaite, Ljupcho Pejov, Vlado K. Lazarov</p><p>An alternative platform for plasmon-enhanced photoluminescence is presented, in which plasmonic and emissive functionalities coexist intrinsically within a single material system, using Zn-doped AgIn 5 S 8 NPs, without external plasmonic components.</p><p>DOI: 10.1039/d6mh01779g</p>]]></description>
-</item>
-<item>
-<title>[CC] Hydrothermal synthesis, characterization, and bioimaging applications of star-shaped fluorophores containing lophines</title>
-<link>https://doi.org/10.1039/d6cc05902c</link>
-<guid isPermaLink="false">10.1039/d6cc05902c</guid>
-<pubDate>Fri, 20 Nov 2026 16:17:58 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Fabián A. Amaya-García, Chiara Montanari, Celine Kuchler, Frank Sailer, D. Alonso Cerrón-Infantes, Danica Drpic, Parisa Nabili, Alessandro Gallo, Frank Würthner, Miriam M. Unterlass</p><p>Hydrothermal and conventional synthesis may afford distinct polymorphs for lophine-containing star-shaped compounds and imaging of giant unilamellar vesicles is shown.</p><p>DOI: 10.1039/d6cc05902c</p>]]></description>
-</item>
-<item>
-<title>[CP] Tunable quantum anomalous Hall effect in the GdN 2 monolayer with a large band gap</title>
-<link>https://doi.org/10.1039/d6cp02756c</link>
-<guid isPermaLink="false">10.1039/d6cp02756c</guid>
-<pubDate>Fri, 20 Nov 2026 15:50:24 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Shusong Du, Dalong Jin, Le Fang, Wei Ren</p><p>The search for two-dimensional intrinsic quantum anomalous Hall insulators with large band gaps and tunable properties remains a key challenge.</p><p>DOI: 10.1039/d6cp02756c</p>]]></description>
-</item>
-<item>
-<title>[TA] Pattern recognition and machine learning-based discrimination of alkaline volatile analytes with a thermally responsive and hydrophobic PDMS/PMMA/PEDOT:PSS-based shape memory polymer</title>
-<link>https://doi.org/10.1039/d6ta06388h</link>
-<guid isPermaLink="false">10.1039/d6ta06388h</guid>
-<pubDate>Fri, 20 Nov 2026 15:35:44 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Banalata Maji, Shital Jyotsna Sahoo, Lignesh Durai, Sushmee Badhulika</p><p>The detection and classification of amine-based volatile organic compounds using a thermally responsive shape-memory polymer in the complex composition provides deeper insights into smart sensing for advanced diagnostic platforms.</p><p>DOI: 10.1039/d6ta06388h</p>]]></description>
-</item>
-<item>
-<title>[CC] Improving the electrochemical performance of Zr-based halide solid-state electrolytes through the synergistic regulation of anions and cations</title>
-<link>https://doi.org/10.1039/d6cc06232f</link>
-<guid isPermaLink="false">10.1039/d6cc06232f</guid>
-<pubDate>Fri, 20 Nov 2026 15:32:57 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Guangjie Gao, Xin Ao, Yongqi Zhu, Naigen Zhou, Guang Ran, Shangquan Zhao</p><p>Low-cost co-regulation of anions and cations through ion pairs enhances the performance of halide solid-state electrolytes.</p><p>DOI: 10.1039/d6cc06232f</p>]]></description>
-</item>
-<item>
-<title>[NH] Nanoscale Horizons Emerging Investigator Series: Dr Andrew Meng, University of Missouri, USA</title>
-<link>https://doi.org/10.1039/d6nh90049f</link>
-<guid isPermaLink="false">10.1039/d6nh90049f</guid>
-<pubDate>Fri, 20 Nov 2026 15:21:17 +0000</pubDate>
-<description><![CDATA[<p>Our Emerging Investigator Series highlights exceptional work by early-career nanoscience and nanotechnology researchers. This editorial features an interview with our latest Emerging Investigator, Dr Andrew Meng from University of Missouri, USA.</p><p>DOI: 10.1039/d6nh90049f</p>]]></description>
-</item>
-<item>
-<title>[TA] Ni-mediated kinetic reconfiguration mechanism in ZnO conversion/alloying anodes for sodium-ion storage</title>
-<link>https://doi.org/10.1039/d6ta06242c</link>
-<guid isPermaLink="false">10.1039/d6ta06242c</guid>
-<pubDate>Fri, 20 Nov 2026 15:16:07 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Abrar Hussain, Muneer Hussain, Muhammad Tahir Khan, Abid Inayat, Anjum Hussain, Dabin Park, Sisi Wang, Syed Mustansar Abbas, Yoonkook Son</p><p>Enhancing surface area is a conventional strategy for ZnO anodes in sodium-ion batteries, yet few studies clarify whether surface area or lattice chemistry primarily governs reaction kinetics.</p><p>DOI: 10.1039/d6ta06242c</p>]]></description>
-</item>
-<item>
-<title>[TA] Hierarchical dynamic network design for intrinsic photothermal lignin-based liquid crystalline elastomers with synchronous improvement of mechanical and actuation performance</title>
-<link>https://doi.org/10.1039/d6ta07069h</link>
-<guid isPermaLink="false">10.1039/d6ta07069h</guid>
-<pubDate>Fri, 20 Nov 2026 15:14:26 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Xiongxian Lyu, Yibo Gao, Xinyu Zhou, Zhipeng Qiu, Binjie Jin, Weifeng Liu, Xueqing Qiu</p><p>This strategy fabricates liquid crystalline elastomers with boosted strength, large actuation strain and near-infrared biomimetic actuation for artificial muscle devices.</p><p>DOI: 10.1039/d6ta07069h</p>]]></description>
-</item>
-<item>
-<title>[TC] Multiferroic behaviour with enhanced magnetocrystalline anisotropy in polycrystalline Ni 1− x Zn x Fe 2− y Mn y O 4 spinel ferrites for energy storage applications</title>
-<link>https://doi.org/10.1039/d6tc02619b</link>
-<guid isPermaLink="false">10.1039/d6tc02619b</guid>
-<pubDate>Fri, 20 Nov 2026 15:05:18 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> J. Patra, P. Parida, V. K. Verma, V. R. Singh, C. Matangi, R. Swain, Seethiraju D. Ramarao, V. Manimala, S. Roy, N. Esakkiappan, M. Muneeswaran</p><p>Polycrystalline Ni 1− x Zn x Fe 2− y Mn y O 4 ferrites were synthesized to investigate the influence of Zn 2+ and Mn 3+ co-doping on the material's structural, magnetic ferroelectric, and electrochemical properties.</p><p>DOI: 10.1039/d6tc02619b</p>]]></description>
-</item>
-<item>
-<title>[EE] Beyond bending: application-driven durability targets for flexible photovoltaics</title>
-<link>https://doi.org/10.1039/d6ee05362a</link>
-<guid isPermaLink="false">10.1039/d6ee05362a</guid>
-<pubDate>Fri, 20 Nov 2026 15:02:52 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Reece Henry, Abdullah Al Shafe, Brendan T. O’Connor</p><p>Mechanical performance targets and a suite of test methods are presented to benchmark the reliability of flexible photovoltaics and guide their development toward the demands of real-world applications.</p><p>DOI: 10.1039/d6ee05362a</p>]]></description>
-</item>
-<item>
-<title>[SC] Composite molecular hole-selective contacts for perovskite photovoltaics</title>
-<link>https://doi.org/10.1039/d6sc07255k</link>
-<guid isPermaLink="false">10.1039/d6sc07255k</guid>
-<pubDate>Fri, 20 Nov 2026 14:42:52 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jingjing Zhou, Rui Wang, Jingjing Xue</p><p>Molecular hole-selective contacts are central to high-performance inverted perovskite solar cells, where ultrathin molecular layers combine efficient hole extraction, tunable interfacial properties and minimal parasitic absorption.</p><p>DOI: 10.1039/d6sc07255k</p>]]></description>
-</item>
-<item>
-<title>[CC] Carboxylate-anchored amine proximity regulates CO 2 electroreduction at copper interfaces</title>
-<link>https://doi.org/10.1039/d6cc05356d</link>
-<guid isPermaLink="false">10.1039/d6cc05356d</guid>
-<pubDate>Fri, 20 Nov 2026 14:42:46 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Yu-Jhih Shen, Kang-Shun Peng, Hoang Nhat Pham, Yu-Cheng Liu, Chi Kang, Shuo-Peng Lin, Chieh Chang-Chien, Min-Si Lee, Ting-Shan Chan, Chi-Wei Hu, Ying-Rui Lu, Tien Khoa Le, Shao-Hui Hsu, Sung-Fu Hung</p><p>Carboxylate-anchored aminobenzoic acids are used to regulate amine proximity at Cu interfaces for CO 2 electroreduction. ortho -Substitution, positioning the amine closest to Cu, delivers the strongest enhancement.</p><p>DOI: 10.1039/d6cc05356d</p>]]></description>
-</item>
-<item>
-<title>[MH] Correction: A dual latent catalyst for achieving a broad gelation window and creep resistance in epoxy vitrimers</title>
-<link>https://doi.org/10.1039/d6mh90125e</link>
-<guid isPermaLink="false">10.1039/d6mh90125e</guid>
-<pubDate>Fri, 20 Nov 2026 14:36:17 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Yixuan Wang, Enjian He, Yuzhen Ge, Huan Liang, Zhijun Yang, Shuhan Zhang, Chao Gao, Guoli Wang, Yen Wei, Yan Ji</p><p>Correction for ‘A dual latent catalyst for achieving a broad gelation window and creep resistance in epoxy vitrimers’ by Yixuan Wang et al. , Mater. Horiz. , 2026, 13 , 10757–10767, https://doi.org/10.1039/d6mh01109h.</p><p>DOI: 10.1039/d6mh90125e</p>]]></description>
-</item>
-<item>
-<title>[CC] Minimalistic suprametallozymes: from metal-directed molecular assembly to emergent esterase-like catalysis</title>
-<link>https://doi.org/10.1039/d6cc06012a</link>
-<guid isPermaLink="false">10.1039/d6cc06012a</guid>
-<pubDate>Fri, 20 Nov 2026 14:23:13 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Vivek Vishwanath Adole, Libun Pradhan, Pradyumna Pradhan, Gayatri Mishra, Santosh Kumar Mohanty, Debasish Koner, Priyadarshi Chakraborty</p><p>Histidine analogue-directed Zn 2+ supramolecular assemblies mimic hydrolases, revealing how molecular structure controls catalytic efficiency through hierarchical organization.</p><p>DOI: 10.1039/d6cc06012a</p>]]></description>
-</item>
-<item>
-<title>[SC] An amido/bis(stibonium) frustrated Lewis triad captures CO 2</title>
-<link>https://doi.org/10.1039/d6sc06699b</link>
-<guid isPermaLink="false">10.1039/d6sc06699b</guid>
-<pubDate>Fri, 20 Nov 2026 14:22:53 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jovanny J. Contreras, Paula Castro Castro, Alex J. Kosanovich, Nattamai Bhuvanesh, François P. Gabbaï, Oleg V. Ozerov</p><p>A intramolecular combination of a central diarylamido base and two flanking stibonium Lewis acids can be termed a frustrated Lewis triad (FLT) and captures CO 2 via three points of attachment.</p><p>DOI: 10.1039/d6sc06699b</p>]]></description>
-</item>
-<item>
-<title>[SC] Reductive sulfinyl Smiles–Truce rearrangement of α-bromoamides to α-aryl quaternary centers</title>
-<link>https://doi.org/10.1039/d6sc06414k</link>
-<guid isPermaLink="false">10.1039/d6sc06414k</guid>
-<pubDate>Fri, 20 Nov 2026 14:22:46 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Ryan R. Qiu, Sid McDermid, Luke A. Farmer, Sergio González-Granda, Corey R. J. Stephenson</p><p>Visible-light reduction of α-bromo N -acyl sulfinamides generates α-carbonyl radicals that undergo intramolecular aryl migration to form α-aryl amides, predominantly bearing quaternary carbon centers.</p><p>DOI: 10.1039/d6sc06414k</p>]]></description>
-</item>
-<item>
-<title>[TC] Hydrogen-bond-engineered poly(thiourea)- b -polyetherimide block copolymers with nanoconfined structures for high-temperature capacitive energy storage</title>
-<link>https://doi.org/10.1039/d6tc03170f</link>
-<guid isPermaLink="false">10.1039/d6tc03170f</guid>
-<pubDate>Fri, 20 Nov 2026 13:43:02 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Siyi Zhang, Lixin Xu, Huijian Ye</p><p>The highly polar PTU blocks form nanoconfined domains, while the PEI blocks provide a thermally robust matrix that restricts long-range charge transport, which results in enhanced dielectric reliability.</p><p>DOI: 10.1039/d6tc03170f</p>]]></description>
-</item>
-<item>
-<title>[DD] POINT 2 : a polymer informatics training and testing database</title>
-<link>https://doi.org/10.1039/d5dd00447k</link>
-<guid isPermaLink="false">10.1039/d5dd00447k</guid>
-<pubDate>Fri, 20 Nov 2026 13:42:56 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jiaxin Xu, Gang Liu, Ruilan Guo, Meng Jiang, Tengfei Luo</p><p>POINT 2 is an open polymer informatics benchmark: ten property datasets with fixed splits, five-seed baselines with uncertainty quantification, model interpretation, and retrosynthesis-based synthesizability scoring.</p><p>DOI: 10.1039/d5dd00447k</p>]]></description>
-</item>
-<item>
-<title>[NR] Effect of aggregation on the dynamic magnetic response of immobilized magnetic nanoparticles</title>
-<link>https://doi.org/10.1039/d6nr02669a</link>
-<guid isPermaLink="false">10.1039/d6nr02669a</guid>
-<pubDate>Fri, 20 Nov 2026 13:02:44 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Elena V. Grokhotova, Alla B. Dobroserdova, Ekaterina A. Elfimova</p><p>Brownian dynamics simulations are used to investigate the dynamic magnetic susceptibility of immobilized magnetic nanoparticles containing three types of aggregates: SCC, RCC, and SAC.</p><p>DOI: 10.1039/d6nr02669a</p>]]></description>
-</item>
-<item>
-<title>[TC] Enhanced self-powered photodetection in NiO/YMnO 3 heterojunctions via synergistic ferroelectric polarization and interface engineering</title>
-<link>https://doi.org/10.1039/d6tc03131e</link>
-<guid isPermaLink="false">10.1039/d6tc03131e</guid>
-<pubDate>Fri, 20 Nov 2026 12:43:07 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Shan Zhang, Yongzhi Li, Xin Song, Xing Gao, Shumin Fan, Chenglong He, Huan Liu, Guangcheng Wang, Yong Li</p><p>A NiO/YMO ferroelectric heterostructure achieves enhanced self-powered photodetection. Interfacial field and ferroelectric depolarization jointly promote carrier separation, improving photocurrent and photoresponse for ferroelectric photodetectors.</p><p>DOI: 10.1039/d6tc03131e</p>]]></description>
-</item>
-<item>
-<title>[EE] Machine learning and symbolic regression enabled process–performance prediction and inverse design for TOPCon solar cells</title>
-<link>https://doi.org/10.1039/d6ee06674g</link>
-<guid isPermaLink="false">10.1039/d6ee06674g</guid>
-<pubDate>Fri, 20 Nov 2026 12:43:01 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Chenhui Zhang, Qianhong Gao, Zhenhai Yang, Changlei Wang, Kun Cao, Kaiyuan Zheng, Jiaxing Li, Guoyang Cao, Linling Qin, Xiaofeng Li, Yaohui Zhan</p><p>Two-stage machine learning and symbolic regression on a 10 159-sample TCAD dataset enable interpretable inverse design of n-TOPCon boron diffusion, achieving 27.0% PCE and transferable formulas.</p><p>DOI: 10.1039/d6ee06674g</p>]]></description>
-</item>
-<item>
-<title>[NR] Precision readout of a nanoscale single-electron pump using a superconducting current comparator and a quantum Hall resistance array</title>
-<link>https://doi.org/10.1039/d6nr03607d</link>
-<guid isPermaLink="false">10.1039/d6nr03607d</guid>
-<pubDate>Fri, 20 Nov 2026 12:22:59 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Young-Seok Ghee, Chanuk Yang, Wan-Seop Kim, Suk-In Park, Jindong Song, Bum-Kyu Kim, Myung-Ho Bae</p><p>A nanoscale GaAs/AlGaAs single-electron pump is directly coupled to a cryogenic current comparator and a quantum Hall resistance array, achieving sub-10 −3 statistical uncertainty and revealing readout-interface excess noise.</p><p>DOI: 10.1039/d6nr03607d</p>]]></description>
-</item>
-<item>
-<title>[TC] Microencapsulation of liquid metal into powders for flexible electronics and solar thermoelectric fibers</title>
-<link>https://doi.org/10.1039/d6tc03496a</link>
-<guid isPermaLink="false">10.1039/d6tc03496a</guid>
-<pubDate>Fri, 20 Nov 2026 12:22:47 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Fan Li, Penghui Dou, Kewei Zhang, Xiankai Li</p><p>Liquid metal powders are fabricated by microencapsulation technology through a bimetallic ion chelation strategy and can be used for constructing flexible electronics and smart fibers with enhanced solar thermoelectric performance.</p><p>DOI: 10.1039/d6tc03496a</p>]]></description>
-</item>
-<item>
-<title>[TA] Elucidating Sodium Clusters Formation and Dissociation in Hard Carbon Anodes</title>
-<link>https://doi.org/10.1039/d6ta07681e</link>
-<guid isPermaLink="false">10.1039/d6ta07681e</guid>
-<pubDate>Fri, 20 Nov 2026 12:02:47 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Chengtian Lv, Qiong Li, Yunhua Li, Ruoan Li, Han Guo, Yiding Li, Yujun Fu, Kai Sun, Desheng Yang, Yang Liu, Weizhong Zhang, Zhenhua Li, Dequan Liu, Deyan He</p><p>Hard carbon (HC) is a highly promising commercial anode material for sodium-ion batteries (SIBs). In this work, an HC material with a high defect density was prepared, which has a...</p><p>DOI: 10.1039/d6ta07681e</p>]]></description>
-</item>
-<item>
-<title>[NR] The role of silica cross-linking in micellar nanomedicine: from enhanced stability and favorable in vivo fate to improved therapeutic performance</title>
-<link>https://doi.org/10.1039/d6nr02645a</link>
-<guid isPermaLink="false">10.1039/d6nr02645a</guid>
-<pubDate>Fri, 20 Nov 2026 11:43:28 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Xueping Zeng, Jiayu Gu, Fang Zhang, Keqiang Lu, Zikun Wang, Yunyun Zhou, Juanjuan Peng, Lingzhi Zhao</p><p>Silica cross-linking enhances tumor accumulation and penetration by improving micellar structural stability, reducing plasma protein adsorption, and prolonging blood circulation time.</p><p>DOI: 10.1039/d6nr02645a</p>]]></description>
-</item>
-<item>
-<title>[CC] Designing interactions for antiprecipitation ability of drug solvents using ezetimibe as a model drug</title>
-<link>https://doi.org/10.1039/d6cc06207e</link>
-<guid isPermaLink="false">10.1039/d6cc06207e</guid>
-<pubDate>Fri, 20 Nov 2026 11:43:12 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Ayame Matsumoto, Yuta Saito, Shuichiro Shimizu, Kenta Kumakura, Takeru Ishizaki, Yuya Matsuda, Eishu Hirata, Akio Ohta, Takuya Uto, Kosuke Kuroda</p><p>Molecular design of zwitterions enhanced antiprecipitation ability while retaining drug solubility and low cytotoxicity.</p><p>DOI: 10.1039/d6cc06207e</p>]]></description>
-</item>
-<item>
-<title>[CC] In situ probing of structural evolution on iridium oxide under acidic OER conditions by resonance Raman spectroscopy</title>
-<link>https://doi.org/10.1039/d6cc06191e</link>
-<guid isPermaLink="false">10.1039/d6cc06191e</guid>
-<pubDate>Fri, 20 Nov 2026 11:22:53 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Pengfei Zhang, Zhendong Feng, Zhaochi Feng, Gang Liu, Can Li</p><p>Multi-wavelength in situ resonance Raman spectroscopy tracks IrO x evolution during acidic OER.</p><p>DOI: 10.1039/d6cc06191e</p>]]></description>
-</item>
-<item>
-<title>[CP] Antiparallel to Parallel β-Sheet Transition of Amyloid-β1-40 is Promoted by Interaction with Bilayer Lipid Membranes</title>
-<link>https://doi.org/10.1039/d6cp03705d</link>
-<guid isPermaLink="false">10.1039/d6cp03705d</guid>
-<pubDate>Fri, 20 Nov 2026 11:22:48 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Saskia Heermant, Ronja Rabea Paschke, Jacek Kozuch</p><p>Alzheimer's disease is closely associated with the misfolding of amyloid-β (Aβ) peptides towards β-sheet-rich fibrils. Increasing evidence suggests that early-stage Aβ oligomers formed along the misfolding trajectory exert neurodegenerative effects...</p><p>DOI: 10.1039/d6cp03705d</p>]]></description>
-</item>
-<item>
-<title>[CC] Correction: A label-free electrochemical genosensor based on maleimide-functionalised polypyrrole</title>
-<link>https://doi.org/10.1039/d6cc90367c</link>
-<guid isPermaLink="false">10.1039/d6cc90367c</guid>
-<pubDate>Fri, 20 Nov 2026 11:19:07 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Bojin Zhang, Tingting Liu, Sepehr Talebian, Theja Prabhakar, Sina Naficy, John R. D. Hervey, Haoxiang Zeng, Markus Müllner, Fariba Dehghani, Bicheng Zhu, Jadranka Travas-Sejdic</p><p>Correction for ‘A label-free electrochemical genosensor based on maleimide-functionalised polypyrrole’ by Bojin Zhang et al. , Chem. Commun. , 2026, https://doi.org/10.1039/d6cc05463c.</p><p>DOI: 10.1039/d6cc90367c</p>]]></description>
-</item>
-<item>
-<title>[CC] Biopolymers with ionic liquid functionalities as carbon dioxide physisorbents/chemisorbents</title>
-<link>https://doi.org/10.1039/d6cc04290b</link>
-<guid isPermaLink="false">10.1039/d6cc04290b</guid>
-<pubDate>Fri, 20 Nov 2026 11:02:42 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Mohammad Yousefe, Víctor Otero-Picón, J. Alejandro Vidal-Moya, Katarzyna Glińska, Marta Giamberini, Alberto Puga</p><p>Cellulose- or alginate-derived biopoly(ionic liquid)s with ammonium or phosphonium cations effectively capture CO 2 via a moisture-enabled bicarbonate route. Solubilities reach 26 mg g −1 or 0.35 mol(CO 2 )/mol(COO − ) at ambient temperature and pressure.</p><p>DOI: 10.1039/d6cc04290b</p>]]></description>
-</item>
-<item>
-<title>[TA] A high-performance triboelectric nanogenerator enabled by a two-dimensional conductive metal–organic framework Cu 3 (HHTP) 2 /PDMS composite triboelectric layer for intelligent wireless control</title>
-<link>https://doi.org/10.1039/d6ta07096e</link>
-<guid isPermaLink="false">10.1039/d6ta07096e</guid>
-<pubDate>Fri, 20 Nov 2026 10:51:08 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Wenjun Wu, Yujun Liu, Zhuojie Wu, Jing Zhao, Jiliang Mo</p><p>A two-dimensional conductive Cu 3 (HHTP) 2 MOF enhances PDMS-based TENG output, enabling conversion of mechanical stimuli into wireless signals for remote control of electronic devices.</p><p>DOI: 10.1039/d6ta07096e</p>]]></description>
-</item>
-<item>
-<title>[NR] Machine learning-driven smartphone-assisted fluorescence detection of nitrofurantoin in honey and milk samples using Eu 3+ -doped Nb 2 C MXene quantum dots</title>
-<link>https://doi.org/10.1039/d6nr03644a</link>
-<guid isPermaLink="false">10.1039/d6nr03644a</guid>
-<pubDate>Fri, 20 Nov 2026 10:42:56 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Kandasamy Sasikumar, Palanisamy Rajkumar, Pandurangan Manikandan, Kailasam Saravana Mani, Krishnamoorthy Shanmugaraj, Ramar Rajamanikandan, Heongkyu Ju</p><p>The rapid and reliable quantification of nitrofurantoin (NF), an antibiotic utilized in clinical applications, is crucial for monitoring its residues in biological fluids, food products, and environmental water samples.</p><p>DOI: 10.1039/d6nr03644a</p>]]></description>
-</item>
-<item>
-<title>[TA] Graphitic carbon nitride-encapsulated palladium core–shell structure for selective spillover-mediated acetylene hydrogenation</title>
-<link>https://doi.org/10.1039/d6ta06811a</link>
-<guid isPermaLink="false">10.1039/d6ta06811a</guid>
-<pubDate>Fri, 20 Nov 2026 10:37:42 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Xiaojuan Guo, Lei Zhuang, Zhen Liu, Zhenyu Chen, Yunxiang Bai, Yazhou Zhang</p><p>A Pd@g-C 3 N 4 core–shell catalyst was designed to enable highly selective acetylene semi-hydrogenation to ethylene via a hydrogen spillover-mediated pathway.</p><p>DOI: 10.1039/d6ta06811a</p>]]></description>
-</item>
-<item>
-<title>[MH] Discovery of blue thermally activated delayed fluorescence emitters in low-data regime via deep generative model</title>
-<link>https://doi.org/10.1039/d6mh01859a</link>
-<guid isPermaLink="false">10.1039/d6mh01859a</guid>
-<pubDate>Fri, 20 Nov 2026 10:23:05 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Unhyeok Jo, Jae-Min Kim, Jun Yeob Lee</p><p>A transfer learning-based deep generative model combined with virtual screening enables the discovery of blue thermally activated delayed fluorescence emitters in a low-data regime.</p><p>DOI: 10.1039/d6mh01859a</p>]]></description>
-</item>
-<item>
-<title>[MH] Ordered-domain orientation correlates with the mechanical response of the high-performance semiconducting polymer D18</title>
-<link>https://doi.org/10.1039/d6mh01589a</link>
-<guid isPermaLink="false">10.1039/d6mh01589a</guid>
-<pubDate>Fri, 20 Nov 2026 10:07:28 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jesika Asatryan, Alberto Peinador Veiga, Xabier Rodríguez-Martínez, Jorge L. Olmedo-Martínez, Marián Prada-Cortés, Eugenio Solla, Mariavittoria Craighero, Belén Montero, Araceli Flores, Eduardo Solano, Christian Müller, Jaime Martín</p><p>The orientation of ordered domains in D18 correlates with the mechanical response more strongly than crystallinity or lattice disorder. Improved order increases in-plane stiffness and strength, while crystal texture controls mechanical anisotropy.</p><p>DOI: 10.1039/d6mh01589a</p>]]></description>
-</item>
-<item>
-<title>[SC] Stereoselective nitrogen-atom editing of cyclohexanones affording azepanes containing quaternary centers</title>
-<link>https://doi.org/10.1039/d6sc07053a</link>
-<guid isPermaLink="false">10.1039/d6sc07053a</guid>
-<pubDate>Fri, 20 Nov 2026 10:03:04 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Dylan Hardee, Kimberly S. Taylor, Logan T. Zwerneman, Kyle R. Owens, Melissa Fabela-Salgado, Eric A. Voight, Jeffrey Aubé</p><p>Quaternary center-containing azepanes are obtained by ring-expansive editing of readily available ketone precursors from achiral ketones (toward enantiomers) or from 3,3-disubstituted ketones (toward constitutional isomers).</p><p>DOI: 10.1039/d6sc07053a</p>]]></description>
-</item>
-<item>
-<title>[CC] Sequence reversal alters the structure and binding while preserving coacervation in an intrinsically disordered Pup protein</title>
-<link>https://doi.org/10.1039/d6cc06378k</link>
-<guid isPermaLink="false">10.1039/d6cc06378k</guid>
-<pubDate>Fri, 20 Nov 2026 10:02:37 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Pushpkant Sahu, R. Venkata Sriram Uday, Jithender G. Reddy, Hema Chandra Kotamarthi</p><p>Sequence reversal in an intrinsically disordered Pup protein alters its structure, impairs binding while preserving its ability to undergo electrostatically driven phase separation.</p><p>DOI: 10.1039/d6cc06378k</p>]]></description>
-</item>
-<item>
-<title>[TA] Correction: Modulation of the structural and photophysical properties of 2D-RP perovskites with nitrogenous-heteroaromatic molecules</title>
-<link>https://doi.org/10.1039/d6ta90309f</link>
-<guid isPermaLink="false">10.1039/d6ta90309f</guid>
-<pubDate>Fri, 20 Nov 2026 09:56:27 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Soumi Dutta, Biplove Kumar, Priyanka Dubey, Mustafa Maqbool, Neeladri Das, Manas Kumar Sarangi</p><p>Correction for ‘Modulation of the structural and photophysical properties of 2D-RP perovskites with nitrogenous-heteroaromatic molecules’ by Soumi Dutta et al. , J. Mater. Chem. A , 2026, https://doi.org/10.1039/d6ta06639a.</p><p>DOI: 10.1039/d6ta90309f</p>]]></description>
-</item>
-<item>
-<title>[TA] The Representation Defines the Evidence: A Descriptor Grammar for Chemically Auditable MOF Adsorption Machine Learning</title>
-<link>https://doi.org/10.1039/d6ta06884g</link>
-<guid isPermaLink="false">10.1039/d6ta06884g</guid>
-<pubDate>Fri, 20 Nov 2026 09:43:26 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Hosein Alimardani, Shayan Abaei, Fatemeh Masoudi, Mehrdad Asgari</p><p>Machine learning is now routinely used to screen metal–organic frameworks (MOFs), but the object seen by a model is not the crystal itself. Instead, it is a representation: a selected...</p><p>DOI: 10.1039/d6ta06884g</p>]]></description>
-</item>
-<item>
-<title>[CP] The dynamic landscape of the mucin-1 β subunit is altered upon the binding of a peptide mimicking mucin-1 α</title>
-<link>https://doi.org/10.1039/d6cp02461k</link>
-<guid isPermaLink="false">10.1039/d6cp02461k</guid>
-<pubDate>Fri, 20 Nov 2026 08:48:52 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Eva Magnouloux, Gilles Lemercier, Céline Frochot, Florent Barbault, Antonio Monari</p><p>We performed µs-scale molecular dynamics simulations that revealed changes in the conformational landscape of the Muc-1 β-receptor embedded in a lipid bilayer upon binding to a peptide, mimicking the Muc-1 α-unit consensus sequence.</p><p>DOI: 10.1039/d6cp02461k</p>]]></description>
-</item>
-<item>
-<title>[NR] Ti-mediated lattice distortion and enhanced shear strengthening in single-phase high-entropy carbides</title>
-<link>https://doi.org/10.1039/d6nr03429b</link>
-<guid isPermaLink="false">10.1039/d6nr03429b</guid>
-<pubDate>Fri, 20 Nov 2026 08:42:47 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jincheng Wu, Hanwei Cheng, Zeyue Li, Wentao Qiu, Chengxin Chai, Tong Xu, Mengdong Ma, Yajuan Cheng, Bin Du</p><p>High-entropy carbides represent promising ultra-high-temperature ceramics (UHTCs), yet the influence of compositional asymmetry on their intrinsic structural and mechanical behaviors remains poorly understood.</p><p>DOI: 10.1039/d6nr03429b</p>]]></description>
-</item>
-<item>
-<title>[CC] Access to C5-β-aminoalkylated indoles from indolines and N -arylsulfonyl aziridines via tandem ring-opening/oxidation</title>
-<link>https://doi.org/10.1039/d6cc05753e</link>
-<guid isPermaLink="false">10.1039/d6cc05753e</guid>
-<pubDate>Fri, 20 Nov 2026 08:03:29 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Volkan Akyildiz, Yunus Taskesenligil, Selcuk Essiz, Nurullah Saracoglu</p><p>Metal-free, one-pot tandem and MnO 2 -mediated aromatization process enable regioselective C5-β-aminoalkylation of indoles from indolines and N -arylsulfonyl aziridines; DFT shows that the higher C7 distortion energy favors C5 selectivity.</p><p>DOI: 10.1039/d6cc05753e</p>]]></description>
-</item>
-<item>
-<title>[EE] A tri-phase fuel electrode enabling low-temperature co-firing of high-performance reversible protonic ceramic cells</title>
-<link>https://doi.org/10.1039/d6ee05087e</link>
-<guid isPermaLink="false">10.1039/d6ee05087e</guid>
-<pubDate>Fri, 20 Nov 2026 08:03:06 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Kwangho Park, Minkyeong Jo, Hyun-Seung Kim, Jun-Young Park, Pei-Chen Su</p><p>An optimized Ni-BZCYYb-BCFZY tri-phase fuel electrode enhanced electrochemical performance and durability in protonic cermic cells through improved catalytic activity and charge transport.</p><p>DOI: 10.1039/d6ee05087e</p>]]></description>
-</item>
-<item>
-<title>[NR] Sonosensitive gas-sensing material for room-temperature triethylamine detection with high sensitivity and selectivity using CeO 2 /MXene nanocomposite</title>
-<link>https://doi.org/10.1039/d6nr03434a</link>
-<guid isPermaLink="false">10.1039/d6nr03434a</guid>
-<pubDate>Fri, 20 Nov 2026 07:43:03 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Punitha Shanmugam, Yumin Yang, Sankar Ganesh Ramaraj, Xu Wang, Shuo Zhang, Jianwen Zhou, Hitoshi Tabata, Sarathbavan Murugan, Junhui Hu</p><p>This work introduces, for the first time, a room-temperature (RT) sonosensitive gas-sensing material based on a CeO 2 /MXene nanocomposite, opening a new avenue for acoustic-field-assisted VOC detection.</p><p>DOI: 10.1039/d6nr03434a</p>]]></description>
-</item>
-<item>
-<title>[CC] Rhodium-catalyzed chemodivergent C4-methacrylation and C4–C5-annulation of indoles with α-methylene-β-lactones</title>
-<link>https://doi.org/10.1039/d6cc06296b</link>
-<guid isPermaLink="false">10.1039/d6cc06296b</guid>
-<pubDate>Fri, 20 Nov 2026 07:23:04 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Prasiddha Nagarajan, Kuldip Swain, Akhil Rampally, Ajay Verma, Sudam G. Dawande</p><p>A Rh( iii )-catalyzed chemodivergent C4-methacrylation and C4–C5 annulation of indoles with α-methylene-β-lactones is reported. A Lewis acid additive in TFE gives C4-methacrylation while an oxidant in t -AmOH at 100 °C affords cyclopenta[ e ]indoles.</p><p>DOI: 10.1039/d6cc06296b</p>]]></description>
-</item>
-<item>
-<title>[TC] Broad-spectrum dynamic structural color tuning enabled by Fabry–Pérot cavities integrated with pH-responsive polymer brushes</title>
-<link>https://doi.org/10.1039/d6tc03122f</link>
-<guid isPermaLink="false">10.1039/d6tc03122f</guid>
-<pubDate>Fri, 20 Nov 2026 07:03:29 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Shunsheng Ye, Meiqiao Wu, Fuqiang Fan, Liying Zhang, Xuemin Zhang, Yu Fu, Tieqiang Wang</p><p>Integrating pH-responsive poly(4-vinylpyridine) brushes into Fabry–Pérot cavities enables ultrafast, broad-spectrum structural color tuning for dynamic optical encryption and anticounterfeiting applications.</p><p>DOI: 10.1039/d6tc03122f</p>]]></description>
-</item>
-<item>
-<title>[DD] Contrastive representation learning for polymer informatics</title>
-<link>https://doi.org/10.1039/d6dd00383d</link>
-<guid isPermaLink="false">10.1039/d6dd00383d</guid>
-<pubDate>Fri, 20 Nov 2026 04:03:27 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Lida Wang, Donghui Long</p><p>PoCo learns polymer representations from chemically equivalent SMILES through contrastive learning. The compact model rivals state-of-the-art predictors while revealing chemically meaningful substructures for fragment-level interpretation.</p><p>DOI: 10.1039/d6dd00383d</p>]]></description>
-</item>
-<item>
-<title>[MH] Magnetically tunable Ti single-atom catalysts supported on Cr 2 CO 2 MXene for waste-heat-driven formaldehyde oxidation</title>
-<link>https://doi.org/10.1039/d6mh02139e</link>
-<guid isPermaLink="false">10.1039/d6mh02139e</guid>
-<pubDate>Fri, 20 Nov 2026 03:43:07 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Yucheng Feng, Bin Liu, Zhongyong Zhang, Ruiyang Ma, Shifeng Wang, Wei Li, Neng Li</p><p>Ti single-atom catalysts on Cr 2 CO 2 MXene enable waste-heat-driven formaldehyde oxidation. Thermal electronic modulation weakens O–H bonds and lowers reaction barriers, highlighting spin-dependent catalysis for energy-efficient remediation.</p><p>DOI: 10.1039/d6mh02139e</p>]]></description>
-</item>
-<item>
-<title>[TA] Synergistic Ce doping and polyethylene glycol micro-environment engineering boost electrooxidation of cyclohexanol to adipic acid</title>
-<link>https://doi.org/10.1039/d6ta07478b</link>
-<guid isPermaLink="false">10.1039/d6ta07478b</guid>
-<pubDate>Fri, 20 Nov 2026 03:03:06 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Runzhi Wang, Yu Sun, Zijian Gao, Yiling Bai, Tiejun Luo, Xuehua Zhang, Menglei Yuan, Guangjin Zhang</p><p>Ce doping and polyethylene glycol micro-environment engineering synergistically boost electrooxidation of cyclohexanol to adipic acid via electronic &amp; hydrophobic effects.</p><p>DOI: 10.1039/d6ta07478b</p>]]></description>
-</item>
-<item>
-<title>[MH] Robust solar-thermal phase-change microcapsules enabling freezing-point-matched thermal regulation toward enhanced anti/de-icing of superhydrophobic coatings</title>
-<link>https://doi.org/10.1039/d6mh01986b</link>
-<guid isPermaLink="false">10.1039/d6mh01986b</guid>
-<pubDate>Fri, 20 Nov 2026 02:43:02 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jiaxing Zhang, Weijie Lin, Jing Liu, Peipei Zhang, Chunhao Lu, Binrui Wu, Xin Cui, Bin Yan</p><p>A freezing-point-matched phase-change microcapsule (BCC14) in a superhydrophobic coating enables all-weather anti/de-icing via photothermal and latent heat synergy.</p><p>DOI: 10.1039/d6mh01986b</p>]]></description>
-</item>
-<item>
-<title>[TA] Plasma-driven anion chemistry for lithium-battery interfaces: from reactive species to interface design</title>
-<link>https://doi.org/10.1039/d6ta08273d</link>
-<guid isPermaLink="false">10.1039/d6ta08273d</guid>
-<pubDate>Fri, 20 Nov 2026 02:23:08 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Yichun Wang, Jialong Wu, Weiheng Chen, Zhong-Jie Jiang, Zhongqing Jiang</p><p>Non-equilibrium low-temperature plasmas tune anion chemical states and interfacial pathways. This review summarizes plasma-driven anion chemistry in batteries, and discusses mechanisms, material applications, strategies, challenges and prospects.</p><p>DOI: 10.1039/d6ta08273d</p>]]></description>
-</item>
-<item>
-<title>[TA] General synthesis of bone-like hierarchically nanoporous alloy catalysts for efficient electrocatalytic hydrogenation of cinnamaldehyde</title>
-<link>https://doi.org/10.1039/d6ta08085e</link>
-<guid isPermaLink="false">10.1039/d6ta08085e</guid>
-<pubDate>Fri, 20 Nov 2026 02:03:06 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Yalong Liu, Xiangyu Fei, Zhenhan Li, Jiameng Sun, Yuezhen Qian, Guanhua Cheng, Zhonghua Zhang</p><p>Moderate CAL adsorption free energy and optimal surface coverage on BHNP–CuPd promote efficient electrocatalytic hydrogenation, and in situ Raman and ATR-SEIRAS results reveal preferential CO activation of CAL on BHNP–CuPd.</p><p>DOI: 10.1039/d6ta08085e</p>]]></description>
-</item>
-<item>
-<title>[TA] Ensemble-controlled selectivity and H-assisted kinetics in NiCu-catalyzed methylcyclohexane dehydrogenation</title>
-<link>https://doi.org/10.1039/d6ta06496e</link>
-<guid isPermaLink="false">10.1039/d6ta06496e</guid>
-<pubDate>Fri, 20 Nov 2026 02:03:02 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Yonglong Huang, Huanming Cui, Rujing Wang, Xiangxue Zhang, Yuxia Zhong, Zhongyao Zhang, Wenyao Chen, Gang Qian, Jing Zhang, De Chen, Xuezhi Duan</p><p>In MCH dehydrogenation, NiCu 2 /ZrO 2 achieves nearly 100% toluene selectivity and fivefold higher TOF than Ni/ZrO 2 . Cu reduces contiguous Ni ensembles to suppress C–C hydrogenolysis; kinetics are consistent with H-assisted C–H activation.</p><p>DOI: 10.1039/d6ta06496e</p>]]></description>
-</item>
-<item>
-<title>[MH] Facet-selective fluoride engineering enables the fabrication of weakly confined nanocrystals for eco-friendly deep-blue electroluminescence</title>
-<link>https://doi.org/10.1039/d6mh02173e</link>
-<guid isPermaLink="false">10.1039/d6mh02173e</guid>
-<pubDate>Fri, 20 Nov 2026 01:43:02 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Haiyang Li, Jing Zhou, Jiayu Li, Yujing Ruan, Yongyou Mo, Qingqing Liu, Wenxuan Li, Yina Zheng, Peng Xiao, Tipeng Zhao, Sui-Dong Wang, Nianqing Fu, Qifan Xue, Dongxiang Luo, Cuong Dang, Xueqing Xu, Baiquan Liu</p><p>For cadmium-free deep-blue quantum-dots, it is challenging to combine ultra-narrow spectra, efficient radiative recombination, and resistance to multicarrier losses.</p><p>DOI: 10.1039/d6mh02173e</p>]]></description>
-</item>
-<item>
-<title>[TA] Fluorine-Terminated Vacancy-Ordered i-MXene/Graphene Heterostructures for Aqueous Lithium-Ion Batteries without Superconcentrated Electrolytes</title>
-<link>https://doi.org/10.1039/d6ta08077d</link>
-<guid isPermaLink="false">10.1039/d6ta08077d</guid>
-<pubDate>Fri, 20 Nov 2026 00:43:19 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Taehoon Lee, Hyun Min Park</p><p>Aqueous lithium-ion batteries are safe and low-cost but limited by the narrow stability window of water, and the water-in-salt electrolytes that widen it are costly and slow. The anode, where...</p><p>DOI: 10.1039/d6ta08077d</p>]]></description>
-</item>
-<item>
-<title>[TA] Polarized luminescent metal–organic frameworks</title>
-<link>https://doi.org/10.1039/d6ta08457e</link>
-<guid isPermaLink="false">10.1039/d6ta08457e</guid>
-<pubDate>Fri, 20 Nov 2026 00:43:14 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> He-Qi Zheng, Guodong Qian, Yuanjing Cui</p><p>This review highlights advances in metal–organic frameworks exhibiting linearly and circularly polarized luminescence, covering different applications.</p><p>DOI: 10.1039/d6ta08457e</p>]]></description>
 </item>
 </channel></rss>
