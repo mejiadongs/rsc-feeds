@@ -3,7 +3,7 @@
 <title>RSC - Physical Chemistry Chemical Physics</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/cp</link>
 <description>RSC - Physical Chemistry Chemical Physics (via Crossref)</description>
-<lastBuildDate>Sat, 05 Dec 2026 20:40:29 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 07:47:25 +0000</lastBuildDate>
 <item>
 <title>Anode Chemisorption and Interfacial Charge Transfer: A Mechanistic Picture of HAT-CN as a Hole-Injection Layer in OLEDs</title>
 <link>https://doi.org/10.1039/d6cp03971e</link>
@@ -131,18 +131,18 @@
 <description><![CDATA[<p><b>Authors:</b> G. Tejaswini, Anjana E Sudheer, Amrendra Kumar, Muthu Vallinayagam, Pavan Kumar Perepu, Attila Cangi, Mani Lokamani, M Posselt, Matthias Zschornak, C Kamal, D. Amaranatha Reddy, D. Murali</p><p>Janus derivatives of 2H MX 2 (M = Mo/W; X = S/Se), namely MSSe, have already been experimentally realized and explored for applications in photocatalysis, photovoltaics, and optoelectronics. Focusing on...</p><p>DOI: 10.1039/d6cp02641a</p>]]></description>
 </item>
 <item>
-<title>Theoretical insights into endohedral-metal-regulated bonding and charge transport in polymeric C 60</title>
-<link>https://doi.org/10.1039/d6cp03867k</link>
-<guid isPermaLink="false">10.1039/d6cp03867k</guid>
-<pubDate>Thu, 03 Dec 2026 08:23:27 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Dingyi Zhou, Zhiyong Wang</p><p>Covalently connected fullerene sheets extend molecular C 60 into low-dimensional solids, yet how encapsulated metals alter intermolecular bonding and charge-transport properties remains unresolved. Herein, density functional theory (DFT) calculations are employed...</p><p>DOI: 10.1039/d6cp03867k</p>]]></description>
-</item>
-<item>
 <title>High thermoelectric performance of single-layer CdAsSe 3 enabled by strong anharmonic phonon scattering†</title>
 <link>https://doi.org/10.1039/d6cp03912j</link>
 <guid isPermaLink="false">10.1039/d6cp03912j</guid>
 <pubDate>Thu, 03 Dec 2026 08:23:27 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Won Seok Yun, Sang Wook Han, Myoung-Jae Lee</p><p>The exploration of two-dimensional (2D) materials with intrinsically low lattice thermal conductivity and excellent carrier transport has become an effective strategy for developing high-performance thermoelectric materials. In this work, we...</p><p>DOI: 10.1039/d6cp03912j</p>]]></description>
+</item>
+<item>
+<title>Theoretical insights into endohedral-metal-regulated bonding and charge transport in polymeric C 60</title>
+<link>https://doi.org/10.1039/d6cp03867k</link>
+<guid isPermaLink="false">10.1039/d6cp03867k</guid>
+<pubDate>Thu, 03 Dec 2026 08:23:27 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Dingyi Zhou, Zhiyong Wang</p><p>Covalently connected fullerene sheets extend molecular C 60 into low-dimensional solids, yet how encapsulated metals alter intermolecular bonding and charge-transport properties remains unresolved. Herein, density functional theory (DFT) calculations are employed...</p><p>DOI: 10.1039/d6cp03867k</p>]]></description>
 </item>
 <item>
 <title>Predictive Multiscale Quantum-Chemical Design of MOF-Based Optical Sensors</title>
@@ -668,12 +668,5 @@
 <guid isPermaLink="false">10.1039/d6cp03101c</guid>
 <pubDate>Mon, 23 Nov 2026 09:23:38 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Yi Luo, Yubo Lian, Feng Gao, Xingyan Ge, Zhongying Xu, Ying Tang, Gang Chen</p><p>MF inhibits Q235 steel in 5–20 wt% HCl. Neutral MF chemisorbs via N–Fe coordination; protonated MFH + /MFH 2+ physisorb electrostatically. High acidity increases protonation, causing efficiency decline. Combined adsorption protects steel.</p><p>DOI: 10.1039/d6cp03101c</p>]]></description>
-</item>
-<item>
-<title>Multi-functional quantum dots contribute to enhancing the performance of Li–S batteries: a first-principles investigation</title>
-<link>https://doi.org/10.1039/d6cp03417a</link>
-<guid isPermaLink="false">10.1039/d6cp03417a</guid>
-<pubDate>Sat, 21 Nov 2026 13:03:17 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Yutong Han, Yueyue Zhang, Danyang Liu, Ailin Zhang, Yixuan Gu, Hongmin Yu, Ming Dong, Zhao Wang, Hao Sun</p><p>A first-principles investigation shows that functionalized graphene quantum dots can enhance polysulfide conversion kinetics and lower the Li 2 S decomposition barrier, thereby mitigating shuttling from the source and improving sulfur utilization.</p><p>DOI: 10.1039/d6cp03417a</p>]]></description>
 </item>
 </channel></rss>
