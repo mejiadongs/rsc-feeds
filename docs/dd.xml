@@ -3,7 +3,21 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Mon, 07 Dec 2026 08:32:07 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 02:16:36 +0000</lastBuildDate>
+<item>
+<title>De novo design of naturalistic peptide binders from target sequence alone by a jointly fine-tuned encoder-decoder architecture</title>
+<link>https://doi.org/10.1039/d6dd00461j</link>
+<guid isPermaLink="false">10.1039/d6dd00461j</guid>
+<pubDate>Tue, 08 Dec 2026 01:23:18 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Doogie Oh, Yongdoo Park</p><p>General-purpose generative models for peptide binders remain a challenging goal because most current approaches rely on either target-specific fine-tuning or post-inference optimization. A span masked language model built on the...</p><p>DOI: 10.1039/d6dd00461j</p>]]></description>
+</item>
+<item>
+<title>AERIS: an Automated Extensional Rheology Imaging System for rapid, high-throughput characterization of soft materials</title>
+<link>https://doi.org/10.1039/d6dd00692b</link>
+<guid isPermaLink="false">10.1039/d6dd00692b</guid>
+<pubDate>Mon, 07 Dec 2026 14:36:33 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Gayatri Prakash, Bo Chan Seo, Aaron Zeng, Frank Gu</p><p>Rheological characterization provides key performance metrics for hydrogel formulations and pre-formulations. However, it remains a bottleneck in formulation optimization due to the long measurement times and limited throughput of conventional...</p><p>DOI: 10.1039/d6dd00692b</p>]]></description>
+</item>
 <item>
 <title>Evaluating Modular Retrieval-Augmented Generation Pipelines for Solid-State Electrolyte Knowledge Extraction</title>
 <link>https://doi.org/10.1039/d6dd00348f</link>
@@ -145,17 +159,10 @@
 <description><![CDATA[<p><b>Authors:</b> Qinyu Ma, Zelin Wu, Yuhao Zhou, Junpo He, Jianfeng Li</p><p>Contrastive-pretrained GATs coupled with NSGA-II enable interpretable, data-efficient multi-objective inverse design of polymer materials for advanced electronic applications.</p><p>DOI: 10.1039/d6dd00106h</p>]]></description>
 </item>
 <item>
-<title>AEGISS: Atomic Orbital and Entropy-Guided Inference for Active Space Selection in Quantum Chemistry</title>
+<title>AEGISS: atomic orbital and entropy-guided inference for active space selection in quantum chemistry</title>
 <link>https://doi.org/10.1039/d6dd00500d</link>
 <guid isPermaLink="false">10.1039/d6dd00500d</guid>
 <pubDate>Tue, 24 Nov 2026 13:43:02 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Fabio Tarocco, Pi A. B. Haase, Fabijan Pavosevic, Vijay Krishna, Leonardo Guidoni, Stefan Knecht, Martina Stella</p><p>In this work, we present AEGISS, an active-space selection framework inspired by both the AVAS (Atomic Valence Active Space) and AutoCAS methodologies. By combining orbital entropy analysis with atomic-orbital projections,...</p><p>DOI: 10.1039/d6dd00500d</p>]]></description>
-</item>
-<item>
-<title>Data generation for machine-learned force fields</title>
-<link>https://doi.org/10.1039/d6dd00059b</link>
-<guid isPermaLink="false">10.1039/d6dd00059b</guid>
-<pubDate>Mon, 23 Nov 2026 12:22:52 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Saffron Luxford, Connor Williamson, Shayantan Chaudhuri, Alex M. Ganose, Valerio Giuffrida, Julie Greensmith, Katherine Inzani</p><p>Beyond model architecture, training data largely determines the performance of machine-learned force fields. We review dataset generation and curation methods and propose an iterative workflow for developing force fields for functional materials.</p><p>DOI: 10.1039/d6dd00059b</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Fabio Tarocco, Pi A. B. Haase, Fabijan Pavošević, Vijay Krishna, Leonardo Guidoni, Stefan Knecht, Martina Stella</p><p>In this work, we present AEGISS, an active-space selection framework inspired by both the AVAS (Atomic Valence Active Space) and AutoCAS methodologies.</p><p>DOI: 10.1039/d6dd00500d</p>]]></description>
 </item>
 </channel></rss>

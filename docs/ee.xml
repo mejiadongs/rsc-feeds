@@ -3,7 +3,14 @@
 <title>RSC - Energy &amp; Environmental Science</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/ee</link>
 <description>RSC - Energy &amp; Environmental Science (via Crossref)</description>
-<lastBuildDate>Mon, 07 Dec 2026 08:31:25 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 02:16:17 +0000</lastBuildDate>
+<item>
+<title>Chemo-morphological interphase for durable lithium metal batteries</title>
+<link>https://doi.org/10.1039/d6ee06217b</link>
+<guid isPermaLink="false">10.1039/d6ee06217b</guid>
+<pubDate>Mon, 07 Dec 2026 17:09:23 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Young-Hoon Lee, Eunbin Park, Jin-Hee Kim, So Hee Kim, Jong-Seong Bae, Young Yong Kim, Hee Jeong Park, Fei-Fei Cao, Yung-Eun Sung, Seung-Ho Yu</p><p>A chemo-morphological interphase is formed on Li metal via an interacting DTBD/DEC precursor. Nanoporous morphology with inorganic–organic chemistry directs Li nucleation and growth, enabling stable cycling of high-areal-capacity Li metal batteries.</p><p>DOI: 10.1039/d6ee06217b</p>]]></description>
+</item>
 <item>
 <title>Quantitative correlation of solvent molecular structure with solvating power for electrolyte design in lithium metal batteries</title>
 <link>https://doi.org/10.1039/d6ee06061g</link>
@@ -166,11 +173,11 @@
 <description><![CDATA[<p><b>Authors:</b> He Yang, Chenyang Dai, Jiayi Huang, Shihua Li, Yinghui Sun, Meiwen Peng, Shenxiang Zhang, Jian Jin, Lin Jiang</p><p>Solar-driven separation–crystallization pump achieves direct lithium crystallization from raw salt-lake brine by synergistic evaporation negative pressure and capillary negative pressure.</p><p>DOI: 10.1039/d6ee04333j</p>]]></description>
 </item>
 <item>
-<title>Closing the Chloride Balance Constrains Direct Seawater Electrolysis from Cell to Process Level</title>
+<title>Closing the chloride balance constrains direct seawater electrolysis from the cell to process level</title>
 <link>https://doi.org/10.1039/d6ee07019a</link>
 <guid isPermaLink="false">10.1039/d6ee07019a</guid>
 <pubDate>Wed, 25 Nov 2026 08:23:26 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Benjamin Janotta, Thanh-Khiet Tran, Jenn-Kun Kuo, Hermann Tempel, Rüdiger-A. Eichel</p><p>Direct electrolysis of seawater and chloride-rich brines is widely pursued as a route to hydrogen that bypasses desalination, with intense effort directed at catalysts and membranes that suppress chlorine chemistry....</p><p>DOI: 10.1039/d6ee07019a</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Benjamin Janotta, Thanh-Khiet Tran, Jenn-Kun Kuo, Hermann Tempel, Rüdiger-A. Eichel</p><p>For steady operation, direct seawater electrolysis must purge chloride, which drains KOH, while chloride crossing the membrane splits the electrode pH. Together, these effects cost more than desalinating seawater first.</p><p>DOI: 10.1039/d6ee07019a</p>]]></description>
 </item>
 <item>
 <title>Tailoring the Spin State of Fe-Based Perovskite Cathodes for Fast Oxygen Electrocatalysis</title>
@@ -194,11 +201,11 @@
 <description><![CDATA[<p><b>Authors:</b> Haochen Gong, Yue Mao, Shaowei Wang, Siyu Fang, Shuai Hao, Jie Sun</p><p>Ligand-field reconstruction via bulk fluorine incorporation stabilizes the oxygen sublattice of LiCoO 2 , enabling outstanding cycling stability under a 4.7 V high cutoff voltage with suppressed surface reconstruction and chemomechanical degradation.</p><p>DOI: 10.1039/d6ee05635k</p>]]></description>
 </item>
 <item>
-<title>Passivating-Contact Robustness Governs Ultrathin TCO Integration in Perovskite-Silicon Tandem Solar Cells</title>
+<title>Passivating-contact robustness governs ultrathin TCO integration in perovskite–silicon tandem solar cells</title>
 <link>https://doi.org/10.1039/d6ee06151f</link>
 <guid isPermaLink="false">10.1039/d6ee06151f</guid>
 <pubDate>Tue, 24 Nov 2026 08:42:49 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Nan Sun, Vahdet Özyahni, Gaosheng Huang, Dennis Barton, Benjamin Klingebiel, A Jalil, Inhee Park, Rüdiger-A. Eichel, Florian Hausen, Juergen Huepkes, Alexander Eberst, Christoph J Brabec, Thomas Kirchartz, Kaining Ding</p><p>Ultrathin transparent conductive oxide (TCO) interlayers offer a promising route to reduce parasitic absorption and improve photocurrent generation in monolithic perovskite-silicon tandem solar cells. However, their integration places magnetron sputtering...</p><p>DOI: 10.1039/d6ee06151f</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Nan Sun, Vahdet Özyahni, Gaosheng Huang, Dennis Barton, Benjamin Klingebiel, Abdur Rehman Jalil, Inhee Park, Rüdiger-A. Eichel, Florian Hausen, Jürgen Hüpkes, Alexander Eberst, Christoph Brabec, Thomas Kirchartz, Kaining Ding</p><p>Robust silicon passivating contacts mitigate sputtering- and plasma-induced losses, enabling the integration of ultrathin IZO interlayers and efficiencies above 33% in perovskite–silicon tandem solar cells.</p><p>DOI: 10.1039/d6ee06151f</p>]]></description>
 </item>
 <item>
 <title>Exploring atom economy in a structured Rh–Ce–La catalyst for industrial-pressure ethanol oxidative steam reforming</title>
