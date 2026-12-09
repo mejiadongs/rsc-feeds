@@ -3,7 +3,7 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Tue, 08 Dec 2026 18:45:56 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 11:41:31 +0000</lastBuildDate>
 <item>
 <title>De novo design of naturalistic peptide binders from target sequence alone by a jointly fine-tuned encoder-decoder architecture</title>
 <link>https://doi.org/10.1039/d6dd00461j</link>
@@ -150,19 +150,5 @@
 <guid isPermaLink="false">10.1039/d6dd00181e</guid>
 <pubDate>Wed, 25 Nov 2026 01:23:33 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Ze-Heng Xia, yuanyuan Niu, Jinchang Xu, Zhenyou Wang, Guangyou Fang</p><p>Raman spectroscopy, as a pivotal molecular analysis tool, has a wide range of applications in multiple fields. The surge in Raman data generated during the experimental processes makes the automated...</p><p>DOI: 10.1039/d6dd00181e</p>]]></description>
-</item>
-<item>
-<title>Multi-objective inverse design of high-performance polymers via contrastive-pretrained graph attention networks and NSGA-II</title>
-<link>https://doi.org/10.1039/d6dd00106h</link>
-<guid isPermaLink="false">10.1039/d6dd00106h</guid>
-<pubDate>Tue, 24 Nov 2026 15:22:08 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Qinyu Ma, Zelin Wu, Yuhao Zhou, Junpo He, Jianfeng Li</p><p>Contrastive-pretrained GATs coupled with NSGA-II enable interpretable, data-efficient multi-objective inverse design of polymer materials for advanced electronic applications.</p><p>DOI: 10.1039/d6dd00106h</p>]]></description>
-</item>
-<item>
-<title>AEGISS: atomic orbital and entropy-guided inference for active space selection in quantum chemistry</title>
-<link>https://doi.org/10.1039/d6dd00500d</link>
-<guid isPermaLink="false">10.1039/d6dd00500d</guid>
-<pubDate>Tue, 24 Nov 2026 13:43:02 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Fabio Tarocco, Pi A. B. Haase, Fabijan Pavošević, Vijay Krishna, Leonardo Guidoni, Stefan Knecht, Martina Stella</p><p>In this work, we present AEGISS, an active-space selection framework inspired by both the AVAS (Atomic Valence Active Space) and AutoCAS methodologies.</p><p>DOI: 10.1039/d6dd00500d</p>]]></description>
 </item>
 </channel></rss>
