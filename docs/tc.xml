@@ -3,7 +3,28 @@
 <title>RSC - Journal of Materials Chemistry C</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/tc</link>
 <description>RSC - Journal of Materials Chemistry C (via Crossref)</description>
-<lastBuildDate>Wed, 09 Dec 2026 11:40:33 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 03:18:52 +0000</lastBuildDate>
+<item>
+<title>Three-Dimensional Deformable High-Density Flexible Liquid Metal Coils for Sensing, Communication, and Actuation</title>
+<link>https://doi.org/10.1039/d6tc03621j</link>
+<guid isPermaLink="false">10.1039/d6tc03621j</guid>
+<pubDate>Wed, 09 Dec 2026 12:23:08 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Hao Chen, Jie Zhou, Huiru Zhang, Lok Ting CHU, Weijin Guo</p><p>Flexible electromagnetic devices have attracted considerable attention owing to their promising applications in soft robotics, wearable electronics, and human-machine interaction. However, conventional rigid coils suffer from inherent limitations—including high elastic...</p><p>DOI: 10.1039/d6tc03621j</p>]]></description>
+</item>
+<item>
+<title>Multiresonant diindolophenazine deep-blue emitters with an ultra-narrow fluorescence spectrum</title>
+<link>https://doi.org/10.1039/d6tc03302d</link>
+<guid isPermaLink="false">10.1039/d6tc03302d</guid>
+<pubDate>Wed, 09 Dec 2026 11:56:59 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Maxim S. Mikhailov, Nikita O. Dubinets, Artem A. Trubitsyn, Roman S. Fedorenko, Vladislav G. Konstantinov, Vasilii A. Trukhanov, Dmitry I. Dominskiy, Artur L. Mannanov, Liya A. Poletavkina, Sergei A. Stakharny, Alexander V. Nuriev, Anatoly A. Morozov, Oleg V. Borshchev, Sergey A. Ponomarenko, Dmitry Yu. Paraschuk, Andrey Y. Sosorev</p><p>Following a “from molecular design to device” approach, a family of narrowband blue luminophores is computationally designed, synthesized, and evaluated in OLEDs.</p><p>DOI: 10.1039/d6tc03302d</p>]]></description>
+</item>
+<item>
+<title>Coupled piezovalley, piezomagnetic, and valley Hall effects in the A 2 Ti 2 Te 2 O (A=Li, Na, K) monolayers: insights from first-principles</title>
+<link>https://doi.org/10.1039/d6tc03042d</link>
+<guid isPermaLink="false">10.1039/d6tc03042d</guid>
+<pubDate>Wed, 09 Dec 2026 11:03:10 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Yanli Wang, Yi Ding</p><p>Altermagnets are an emerging class of magnetic materials that simultaneously exhibit compensated magnetism and symmetry-enforced spin splitting, offering novel opportunities in the fields of spintronics and valleytronics. In this work,...</p><p>DOI: 10.1039/d6tc03042d</p>]]></description>
+</item>
 <item>
 <title>Direct micropatterning of color-tunable perovskite nanocrystals by imprinting towards white light emission and physical unclonable function anti-counterfeiting labels</title>
 <link>https://doi.org/10.1039/d6tc03519a</link>
@@ -334,11 +355,11 @@
 <description><![CDATA[<p><b>Authors:</b> Qi Li, Tiantian Chen, Ping Wang, Xuefei Wang, Xidong Zhang, Feng Chen</p><p>A regulation strategy of free-electron reversal from TiO 2 to Ti 3 C 2 (RN) x is proposed to effectively raise the work function of Ti 3 C 2 MXene by replacing F terminations with RN groups, thereby improving the photocatalytic H 2 -evolution performance.</p><p>DOI: 10.1039/d6tc03018a</p>]]></description>
 </item>
 <item>
-<title>Enhanced Blue Color Purity and Green External Quantum Efficiency in Ultrathin PhOLEDs via Molecular Co-Deposition</title>
+<title>Enhanced blue color purity and green external quantum efficiency in ultrathin PhOLEDs via molecular co-deposition</title>
 <link>https://doi.org/10.1039/d6tc03251f</link>
 <guid isPermaLink="false">10.1039/d6tc03251f</guid>
 <pubDate>Mon, 30 Nov 2026 21:23:22 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jinsoo Joo, Sang Wook Song, Sang-hun Lee, Dong Hoon Choi, Jeongyong Kim</p><p>Simplifying tandem phosphorescent-doped/layered organic light-emitting diode (PhOLED) architectures through optimized charge- and energy-transfer layers is essential for improving device efficiency. In this study, Bis[2-(4,6-difluorophenyl)pyridinato-C2,N](picolinato)iridium(III) (FIrpic)-based blue PhOLEDs and Tris[2-phenylpyridine]iridium(III) (Ir(ppy)3)-based...</p><p>DOI: 10.1039/d6tc03251f</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Sang Wook Song, Sang-hun Lee, Dong Hoon Choi, Jeongyong Kim, Jinsoo Joo</p><p>Ultrathin emissive co-deposition layers of TCTA and phosphorescent dopants enable the fabrication of blue and green PhOLEDs. Molecular co-deposition enhances the external quantum efficiency of green PhOLEDs and the color purity of blue PhOLEDs.</p><p>DOI: 10.1039/d6tc03251f</p>]]></description>
 </item>
 <item>
 <title>Interlayer induced charge trap passivation of P-type silicon phthalocyanine organic thin-film transistors using a perfluorinated silicon phthalocyanine</title>
@@ -355,11 +376,11 @@
 <description><![CDATA[<p><b>Authors:</b> A. Omelyanchik, A. Provino, N. Yaacoub, G. Barucca, P. Manfrinetti, Ž. Fabriciová, A. Zeleňáková, S. Jovanović, C. Innocenti, C. Sangregorio, S. Laureti, P. Maltoni, D. Peddis</p><p>The auto-combustion heating pathway controls crystal chemistry and magnetism of Mg-doped iron oxide nanoparticles: fast heating yields a mixed-valence Mg-ferrite with a Verwey-like anomaly, slow heating a fully oxidized, cation-deficient ferrite.</p><p>DOI: 10.1039/d6tc02592g</p>]]></description>
 </item>
 <item>
-<title>On the role of the host-guest interaction in the spin conversion of Multi-Resonant TADF systems: a vibronic picture</title>
+<title>On the role of the host–guest interaction in the spin conversion of multi-resonant TADF systems: a vibronic picture</title>
 <link>https://doi.org/10.1039/d6tc03586h</link>
 <guid isPermaLink="false">10.1039/d6tc03586h</guid>
 <pubDate>Mon, 30 Nov 2026 13:43:13 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Silvia Cristofaro, Alessandro Landi, David Casanova, Yoann Olivier, Gaetano Ricci</p><p>Multi-Resonant Thermally Activated Delayed Fluorescence (MR-TADF) systems are valuable solutions to enhance the performance of light-emitting devices thanks to their narrow emission and small ΔEST. While TADF is often absent...</p><p>DOI: 10.1039/d6tc03586h</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Silvia Cristofaro, Alessandro Landi, David Casanova, Yoann Olivier, Gaetano Ricci</p><p>In this study, we demonstrate using computational modeling methods that host–guest exciplex states materials is not involved in reverse intersystem crossing in MR-TADF emitters which is rather assisted by vibronic coupling.</p><p>DOI: 10.1039/d6tc03586h</p>]]></description>
 </item>
 <item>
 <title>Overcoming the hole injection bottleneck in AgInS 2 /ZnS quantum dot LEDs via formamidinium bromide interface engineering</title>
@@ -444,54 +465,5 @@
 <guid isPermaLink="false">10.1039/d6tc90164f</guid>
 <pubDate>Thu, 26 Nov 2026 15:52:38 +0000</pubDate>
 <description><![CDATA[<p>DOI: 10.1039/d6tc90164f</p>]]></description>
-</item>
-<item>
-<title>Crystallization of halogenated rubrene films: the role of dewetting</title>
-<link>https://doi.org/10.1039/d6tc02767a</link>
-<guid isPermaLink="false">10.1039/d6tc02767a</guid>
-<pubDate>Wed, 25 Nov 2026 16:36:14 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Alexander Turchanin, Phillip Cedric Swienty, Lucas Queißert, Adrian Kishonti, Jonas Schröder, Wooik Jang, Johannes Benduhn, Hans Kleemann, Karl Leo</p><p>The performance of rubrene and its halogenated derivatives strongly depends on their crystalline properties. In this work, we explore thin-film annealing for this material class, focusing on the interplay of crystallization and dewetting.</p><p>DOI: 10.1039/d6tc02767a</p>]]></description>
-</item>
-<item>
-<title>Peripheral steric shielding of nitrogen/carbonyl-based MR-TADF emitters for enhanced efficiency and narrowband blue OLEDs</title>
-<link>https://doi.org/10.1039/d6tc02617f</link>
-<guid isPermaLink="false">10.1039/d6tc02617f</guid>
-<pubDate>Wed, 25 Nov 2026 16:24:09 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Wei Gao, Shi-Jie Ge, Hong-Yan Yan, Hai-Tian Yuan, Yang-Kun Qu, Dong-Ying Zhou, Liang-Sheng Liao, Zuo-Quan Jiang</p><p>Peripheral steric shielding enables efficient, narrowband blue MR-TADF OLEDs with excellent doping-concentration tolerance.</p><p>DOI: 10.1039/d6tc02617f</p>]]></description>
-</item>
-<item>
-<title>Precision top-down nanoengineering of vortex-state Fe-based nanodiscs via UV nanoimprint lithography</title>
-<link>https://doi.org/10.1039/d6tc03092k</link>
-<guid isPermaLink="false">10.1039/d6tc03092k</guid>
-<pubDate>Wed, 25 Nov 2026 16:23:12 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Bo Xu, Xiaofeng Chen, Kerong Chen, Xinyu Wang, Yushuang Cui, Xinxin Fu, Zongbin Hao, Xinghai Ning, Haixiong Ge</p><p>Decoupling lateral patterning from layer deposition enables reproducible Fe-based nanodiscs with low remanence and measurable MRI and magnetothermal responses.</p><p>DOI: 10.1039/d6tc03092k</p>]]></description>
-</item>
-<item>
-<title>Peripheral programming for thermally activated delayed fluorescence emitters to modulate the electroluminescence performance of solution-processable devices</title>
-<link>https://doi.org/10.1039/d6tc03516g</link>
-<guid isPermaLink="false">10.1039/d6tc03516g</guid>
-<pubDate>Wed, 25 Nov 2026 12:03:24 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Guimin Zhao, Tao Zhou, Yuheng Lou, Renjie Ji, Bichen Wang, Wenwen Tian, Yueming Sun, Wei Jiang</p><p>Interfacial exciplexes lower turn-on voltage but lower-energy exciplexes and through-space intramolecular charge-transfer states provide energy-loss pathways, which induce a decline in EQE for solution-processable OLEDs with X-4CzIPN emitters.</p><p>DOI: 10.1039/d6tc03516g</p>]]></description>
-</item>
-<item>
-<title>Molecular coordination engineering with trimesic acid enables 11.63%-efficient and 1500 h-stable wide-bandgap CsPbIBr 2 perovskite solar cells</title>
-<link>https://doi.org/10.1039/d6tc03120j</link>
-<guid isPermaLink="false">10.1039/d6tc03120j</guid>
-<pubDate>Wed, 25 Nov 2026 09:59:13 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jidong Deng, Jiao Xun, Xiang Tian, Hang Qiu, Menglin Zhang, Yanbing Mi, Ying Xiong, Dingbo Zhang</p><p>Trimesic acid (TMA) coordination engineering improves CsPbIBr 2 film quality and passivates defects, yielding an 11.63% PCE and 1.38 V V OC . The devices retain ∼94% efficiency after 1500 h, and the strategy also enables FAPbI 3 cells exceeding 26% PCE.</p><p>DOI: 10.1039/d6tc03120j</p>]]></description>
-</item>
-<item>
-<title>Tantalum incorporation in phosphate glasses: nonlinear optical properties and fs-laser-induced micromachining</title>
-<link>https://doi.org/10.1039/d6tc02853e</link>
-<guid isPermaLink="false">10.1039/d6tc02853e</guid>
-<pubDate>Wed, 25 Nov 2026 08:55:56 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> G. O. Campos, N. B. Marucci, R. Cunha, J. L. H. Clabel, J. V. S. Almeida, G. Batista, F. C. Cassanjes, G. Y. Poirier, L. Misoguti, C. R. Mendonça</p><p>Ta 2 O 5 -induced structural changes enhance the linear and nonlinear refractive indices of phosphate glasses while tuning their response to femtosecond laser processing.</p><p>DOI: 10.1039/d6tc02853e</p>]]></description>
-</item>
-<item>
-<title>Coupling optical-loss suppression and texture-controlled charge transport in ultrathin Bi 2 Te 3 far-infrared transparent conductors</title>
-<link>https://doi.org/10.1039/d6tc02886a</link>
-<guid isPermaLink="false">10.1039/d6tc02886a</guid>
-<pubDate>Wed, 25 Nov 2026 02:03:22 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Bin Wu, Gang Gao, Mubing Yu, Yi Huang, Kun Li, Chao Duan, Yang Xia, Bing Dai, Lei Yang, Jiaqi Zhu</p><p>Ultrathin-film engineering suppresses absorption and reflection losses in high- ε ∞ Bi 2 Te 3 . Strong c -axis texture enhances carrier transport, enabling far-infrared transparent conductors.</p><p>DOI: 10.1039/d6tc02886a</p>]]></description>
 </item>
 </channel></rss>

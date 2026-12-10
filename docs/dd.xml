@@ -3,7 +3,70 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Wed, 09 Dec 2026 11:41:31 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 03:19:07 +0000</lastBuildDate>
+<item>
+<title>A multi-route high-throughput workflow for 2D materials discovery</title>
+<link>https://doi.org/10.1039/d6dd00388e</link>
+<guid isPermaLink="false">10.1039/d6dd00388e</guid>
+<pubDate>Thu, 10 Dec 2026 02:43:10 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Shunbo Hu, Tianhao Su, Zihang Li, Jianxin Zhong, Tong-Yi Zhang</p><p>We compare three established candidate-generation routes, topological, layered, and hybrid, on a common library of 143,259 Materials Project bulk structures. Shared deduplication, CHGNet relaxation, and dimensionality checks enable a consistent...</p><p>DOI: 10.1039/d6dd00388e</p>]]></description>
+</item>
+<item>
+<title>Discovery of novel magnetic Y-Mn-B compounds via advanced machine learning guided framework</title>
+<link>https://doi.org/10.1039/d6dd00654j</link>
+<guid isPermaLink="false">10.1039/d6dd00654j</guid>
+<pubDate>Wed, 09 Dec 2026 14:43:08 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Weiyi Xia, Wei-Shen Tee, Maxim Moraru, Ying Wai Li, Cai Zhuang Wang</p><p>Rare-earth transition-metal borides offer critical structural motifs for permanent-magnet design; however, the manganese-rich regions within these compositional phase spaces remain largely unexplored. In this work, we develop an advanced machine-learning-assisted...</p><p>DOI: 10.1039/d6dd00654j</p>]]></description>
+</item>
+<item>
+<title>Bayesian optimization for constructing quantum control fields in optically-excited heterostructure nanomaterials</title>
+<link>https://doi.org/10.1039/d6dd00183a</link>
+<guid isPermaLink="false">10.1039/d6dd00183a</guid>
+<pubDate>Wed, 09 Dec 2026 14:30:04 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Marjuka F. Lazin, Christian R. Shelton, Simon N. Sandhofer, Bryan M. Wong</p><p>We present a high-dimensional machine learning framework based on Bayesian optimization (BO) for constructing optimal control fields to drive targeted quantum-state transitions in nanoscale heterostructures.</p><p>DOI: 10.1039/d6dd00183a</p>]]></description>
+</item>
+<item>
+<title>Regime-aware active learning for hybrid-functional bandgap prediction across a gap-unfiltered A2BB′O6 double-perovskite space</title>
+<link>https://doi.org/10.1039/d6dd00610h</link>
+<guid isPermaLink="false">10.1039/d6dd00610h</guid>
+<pubDate>Wed, 09 Dec 2026 14:03:04 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Hatef Shahmohamadi, Jiří Hostaš, Daya Gaur, Maicon Pierre Lourenço, Dennis Salahub</p><p>Hybrid-functional (HSE06) bandgap prediction across the chemical and structural diversity of oxide A2BB′O6 double perovskites is essential for application-driven screening of semiconductors but prohibitively expensive at scale. Many prior machine-learning...</p><p>DOI: 10.1039/d6dd00610h</p>]]></description>
+</item>
+<item>
+<title>Self-Documenting Chemical Experiments Through In Situ Recognition of Laboratory Actions</title>
+<link>https://doi.org/10.1039/d6dd00650g</link>
+<guid isPermaLink="false">10.1039/d6dd00650g</guid>
+<pubDate>Wed, 09 Dec 2026 13:48:17 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Carlo Baldassari, Alexandre A. Schoepfer, Federico Zipoli, Teo Laino, Jerome Waser</p><p>The reliable transfer of experimental knowledge is central to chemical discovery, yet much of the procedural information generated in wet laboratories is still captured as incomplete, unstructured, and manually written...</p><p>DOI: 10.1039/d6dd00650g</p>]]></description>
+</item>
+<item>
+<title>Back cover</title>
+<link>https://doi.org/10.1039/d6dd90062c</link>
+<guid isPermaLink="false">10.1039/d6dd90062c</guid>
+<pubDate>Wed, 09 Dec 2026 13:29:44 +0000</pubDate>
+<description><![CDATA[<p>DOI: 10.1039/d6dd90062c</p>]]></description>
+</item>
+<item>
+<title>Front cover</title>
+<link>https://doi.org/10.1039/d6dd90059c</link>
+<guid isPermaLink="false">10.1039/d6dd90059c</guid>
+<pubDate>Wed, 09 Dec 2026 13:25:10 +0000</pubDate>
+<description><![CDATA[<p>DOI: 10.1039/d6dd90059c</p>]]></description>
+</item>
+<item>
+<title>Inside front cover</title>
+<link>https://doi.org/10.1039/d6dd90060g</link>
+<guid isPermaLink="false">10.1039/d6dd90060g</guid>
+<pubDate>Wed, 09 Dec 2026 13:23:08 +0000</pubDate>
+<description><![CDATA[<p>DOI: 10.1039/d6dd90060g</p>]]></description>
+</item>
+<item>
+<title>Contents list</title>
+<link>https://doi.org/10.1039/d6dd90061e</link>
+<guid isPermaLink="false">10.1039/d6dd90061e</guid>
+<pubDate>Wed, 09 Dec 2026 13:22:13 +0000</pubDate>
+<description><![CDATA[<p>DOI: 10.1039/d6dd90061e</p>]]></description>
+</item>
 <item>
 <title>De novo design of naturalistic peptide binders from target sequence alone by a jointly fine-tuned encoder-decoder architecture</title>
 <link>https://doi.org/10.1039/d6dd00461j</link>
@@ -89,11 +152,11 @@
 <description><![CDATA[<p><b>Authors:</b> Leonardo B. Coelho, Luiza Bonin, Sajjad Akbarzadeh, Jon Ustarroz, Marjorie Olivier</p><p>Blind expert evaluation across an expertise gradient reveals that retrieval grounding eliminates fluent specialist errors invisible to non-experts.</p><p>DOI: 10.1039/d6dd00414h</p>]]></description>
 </item>
 <item>
-<title>Universal initial state preparation for first quantized quantum simulations</title>
+<title>Universal initial state preparation for first-quantized quantum simulations</title>
 <link>https://doi.org/10.1039/d6dd00529b</link>
 <guid isPermaLink="false">10.1039/d6dd00529b</guid>
 <pubDate>Fri, 27 Nov 2026 15:02:51 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jack Stephen Baker, Gaurav Saxena, Thi Ha Kyaw</p><p>Performing quantum simulations in the first-quantized formalism is an attractive resource-efficient alternative to second-quantized methods when using a large number $d$ of single-particle basis states. However, preparing initial states within...</p><p>DOI: 10.1039/d6dd00529b</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Jack S. Baker, Gaurav Saxena, Thi Ha Kyaw</p><p>A universal framework converts fixed-particle-number occupation superpositions into first-quantized states for fermions, bosons, and parastatistics. It combines deterministic Schur-label preparation with an inverse Schur transform.</p><p>DOI: 10.1039/d6dd00529b</p>]]></description>
 </item>
 <item>
 <title>Machine learning-guided tuning of coordination environment in tungsten single-atom catalysts for enhanced polysulfide conversion in Li–S batteries</title>
@@ -122,33 +185,5 @@
 <guid isPermaLink="false">10.1039/d6dd00821f</guid>
 <pubDate>Thu, 26 Nov 2026 07:04:12 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Mohammad M. Rastegardoost, Renato Durao, Hiroki Ohsaka, Frantz Le Devedec</p><p>An open-source syringe pen costing under US$200 dispenses 1 to 69 080 cP fluids at gram scale. Exchangeable pens on a tool-changing gantry give each material its own dispenser for automated formulation.</p><p>DOI: 10.1039/d6dd00821f</p>]]></description>
-</item>
-<item>
-<title>Robotic Powder Processing of Cu–VO₂ Composites for Enhanced Thermal Conductivity</title>
-<link>https://doi.org/10.1039/d6dd00221h</link>
-<guid isPermaLink="false">10.1039/d6dd00221h</guid>
-<pubDate>Wed, 25 Nov 2026 23:43:35 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Kotaro Ooya, Yoshiaki Kinemuchi, Toshikazu Yamada, Takaya Inoue, Don N. Futaba, Woosuck Shin</p><p>A robotic system for automated powder dispensing, grinding, and handling was developed for powder-metallurgy workflows. Its performance was demonstrated by fabricating and optimizing sintered Cu-VO2 composites for improved thermal transport....</p><p>DOI: 10.1039/d6dd00221h</p>]]></description>
-</item>
-<item>
-<title>∂-HyMD: A Massively Parallel Differentiable Molecular Dynamics Framework for Automatic Force-Field Optimization</title>
-<link>https://doi.org/10.1039/d6dd00485g</link>
-<guid isPermaLink="false">10.1039/d6dd00485g</guid>
-<pubDate>Wed, 25 Nov 2026 18:23:07 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Matteo Orlandi, Vinicius Firmino Firmino dos Santos, Henrique Cesar, Marco Pagliai, Thereza A. Soares, Michele Cascella</p><p>Driven by advanced high-performance computing architectures and GPU acceleration, classical molecular dynamics simulations are steadily breaking their boundaries in both time and size domains. However, their predictive fidelity remains anchored...</p><p>DOI: 10.1039/d6dd00485g</p>]]></description>
-</item>
-<item>
-<title>NAffinity: a nucleic acid–ligand binding affinity classifier</title>
-<link>https://doi.org/10.1039/d6dd00214e</link>
-<guid isPermaLink="false">10.1039/d6dd00214e</guid>
-<pubDate>Wed, 25 Nov 2026 16:40:41 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jason Andrew Amburn, Mood Mohan, Jerry M. Parks, Jeremy C. Smith</p><p>NAffinity uses machine learning and 3D structures to distinguish strong from weak binding in RNA-ligand and DNA-ligand complexes. It achieved 81.2% accuracy on 117 held-out test complexes.</p><p>DOI: 10.1039/d6dd00214e</p>]]></description>
-</item>
-<item>
-<title>A general deep learning processing scheme for high-fidelity enhancement of Raman spectra</title>
-<link>https://doi.org/10.1039/d6dd00181e</link>
-<guid isPermaLink="false">10.1039/d6dd00181e</guid>
-<pubDate>Wed, 25 Nov 2026 01:23:33 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Ze-Heng Xia, yuanyuan Niu, Jinchang Xu, Zhenyou Wang, Guangyou Fang</p><p>Raman spectroscopy, as a pivotal molecular analysis tool, has a wide range of applications in multiple fields. The surge in Raman data generated during the experimental processes makes the automated...</p><p>DOI: 10.1039/d6dd00181e</p>]]></description>
 </item>
 </channel></rss>
