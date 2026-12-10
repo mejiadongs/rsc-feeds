@@ -3,7 +3,21 @@
 <title>RSC - Physical Chemistry Chemical Physics</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/cp</link>
 <description>RSC - Physical Chemistry Chemical Physics (via Crossref)</description>
-<lastBuildDate>Thu, 10 Dec 2026 03:18:58 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 23:04:16 +0000</lastBuildDate>
+<item>
+<title>THE SORET EFFECT ON GROUNDS OF THERMODYNAMICS OF SOLUTIONS</title>
+<link>https://doi.org/10.1039/d6cp03629e</link>
+<guid isPermaLink="false">10.1039/d6cp03629e</guid>
+<pubDate>Thu, 10 Dec 2026 16:43:06 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Semen N. Semenov, Martin Schimpf</p><p>Thermodynamic theory of binary regular solutions is extended to non-isothermal systems. The concentration dependence of the Soret coefficient S T is expressed through equilibrium thermodynamic quantities and yields characteristics of...</p><p>DOI: 10.1039/d6cp03629e</p>]]></description>
+</item>
+<item>
+<title>The free-ion leg controls the computed selectivity of the [2.2.2] cryptand for K + , Cu 2+ and Ni 2+</title>
+<link>https://doi.org/10.1039/d6cp03697j</link>
+<guid isPermaLink="false">10.1039/d6cp03697j</guid>
+<pubDate>Thu, 10 Dec 2026 09:11:08 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Raul Flores</p><p>Computed selectivity comes out inverted, yet substituting one experimental term restores the correct order of the three metals. Refinements cancel only if they act equally on both legs.</p><p>DOI: 10.1039/d6cp03697j</p>]]></description>
+</item>
 <item>
 <title>Real-time kinetics of reactive oxygen species in glioblastoma and microglia cells detected by NMR relaxation in Earth's magnetic field</title>
 <link>https://doi.org/10.1039/d6cp03178a</link>
@@ -145,11 +159,11 @@
 <description><![CDATA[<p><b>Authors:</b> Piotr P Zarzycki, Marzena Łazarczyk, Karolina Kedra, Benjamin Gilbert</p><p>Dielectric relaxation spectroscopy measures the frequency-dependent complex permittivity of a sample in an oscillating electric field. For electrolyte solutions, it reveals both how many water molecules an ion removes from...</p><p>DOI: 10.1039/d6cp04099c</p>]]></description>
 </item>
 <item>
-<title>Single-orientation Crystalline Domains of Active Brownian Particles Lead to Collective Motions</title>
+<title>Single-orientation crystalline domains of active Brownian particles lead to collective motions</title>
 <link>https://doi.org/10.1039/d6cp01233g</link>
 <guid isPermaLink="false">10.1039/d6cp01233g</guid>
 <pubDate>Tue, 08 Dec 2026 04:02:53 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Cheng Yang, Qiandong Dai, Shun Xu, Xin Zhou</p><p>Active Brownian particles, even without attractive and anisotropic inter-particle interactions, undergo motility-induced phase separation (MIPS), with the high-density phase characterized by structurally ordered clusters as well as collective motion regions....</p><p>DOI: 10.1039/d6cp01233g</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Cheng Yang, Qiandong Dai, Shun Xu, Xin Zhou</p><p>Single-orientation crystalline domains in active Brownian particles coincide one-to-one with velocity-correlation regions. Edge active forces stabilize the domains, while net active forces and torques drive collective motion.</p><p>DOI: 10.1039/d6cp01233g</p>]]></description>
 </item>
 <item>
 <title>Mechanistic insights into ethanol conversion over Ni/Al2O3 catalysts by coupled DRIFTS-MS and TPO</title>
@@ -222,18 +236,18 @@
 <description><![CDATA[<p><b>Authors:</b> Aleksei Egorov</p><p>Normally strong and tough, steel—with iron as its base—falls prey to severe embrittlement when infiltrated by hydrogen; the insights into why are not well understood. This work explores how hydrogen...</p><p>DOI: 10.1039/d6cp01864e</p>]]></description>
 </item>
 <item>
-<title>Efficient Charge Transfer of a 3D Porous Flower-like Eu-doped ZnO Substrate for Fluorescence Quenching and SERS Enhancement</title>
+<title>Efficient charge transfer of a 3D porous flower-like Eu-doped ZnO substrate for fluorescence quenching and SERS enhancement</title>
 <link>https://doi.org/10.1039/d6cp03735f</link>
 <guid isPermaLink="false">10.1039/d6cp03735f</guid>
 <pubDate>Mon, 07 Dec 2026 07:03:41 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Shixin Li, Yunxia Wang, Jiacheng Yao, Ming Gao, Caiqin Han, Changchun Yan</p><p>Surface-enhanced Raman scattering (SERS) is a powerful analytical technique for trace detection, yet its practical implementation is often compromised by interfering fluorescent backgrounds. Herein, we report the fabrication of a...</p><p>DOI: 10.1039/d6cp03735f</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Shixin Li, Yunxia Wang, Jiacheng Yao, Ming Gao, Caiqin Han, Changchun Yan</p><p>3D Porous flower-like Eu-doped ZnO substrate quench fluorescence and enhance the SERS activity through effective charge transfer of Eu 3+ ions.</p><p>DOI: 10.1039/d6cp03735f</p>]]></description>
 </item>
 <item>
-<title>Anode Chemisorption and Interfacial Charge Transfer: A Mechanistic Picture of HAT-CN as a Hole-Injection Layer in OLEDs</title>
+<title>Anode chemisorption and interfacial charge transfer: a mechanistic picture of HAT-CN as a hole-injection layer in OLEDs</title>
 <link>https://doi.org/10.1039/d6cp03971e</link>
 <guid isPermaLink="false">10.1039/d6cp03971e</guid>
 <pubDate>Fri, 04 Dec 2026 16:42:51 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Hadi Abroshan, David J. Giesen, Paul Winget, Hyunwook Shaun Kwak, Mathew D Halls</p><p>The electron-accepting interlayer 1,4,5,8,9,11-hexaazatriphenylene-hexacarbonitrile (HAT-CN) improves hole injection at the indium tin oxide (ITO) anode in organic light-emitting diodes (OLEDs), yet whether this benefit arises from bulk doping, anode modification,...</p><p>DOI: 10.1039/d6cp03971e</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Hadi Abroshan, David J. Giesen, Paul Winget, H. Shaun Kwak, Mathew D. Halls</p><p>HAT-CN chemisorbs to the ITO anode through multiple nitrile groups, raising the local work function. Its high T g keeps the layer intact as the HTL interface broadens, where HAT-CN:HTL contact collapses the HOMO–LUMO gap to ∼0.5 eV.</p><p>DOI: 10.1039/d6cp03971e</p>]]></description>
 </item>
 <item>
 <title>Temperature dependent rate coefficients (230–360 K) for the reaction of atmospherically relevant hexenols with OH</title>
@@ -306,11 +320,11 @@
 <description><![CDATA[<p><b>Authors:</b> Amira Mounya Gharbi, Giacomo Fanciullo, Deep Sekhar Biswas, Bohdan Andreiuk, Luca Muccioli, Olivier CREGUT, Pascal Didier, Andrey S Klymchenko, Ivan Rivalta, Jérémie Léonard</p><p>In designing organic dye-loaded materials for efficient electronic excitation energy transport, a trade-off has to be reached to achieve a very short inter-dye distances and ultrafast dye-to-dye energy transfer, while...</p><p>DOI: 10.1039/d6cp02888h</p>]]></description>
 </item>
 <item>
-<title>Cyclization-Mediated Nonradiative Decay in Carbo[n]helicenes (n = 5–12): Reaction Path Analysis of Molecular Size Effects</title>
+<title>Cyclization-mediated nonradiative decay in carbo[ n ]helicenes ( n = 5–12): reaction path analysis of molecular size effects</title>
 <link>https://doi.org/10.1039/d6cp02892f</link>
 <guid isPermaLink="false">10.1039/d6cp02892f</guid>
 <pubDate>Fri, 04 Dec 2026 04:03:13 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Itsuki Kondo, Yu Harabuchi, Seiji Akiyama, Yuuya Nagata, Satoshi Maeda</p><p>Carbo[n]helicenes are helically fused polycyclic hydrocarbons that exhibit low fluorescence quantum yields and predominantly undergo triplet-mediated relaxation. However, their nonradiative decay paths remain unclear. To elucidate the relaxation process, we...</p><p>DOI: 10.1039/d6cp02892f</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Itsuki Kondo, Yu Harabuchi, Seiji Akiyama, Yuuya Nagata, Satoshi Maeda</p><p>Excited-state reaction path analysis identifies 6-membered-ring, 7-membered-ring, and outer-type cyclization paths for nonradiative decay from the triplet state in carbo[ n ]helicenes ( n = 5–12). Only [6]helicene favors the 7-membered-ring path.</p><p>DOI: 10.1039/d6cp02892f</p>]]></description>
 </item>
 <item>
 <title>Beyond simple solutions, the intrinsic nanoheterogeneous structure of non-ionic deep eutectic solvents and its effect on solvation</title>
@@ -425,11 +439,11 @@
 <description><![CDATA[<p>DOI: 10.1039/d6cp90222g</p>]]></description>
 </item>
 <item>
-<title>Designing Electronic Properties of Graphene by Controlled Sulphur Functionalization</title>
+<title>Designing electronic properties of graphene by controlled sulphur functionalization</title>
 <link>https://doi.org/10.1039/d6cp04009h</link>
 <guid isPermaLink="false">10.1039/d6cp04009h</guid>
 <pubDate>Wed, 02 Dec 2026 12:03:12 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Elie Haddad, Alain Rochefort</p><p>We have investigated the influence of grafting sulphur atoms on graphene along different direc- tions with the help of first principles DFT calculations performed within the generalized gradient approximation with...</p><p>DOI: 10.1039/d6cp04009h</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Elie Haddad, Alain Rochefort</p><p>With the help of first principles DFT calculations, we show that grafting sulphur atoms along specific directions in graphene induces potential energy barriers that mimic boundary conditions similar to finite graphene nanoribbons.</p><p>DOI: 10.1039/d6cp04009h</p>]]></description>
 </item>
 <item>
 <title>Dissociation in collisions between two rotationally excited hydrogen molecules</title>
@@ -467,11 +481,11 @@
 <description><![CDATA[<p><b>Authors:</b> Zhenyuan Li, Hengheng Zhao, Siqi Zhan, Zekun Lv, Qingsong Zhao, Wei Li, Weifeng Zhang, Liqun Zhang, Venkat Ganesan, Jun Liu</p><p>Molecular dynamics simulations link molecular structure with macroscopic properties in polymeric materials, but the computational cost of all-atom (AA) models motivates coarse-grained (CG) descriptions.</p><p>DOI: 10.1039/d6cp02764d</p>]]></description>
 </item>
 <item>
-<title>A First-Principles Study on the Oxygen Reduction Activity of Graphene Nanoribbon-Supported Single-Atom-Catalysts</title>
+<title>A first-principles study on the oxygen reduction activity of graphene nanoribbon-supported single-atom catalysts</title>
 <link>https://doi.org/10.1039/d6cp04309g</link>
 <guid isPermaLink="false">10.1039/d6cp04309g</guid>
 <pubDate>Wed, 02 Dec 2026 07:42:55 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Yuqing Tang, Xiangyu Zhu, Jiaxiang Wu, Erjun Kan, Cheng Zhan</p><p>The sluggish kinetics of the oxygen reduction reaction (ORR) and the high cost of Pt-based catalysts hinder fuel cell applications. Transition-metal-nitrogen-carbon (M-N-C) single-atom catalysts offer promising alternatives, but their activity...</p><p>DOI: 10.1039/d6cp04309g</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Yuqing Tang, Xiangyu Zhu, Jiaxiang Wu, Erjun Kan, Cheng Zhan</p><p>First-principles calculations and machine learning reveal how edge hydrogenation and axial OH coordination regulate ORR activity in graphene-nanoribbon-supported M–N 4 single-atom catalysts.</p><p>DOI: 10.1039/d6cp04309g</p>]]></description>
 </item>
 <item>
 <title>Evaporation of colloidal suspension droplets on slippery surfaces</title>
@@ -513,7 +527,7 @@
 <link>https://doi.org/10.1039/d6cp04243k</link>
 <guid isPermaLink="false">10.1039/d6cp04243k</guid>
 <pubDate>Tue, 01 Dec 2026 12:03:11 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Anton  A Tsarev, Ivan  V Shchus, Daniil A. Tyurin, Vladimir I. Feldman</p><p>Methylamine (MA) is an astrochemically important molecule, often considered one of the key precursors of biologically relevant compounds produced in the space ices under the action of highenergy radiation. In...</p><p>DOI: 10.1039/d6cp04243k</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Anton A. Tsarev, Ivan V. Shchus, Daniil A. Tyurin, Vladimir I. Feldman</p><p>The methylamine radical cation was found to be the key primary intermediate of the radiation-induced transformations of methylamine in noble gas matrices and its vibrational spectrum was characterized for the first time by combined EPR/FTIR studies.</p><p>DOI: 10.1039/d6cp04243k</p>]]></description>
 </item>
 <item>
 <title>Effects of post translational modifications on the conformation and stability of the SARS-CoV-2 envelope protein</title>
@@ -621,11 +635,11 @@
 <description><![CDATA[<p><b>Authors:</b> Yifan Zhang, Sumei Wu, Menhong Qian, Yao Liang, Zhihua Zhang, Hui Liu, Xiang Liu</p><p>Correction for ‘Effect of tetrahydrofuran on the conductive properties and light absorption properties of PEDOT:PSS’ by Yifan Zhang et al. , Phys. Chem. Chem. Phys. , 2026, 28 , 27372–27383, https://doi.org/10.1039/d6cp01918h.</p><p>DOI: 10.1039/d6cp90215d</p>]]></description>
 </item>
 <item>
-<title>Analysis of the reaction of boron trifluoride with water - Toward a better understanding of the difference between the Lewis basicity of water as an isolated molecule or as a bulk liquid</title>
+<title>Analysis of the reaction of boron trifluoride with water: toward a better understanding of the difference between the Lewis basicity of water as an isolated molecule and as a bulk liquid</title>
 <link>https://doi.org/10.1039/d6cp02520j</link>
 <guid isPermaLink="false">10.1039/d6cp02520j</guid>
 <pubDate>Thu, 26 Nov 2026 08:43:36 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Al Mokhtar Lamsabhi, Manuel Yanez, Pierre-Charles Maria, Jean-François Gal</p><p>Water is the green solvent par excellence, and boron trifluoride is a classical and useful Lewis acid largely used as a catalyst. Examination of the published data on the Lewis...</p><p>DOI: 10.1039/d6cp02520j</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Al Mokhtar Lamsabhi, Manuel Yáñez, Pierre-Charles Maria, Jean-François Gal</p><p>The dissolution of gaseous Lewis acid BF 3 in liquid water is studied using calorimetry and theoretical methods. The large heat of reaction is explained by the structuring of water around the H 2 O–BF 3 adduct.</p><p>DOI: 10.1039/d6cp02520j</p>]]></description>
 </item>
 <item>
 <title>Investigating the impact of halogenation on electron-induced reactions within guanine base-paired 2′-deoxycytidine-3′-monophosphate</title>

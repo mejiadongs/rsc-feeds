@@ -3,7 +3,14 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Thu, 10 Dec 2026 03:19:07 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 23:04:25 +0000</lastBuildDate>
+<item>
+<title>Gaussian Process Transfer Active Learning for Data-Efficient Gas Mixtures Adsorption Predictions in Metal Organic Frameworks (MOFs)</title>
+<link>https://doi.org/10.1039/d6dd00631k</link>
+<guid isPermaLink="false">10.1039/d6dd00631k</guid>
+<pubDate>Thu, 10 Dec 2026 19:03:16 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Ashiat Bakare, Etinosa Osaro, Krishnendu Mukherjee, Zhongyu Cheng, Alexander William Dowling, Yamil J Colon</p><p>Metal-organic frameworks (MOFs) are strong candidates for adsorption-based processes that are important for achieving global sustainable energy demands. The vast chemical and structural diversity of MOFs makes laboratory screening prohibitive,...</p><p>DOI: 10.1039/d6dd00631k</p>]]></description>
+</item>
 <item>
 <title>A multi-route high-throughput workflow for 2D materials discovery</title>
 <link>https://doi.org/10.1039/d6dd00388e</link>
@@ -89,11 +96,11 @@
 <description><![CDATA[<p><b>Authors:</b> limin Li, Mingzhe Li, Rui Su, Di Zhang, Xinyu Ma, Luxiang Lin, Aoni Xu, Hao Li, Piao Ma</p><p>The accelerated discovery of high-performance inorganic solid-state electrolytes (SSEs) is currently limited by the fragmented nature of experimental data buried within decades of unstructured academic literature. While Large Language Models...</p><p>DOI: 10.1039/d6dd00348f</p>]]></description>
 </item>
 <item>
-<title>Machine Learning for Predicting the Configuration of Small Molecules</title>
+<title>Machine learning for predicting the configuration of small molecules</title>
 <link>https://doi.org/10.1039/d6dd00766j</link>
 <guid isPermaLink="false">10.1039/d6dd00766j</guid>
 <pubDate>Mon, 07 Dec 2026 07:03:13 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Qingyi Zhu, Emma King-Smith</p><p>The 3-dimensional spatial arrangement of small molecules plays a key role in their measurable properties. Different stereoisomers can have vastly different biological effects, thus their determination is of upmost importance...</p><p>DOI: 10.1039/d6dd00766j</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Qingyi Zhu, Emma King-Smith</p><p>Discernment of optical rotation of natural products and related structures via machine learning.</p><p>DOI: 10.1039/d6dd00766j</p>]]></description>
 </item>
 <item>
 <title>Rongzai agent: A Large Language Model-Based Autonomous Assistant for Rietveld Refinement of Neutron Diffraction Data</title>
@@ -117,11 +124,11 @@
 <description><![CDATA[<p><b>Authors:</b> Srivathsan Poyyapakkam Sundar, Vibin Abraham, Bo Peng, Ayush Asthana</p><p>Progress in quantum algorithms for quantum chemistry requires not only algorithmic advances, but also the identification of chemically meaningful problems whose correlation structures provide controlled tests of quantum algorithms. Here,...</p><p>DOI: 10.1039/d6dd00873a</p>]]></description>
 </item>
 <item>
-<title>A traceable agentic framework for chemistry research query and analysis with ThermoML database</title>
+<title>A traceable agentic framework for chemistry research query and analysis with thermoML database</title>
 <link>https://doi.org/10.1039/d6dd00753h</link>
 <guid isPermaLink="false">10.1039/d6dd00753h</guid>
 <pubDate>Thu, 03 Dec 2026 16:22:59 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Yunkai Sun, Adwaith Ravichandran, Hassan Harb, Rajeev Surendran Assary, Brian J Ingram, Zhenzhen Yang</p><p>Reliable use of thermophysical databases in exploratory chemistry requires resolving heterogeneous identifiers, reconciling experimental conditions, and preserving numerical provenance across large, nested records. We present a hierarchical large language model...</p><p>DOI: 10.1039/d6dd00753h</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Yunkai Sun, Adwaith Ravichandran, Hassan Harb, Rajeev S. Assary, Brian J. Ingram, Zhenzhen Yang</p><p>Hierarchical agents adequately answer everyday chemistry-context-heavy dynamic research questions by turning ThermoML’s nested per-DOI records into replies with grounded, traceable values and reasoning traces.</p><p>DOI: 10.1039/d6dd00753h</p>]]></description>
 </item>
 <item>
 <title>Functional groups as chemical information in digital organic synthesis</title>

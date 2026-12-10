@@ -3,7 +3,35 @@
 <title>RSC - Chemical Science</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/sc</link>
 <description>RSC - Chemical Science (via Crossref)</description>
-<lastBuildDate>Thu, 10 Dec 2026 03:19:01 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 23:04:19 +0000</lastBuildDate>
+<item>
+<title>LiAlCl 4 -mediated cluster-anion regulation of argyrodite Li 6 PS 5 Cl for high-performance all-solid-state lithium batteries</title>
+<link>https://doi.org/10.1039/d6sc07860e</link>
+<guid isPermaLink="false">10.1039/d6sc07860e</guid>
+<pubDate>Thu, 10 Dec 2026 14:34:19 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Aiping Peng, Youliang Wang, Chuanbao Tu, Ze Zhang, Xuewen Wang, Hai Zhang, Fan Wang, Wanxing Li, Shujiang Ding, Lingfeng Zhu, Zhenyu Yang, Pan Xu</p><p>LiAlCl 4 modifies the local anion environment and improves interparticle contact in argyrodite Li 6 PS 5 Cl. The modified electrolyte reaches a room-temperature ionic conductivity of 5.54 mS cm −1 .</p><p>DOI: 10.1039/d6sc07860e</p>]]></description>
+</item>
+<item>
+<title>Direct C-H Amidation at C-2 and Dearomative Hydroamidation of Indoles: Divergent Light-Mediated Reactions</title>
+<link>https://doi.org/10.1039/d6sc06888j</link>
+<guid isPermaLink="false">10.1039/d6sc06888j</guid>
+<pubDate>Thu, 10 Dec 2026 09:42:48 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Daniel U Kleinjan, David T Mooney, Ai-Lan Lee</p><p>C-H Amidation of indoles at C-2 is currently challenging, unless directing groups are present to facilitate metal catalysis under elevated temperatures. In the absence of directing groups, C-H amidation methods...</p><p>DOI: 10.1039/d6sc06888j</p>]]></description>
+</item>
+<item>
+<title>Multi-scenario multi-objective optimization of coupled stack structure and operating conditions for vanadium redox flow batteries under a rated-power constraint</title>
+<link>https://doi.org/10.1039/d6sc07267d</link>
+<guid isPermaLink="false">10.1039/d6sc07267d</guid>
+<pubDate>Thu, 10 Dec 2026 09:42:01 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Longhui Ren, Weisha Cheng, Qiong Wang, Zhiyuan Jiang, Zhiguo Qu, Dengjia Wang, Yanfeng Liu</p><p>For vanadium redox flow batteries, optimisation favours five cells at lower current density for economic performance and supply stability. Six cells at higher current density are preferred for load adaptability and resource utilisation.</p><p>DOI: 10.1039/d6sc07267d</p>]]></description>
+</item>
+<item>
+<title>Unlocking a ternary sulfide superionic conductor with liquid-like dynamics via machine learning interatomic potential enabled structure search and phase diagram construction</title>
+<link>https://doi.org/10.1039/d6sc07094a</link>
+<guid isPermaLink="false">10.1039/d6sc07094a</guid>
+<pubDate>Thu, 10 Dec 2026 09:35:39 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Chaohong Guan, Yucheng Fu, Zhan Yu, Renyu Cai, Hong Zhu, Xiaoqin Zeng</p><p>Accelerating the exploration of crystal structure phase space by combined machine learning interatomic potential and swarm-intelligence algorithms.</p><p>DOI: 10.1039/d6sc07094a</p>]]></description>
+</item>
 <item>
 <title>Switching donor-acceptor alternating assembly to self-sorted heteroternary inclusion complex through host–guest complexation</title>
 <link>https://doi.org/10.1039/d6sc06149d</link>
@@ -187,11 +215,11 @@
 <description><![CDATA[<p><b>Authors:</b> Nikita A. Sidlyaruk, Andrey V. Smolobochkin, Dmitry N. Pelageev, Gulmira A. Kurbanova, Tanzilya S. Rizbayeva, Mikhail N. Khrizanforov, Olga B. Babaeva, Anna G. Strelnik, Vladimir I. Morozov, Anna P. Lyubina, Anastasiia S. Sapunova, Alexandra D. Voloshina, Daria P. Gerasimova, Almir S. Gazizov, Alexander R. Burilov, Michail A. Pudovik, Igor V. Alabugin, Oleg G. Sinyashin</p><p>Excited hydroxyquinones act as formal hydrogen donors, enabling a photocatalyst-free C–H addition to imines with quantum yields &gt;500 through an electron-upconversion chain that inverts the traditional oxidant role of quinones.</p><p>DOI: 10.1039/d6sc08188f</p>]]></description>
 </item>
 <item>
-<title>Full-Process Optimization of High-Throughput Experiments Data Quality</title>
+<title>Full-process optimization of high-throughput experimental data quality</title>
 <link>https://doi.org/10.1039/d6sc06731j</link>
 <guid isPermaLink="false">10.1039/d6sc06731j</guid>
 <pubDate>Thu, 03 Dec 2026 15:02:56 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jinzhe Cao, Zhuxin Li, Jia Xin, Gaohong He, Shengyang Tao</p><p>High throughput experimentation (HTE) is transforming chemical research by enabling rapid exploration of multidimensional reaction spaces. However, its value is determined not by the number of experiments, but by whether...</p><p>DOI: 10.1039/d6sc06731j</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Jinzhe Cao, Zhuxin Li, Jia Xin, Gaohong He, Shengyang Tao</p><p>High experimental throughput alone does not guarantee high-quality data. Coordinated optimization across the entire experimental workflow is essential for reliable and data-driven chemical discovery.</p><p>DOI: 10.1039/d6sc06731j</p>]]></description>
 </item>
 <item>
 <title>Prediction of solvent effects on reaction rates from H-bond parameters</title>
@@ -285,11 +313,11 @@
 <description><![CDATA[<p><b>Authors:</b> Sebastian Kissel, Marcel Nicolas Perner, Rok Narobe, Martin Klein, Bertram Cezanne, Philipp Schnieders, Volker Derdau, Siegfried R. Waldvogel</p><p>An electrochemical protocol for the reductive amination of various ketones and aldehydes with primary amines and pyrrolidine under galvanostatic conditions is established. Readily available and inexpensive electrode materials, such as...</p><p>DOI: 10.1039/d6sc07283f</p>]]></description>
 </item>
 <item>
-<title>Vulcanized Polystyrene Molecular Brushes as Versatile Active Fillers for Polymer Gel Electrolytes</title>
+<title>Vulcanized polystyrene molecular brushes as versatile active fillers for polymer gel electrolytes</title>
 <link>https://doi.org/10.1039/d6sc07497a</link>
 <guid isPermaLink="false">10.1039/d6sc07497a</guid>
 <pubDate>Wed, 02 Dec 2026 09:03:13 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Yin Cui, Xuehan Gao, Shenghao Lin, Zheng Qin, Tao Lin, Jinlun Wu</p><p>Lithium metal batteries are severely plagued by sluggish lithium ion (Li + ) transport and unstable anode/electrolyte interfaces in polymer gel electrolytes. Herein, a class of reactive vulcanized polystyrene molecular...</p><p>DOI: 10.1039/d6sc07497a</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Yin Cui, Xuehan Gao, Shenghao Lin, Zheng Qin, Tao Lin, Jinlun Wu</p><p>Vulcanized polystyrene molecular brushes act as reactive fillers in polymer gel electrolytes, enhancing fast Li + transport, promoting the formation of a Li 2 S-containing interphase, and enabling long-term stable cycling for lithium metal full cells.</p><p>DOI: 10.1039/d6sc07497a</p>]]></description>
 </item>
 <item>
 <title>Printed electrochemical and optical sensors on textiles: limitations and opportunities</title>
