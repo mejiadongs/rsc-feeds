@@ -3,7 +3,7 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Thu, 10 Dec 2026 23:04:25 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 15:22:11 +0000</lastBuildDate>
 <item>
 <title>Gaussian Process Transfer Active Learning for Data-Efficient Gas Mixtures Adsorption Predictions in Metal Organic Frameworks (MOFs)</title>
 <link>https://doi.org/10.1039/d6dd00631k</link>
@@ -75,11 +75,11 @@
 <description><![CDATA[<p>DOI: 10.1039/d6dd90061e</p>]]></description>
 </item>
 <item>
-<title>De novo design of naturalistic peptide binders from target sequence alone by a jointly fine-tuned encoder-decoder architecture</title>
+<title>De novo design of naturalistic peptide binders from target sequence alone by a jointly fine-tuned encoder–decoder architecture</title>
 <link>https://doi.org/10.1039/d6dd00461j</link>
 <guid isPermaLink="false">10.1039/d6dd00461j</guid>
 <pubDate>Tue, 08 Dec 2026 01:23:18 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Doogie Oh, Yongdoo Park</p><p>General-purpose generative models for peptide binders remain a challenging goal because most current approaches rely on either target-specific fine-tuning or post-inference optimization. A span masked language model built on the...</p><p>DOI: 10.1039/d6dd00461j</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Doogie Oh, Yongdoo Park</p><p>Seq2seq models with ESM-2 encoders were fine-tuned on protein–peptide pairs. The models can generate candidate peptide binders from a target protein sequence alone without requiring structural information or a predefined peptide length.</p><p>DOI: 10.1039/d6dd00461j</p>]]></description>
 </item>
 <item>
 <title>AERIS: an Automated Extensional Rheology Imaging System for rapid, high-throughput characterization of soft materials</title>
@@ -121,7 +121,7 @@
 <link>https://doi.org/10.1039/d6dd00873a</link>
 <guid isPermaLink="false">10.1039/d6dd00873a</guid>
 <pubDate>Thu, 03 Dec 2026 21:43:25 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Srivathsan Poyyapakkam Sundar, Vibin Abraham, Bo Peng, Ayush Asthana</p><p>Progress in quantum algorithms for quantum chemistry requires not only algorithmic advances, but also the identification of chemically meaningful problems whose correlation structures provide controlled tests of quantum algorithms. Here,...</p><p>DOI: 10.1039/d6dd00873a</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Srivathsan Poyyapakkam Sundar, Vibin Abraham, Bo Peng, Ayush Asthana</p><p>Chemically motivated strongly correlated systems reveal the importance of operator-pool design and adaptive subspace construction in quantum algorithms.</p><p>DOI: 10.1039/d6dd00873a</p>]]></description>
 </item>
 <item>
 <title>A traceable agentic framework for chemistry research query and analysis with thermoML database</title>
@@ -171,26 +171,5 @@
 <guid isPermaLink="false">10.1039/d6dd00509h</guid>
 <pubDate>Fri, 27 Nov 2026 12:02:46 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Wenwu Zhang, Hailin Gong, Zijun Yang, Yan Dong, Jiayi Qin, Zelin Chen, Yang Wang, Haozhi Wang, Yida Deng</p><p>A SISSO-derived descriptor links local coordination with activity, offering guidance for designing efficient Li–S battery cathode catalysts.</p><p>DOI: 10.1039/d6dd00509h</p>]]></description>
-</item>
-<item>
-<title>Fragment-constrained ionic liquid screening with a compositional Gaussian process surrogate and an uncertainty-aware multi-objective acquisition function</title>
-<link>https://doi.org/10.1039/d6dd00373g</link>
-<guid isPermaLink="false">10.1039/d6dd00373g</guid>
-<pubDate>Thu, 26 Nov 2026 15:22:51 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Zeting Wu, Haoyang Li, Shifa Zhong</p><p>CF-BILD combines fragment-constrained ion-pair enumeration, compositional Gaussian-process uncertainty, feasibility-weighted multiobjective ranking and transparent stability triage for ionic-liquid screening.</p><p>DOI: 10.1039/d6dd00373g</p>]]></description>
-</item>
-<item>
-<title>Evidence guides relation-specific transfer of experimental knowledge in materials science</title>
-<link>https://doi.org/10.1039/d6dd00666c</link>
-<guid isPermaLink="false">10.1039/d6dd00666c</guid>
-<pubDate>Thu, 26 Nov 2026 14:50:46 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Sissi Feng, Yuchen Han, Yang Bai</p><p>A model trained on 22 lithium salts predicted the conductivity of an unseen salt within the temperature and concentration ranges of the source data. A few data points from the new system show whether such transfer can be trusted.</p><p>DOI: 10.1039/d6dd00666c</p>]]></description>
-</item>
-<item>
-<title>Formulator-pen: a modular dispensing mechanism and automated robotic platform for high-viscosity liquid handling in self-driving laboratories</title>
-<link>https://doi.org/10.1039/d6dd00821f</link>
-<guid isPermaLink="false">10.1039/d6dd00821f</guid>
-<pubDate>Thu, 26 Nov 2026 07:04:12 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Mohammad M. Rastegardoost, Renato Durao, Hiroki Ohsaka, Frantz Le Devedec</p><p>An open-source syringe pen costing under US$200 dispenses 1 to 69 080 cP fluids at gram scale. Exchangeable pens on a tool-changing gantry give each material its own dispenser for automated formulation.</p><p>DOI: 10.1039/d6dd00821f</p>]]></description>
 </item>
 </channel></rss>
