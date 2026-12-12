@@ -3,7 +3,21 @@
 <title>RSC - Physical Chemistry Chemical Physics</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/cp</link>
 <description>RSC - Physical Chemistry Chemical Physics (via Crossref)</description>
-<lastBuildDate>Fri, 11 Dec 2026 15:22:03 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 09:44:32 +0000</lastBuildDate>
+<item>
+<title>C 3 B monolayer as a high-resolution platform for DNA nucleobase sensing: A comparative DFT-NEGF study with graphene, C 3 N, and C 6 BN</title>
+<link>https://doi.org/10.1039/d6cp04261a</link>
+<guid isPermaLink="false">10.1039/d6cp04261a</guid>
+<pubDate>Fri, 11 Dec 2026 22:43:12 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Sitansh Sharma, Vasudeo Babar, Abdul Rajjak Shaikh, Hosna Jabbari, Romina Oliva, Mohit Chawla, Luigi Cavallo</p><p>Developing high-sensitivity, two-dimensional biosensors for DNA sequencing remains a critical frontier in bio-nanoelectronics. Using density functional theory (DFT) coupled with non-equilibrium Green's function (NEGF) formalisms, we systematically investigate the sensing...</p><p>DOI: 10.1039/d6cp04261a</p>]]></description>
+</item>
+<item>
+<title>Symmetry and Topology in Wavepacket Dynamics near Conical Intersections</title>
+<link>https://doi.org/10.1039/d6cp02507b</link>
+<guid isPermaLink="false">10.1039/d6cp02507b</guid>
+<pubDate>Fri, 11 Dec 2026 17:23:08 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Christopher Daggett, Jonathan Rawlinson, Lukas Muechler</p><p>Whether topology directly shapes chemical dynamics remains an open question in theoretical chemistry. The issue arises because degeneracies of adiabatic electronic states can generate nontrivial topological structure, and such degeneracies...</p><p>DOI: 10.1039/d6cp02507b</p>]]></description>
+</item>
 <item>
 <title>The Infrared Spectra and Aromaticity of the Polycyclic Aromatic Hydrocarbon (PAH) Helicene and Circulene Families: Considerations of Non-Planar PAHs</title>
 <link>https://doi.org/10.1039/d6cp04306b</link>
@@ -411,18 +425,18 @@
 <description><![CDATA[<p><b>Authors:</b> G. Tejaswini, Anjana E Sudheer, Amrendra Kumar, Muthu Vallinayagam, Pavan Kumar Perepu, Attila Cangi, Mani Lokamani, M Posselt, Matthias Zschornak, C Kamal, D. Amaranatha Reddy, D. Murali</p><p>Janus derivatives of 2H MX 2 (M = Mo/W; X = S/Se), namely MSSe, have already been experimentally realized and explored for applications in photocatalysis, photovoltaics, and optoelectronics. Focusing on...</p><p>DOI: 10.1039/d6cp02641a</p>]]></description>
 </item>
 <item>
-<title>Theoretical insights into endohedral-metal-regulated bonding and charge transport in polymeric C 60</title>
-<link>https://doi.org/10.1039/d6cp03867k</link>
-<guid isPermaLink="false">10.1039/d6cp03867k</guid>
-<pubDate>Thu, 03 Dec 2026 08:23:27 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Dingyi Zhou, Zhiyong Wang</p><p>Encapsulated Li and Sc atoms direct the polymerization of C 60 into distinct 2D networks, regulating charge transfer, band gaps, infrared absorption, and thermoelectric transport.</p><p>DOI: 10.1039/d6cp03867k</p>]]></description>
-</item>
-<item>
 <title>High thermoelectric performance of single-layer CdAsSe 3 enabled by strong anharmonic phonon scattering</title>
 <link>https://doi.org/10.1039/d6cp03912j</link>
 <guid isPermaLink="false">10.1039/d6cp03912j</guid>
 <pubDate>Thu, 03 Dec 2026 08:23:27 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Won Seok Yun, Sang Wook Han, Myoung-Jae Lee</p><p>Two-dimensional single-layer CdAsSe 3 delivers similarly high thermoelectric performance for both p-type and n-type carriers.</p><p>DOI: 10.1039/d6cp03912j</p>]]></description>
+</item>
+<item>
+<title>Theoretical insights into endohedral-metal-regulated bonding and charge transport in polymeric C 60</title>
+<link>https://doi.org/10.1039/d6cp03867k</link>
+<guid isPermaLink="false">10.1039/d6cp03867k</guid>
+<pubDate>Thu, 03 Dec 2026 08:23:27 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Dingyi Zhou, Zhiyong Wang</p><p>Encapsulated Li and Sc atoms direct the polymerization of C 60 into distinct 2D networks, regulating charge transfer, band gaps, infrared absorption, and thermoelectric transport.</p><p>DOI: 10.1039/d6cp03867k</p>]]></description>
 </item>
 <item>
 <title>Predictive multiscale quantum-chemical design of MOF-based optical sensors</title>
@@ -605,54 +619,5 @@
 <guid isPermaLink="false">10.1039/d6cp02267g</guid>
 <pubDate>Mon, 30 Nov 2026 07:03:43 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Fangjin Chang, Qiao Wang, Kaili Kuang, Wei Peng</p><p>The borophene-based metasurface absorber achieves near-perfect absorption at 1550 nm, with tunable anisotropic responses, polarization sensitivity, and excellent angular stability.</p><p>DOI: 10.1039/d6cp02267g</p>]]></description>
-</item>
-<item>
-<title>The Chemical Stiffness of Adsorbed Layers: From Isotherms to Rate Laws</title>
-<link>https://doi.org/10.1039/d6cp03824g</link>
-<guid isPermaLink="false">10.1039/d6cp03824g</guid>
-<pubDate>Fri, 27 Nov 2026 22:43:32 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Benedikt Axel Brandes</p><p>Adsorption isotherms are fitted with a catalogue of named equations that are treated as unrelated models, and the fitted constants carry over neither to other isotherms nor to the rate...</p><p>DOI: 10.1039/d6cp03824g</p>]]></description>
-</item>
-<item>
-<title>The effect of Mn/Fe co-doping on charge transport, dielectric relaxation, and magnetic properties of LaNiO 3 nanoparticles</title>
-<link>https://doi.org/10.1039/d6cp02938h</link>
-<guid isPermaLink="false">10.1039/d6cp02938h</guid>
-<pubDate>Fri, 27 Nov 2026 15:21:06 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> B. Unal, Y. Slimani, A. Baykal, M. A. Almessiere, M. A. Gondal</p><p>AC conductivity exhibits dispersive behavior governed by Jonscher’s universal power law. The x = 0.04 and 0.08 NPs exhibit optimized charge transport and candidates for multifunctional electronic applications.</p><p>DOI: 10.1039/d6cp02938h</p>]]></description>
-</item>
-<item>
-<title>Interfacial reconstruction in twisted diamane revealed by machine-learned potentials</title>
-<link>https://doi.org/10.1039/d6cp04061f</link>
-<guid isPermaLink="false">10.1039/d6cp04061f</guid>
-<pubDate>Fri, 27 Nov 2026 15:13:06 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Wenwu Jiang, Hekai Bu</p><p>An NEP model enables large-scale simulations of twisted bilayer diamane, capturing the structural evolution from the unrelaxed moiré pattern to the reconstructed interface at 300 K.</p><p>DOI: 10.1039/d6cp04061f</p>]]></description>
-</item>
-<item>
-<title>Systemic model of photocatalytic CO 2 reduction: from photo-induced carriers to solar fuels</title>
-<link>https://doi.org/10.1039/d6cp03727e</link>
-<guid isPermaLink="false">10.1039/d6cp03727e</guid>
-<pubDate>Fri, 27 Nov 2026 11:55:58 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Nan Chen, Yimin Xuan, Zhonghui Zhu</p><p>A systemic model simulates the full-chain photocatalytic CO 2 reduction process from photo-induced carriers to solar fuels.</p><p>DOI: 10.1039/d6cp03727e</p>]]></description>
-</item>
-<item>
-<title>A versatile fluorescent probe for CMC determination, microviscosity measurement, and cell discrimination</title>
-<link>https://doi.org/10.1039/d6cp02239a</link>
-<guid isPermaLink="false">10.1039/d6cp02239a</guid>
-<pubDate>Fri, 27 Nov 2026 11:43:03 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Shalini Dyagala, Pallavi Sandal, Ayan Chakrabortty, Sanjeev Regula, Mohammed Muzaffar-Ur Rehman, Sankaranarayanan Murugesan, Balaram Ghosh, Tanmay Chatterjee, Subit Kumar Saha</p><p>A new multi-directional fluorescent probe for measuring CMCs of a diverse range of surfactants, for assessing microviscosity of various micellar and biomolecular systems, and for differentiating cancer cells from normal cells has been presented.</p><p>DOI: 10.1039/d6cp02239a</p>]]></description>
-</item>
-<item>
-<title>Stable ruby-red plasmonic pigments optimized through single particle optical control of core-shell gold nanoparticles</title>
-<link>https://doi.org/10.1039/d6cp02634f</link>
-<guid isPermaLink="false">10.1039/d6cp02634f</guid>
-<pubDate>Fri, 27 Nov 2026 11:42:49 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Yoann Prado, Claire Abadie, Hervé Cruguel, Olivier Pluchery</p><p>Precise control of interparticle interactions in gold nanoparticles (AuNPs) assemblies is critical for controlling their plasmonic properties and especially their color in coatings and films. Ruby-red coating with vivid colors...</p><p>DOI: 10.1039/d6cp02634f</p>]]></description>
-</item>
-<item>
-<title>Orbital-selective correlations and intermediate-coupling 4f electronic states in Ce–Ni–Si intermetallics from charge-self-consistent many-body calculations</title>
-<link>https://doi.org/10.1039/d6cp03413f</link>
-<guid isPermaLink="false">10.1039/d6cp03413f</guid>
-<pubDate>Fri, 27 Nov 2026 03:03:26 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Ru-song Li, Jin-tao Wang, Fei Wang, Zheng Xie, Xiao-hua Zhou, Deng-wu Wang</p><p>Charge-self-consistent DFT+DMFT with CT-HYB solver uncovers orbital-selective correlation dichotomy of Ce 4f j =5/2,7/2 manifolds in Ce–Ni–Si intermetallics. Ce 4f lies in intermediate coupling, while crystal-field-split Ni 3d follows LS coupling.</p><p>DOI: 10.1039/d6cp03413f</p>]]></description>
 </item>
 </channel></rss>

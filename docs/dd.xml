@@ -3,7 +3,14 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Fri, 11 Dec 2026 15:22:11 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 09:44:36 +0000</lastBuildDate>
+<item>
+<title>Machine-Learning Interatomic Potentials Provide Transferable Physicochemical Representations for Molecular pKa Prediction</title>
+<link>https://doi.org/10.1039/d6dd00858e</link>
+<guid isPermaLink="false">10.1039/d6dd00858e</guid>
+<pubDate>Fri, 11 Dec 2026 16:02:58 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Qiaolin Gou, Qun Su, Hui Zhang, Mengzhe Dai, Yu Kang, Chang-Yu Hsieh, Huanxiang Liu, Jike Wang, Tingjun Hou</p><p>Machine-learning interatomic potentials (MLIPs) learn structured physicochemical representations from quantum-chemical potential-energy landscapes, but whether these pretrained representations provide a consequential starting point for end-to-end experimental property learning, and how they...</p><p>DOI: 10.1039/d6dd00858e</p>]]></description>
+</item>
 <item>
 <title>Gaussian Process Transfer Active Learning for Data-Efficient Gas Mixtures Adsorption Predictions in Metal Organic Frameworks (MOFs)</title>
 <link>https://doi.org/10.1039/d6dd00631k</link>
@@ -157,19 +164,5 @@
 <guid isPermaLink="false">10.1039/d6dd00414h</guid>
 <pubDate>Mon, 30 Nov 2026 12:27:26 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Leonardo B. Coelho, Luiza Bonin, Sajjad Akbarzadeh, Jon Ustarroz, Marjorie Olivier</p><p>Blind expert evaluation across an expertise gradient reveals that retrieval grounding eliminates fluent specialist errors invisible to non-experts.</p><p>DOI: 10.1039/d6dd00414h</p>]]></description>
-</item>
-<item>
-<title>Universal initial state preparation for first-quantized quantum simulations</title>
-<link>https://doi.org/10.1039/d6dd00529b</link>
-<guid isPermaLink="false">10.1039/d6dd00529b</guid>
-<pubDate>Fri, 27 Nov 2026 15:02:51 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jack S. Baker, Gaurav Saxena, Thi Ha Kyaw</p><p>A universal framework converts fixed-particle-number occupation superpositions into first-quantized states for fermions, bosons, and parastatistics. It combines deterministic Schur-label preparation with an inverse Schur transform.</p><p>DOI: 10.1039/d6dd00529b</p>]]></description>
-</item>
-<item>
-<title>Machine learning-guided tuning of coordination environment in tungsten single-atom catalysts for enhanced polysulfide conversion in Li–S batteries</title>
-<link>https://doi.org/10.1039/d6dd00509h</link>
-<guid isPermaLink="false">10.1039/d6dd00509h</guid>
-<pubDate>Fri, 27 Nov 2026 12:02:46 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Wenwu Zhang, Hailin Gong, Zijun Yang, Yan Dong, Jiayi Qin, Zelin Chen, Yang Wang, Haozhi Wang, Yida Deng</p><p>A SISSO-derived descriptor links local coordination with activity, offering guidance for designing efficient Li–S battery cathode catalysts.</p><p>DOI: 10.1039/d6dd00509h</p>]]></description>
 </item>
 </channel></rss>
