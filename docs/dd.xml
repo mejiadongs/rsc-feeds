@@ -3,7 +3,14 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Sun, 13 Dec 2026 21:55:22 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 14:28:49 +0000</lastBuildDate>
+<item>
+<title>Mapping Unconventional Chemical Space for Near-Infrared Organic Emitters with Tailored Photophysical Properties</title>
+<link>https://doi.org/10.1039/d6dd00878j</link>
+<guid isPermaLink="false">10.1039/d6dd00878j</guid>
+<pubDate>Mon, 14 Dec 2026 13:04:06 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> R. Nikhitha, Sandhyarani Pal, Pachaiyappan Rajamalli, Anirban Mondal</p><p>Near-infrared (NIR) organic emitters are vital for advanced optoelectronic, optical communication, and bioimaging technologies, yet designing molecules that simultaneously achieve long-wavelength emission and controlled excited-state dynamics remains hindered by the...</p><p>DOI: 10.1039/d6dd00878j</p>]]></description>
+</item>
 <item>
 <title>Machine-Learning Interatomic Potentials Provide Transferable Physicochemical Representations for Molecular pKa Prediction</title>
 <link>https://doi.org/10.1039/d6dd00858e</link>
@@ -117,11 +124,11 @@
 <description><![CDATA[<p><b>Authors:</b> Qingmeng LI, Hao Wang, Dongbo Xiong, rong Du, Zhengde ZHANG, Jiajun Zhong, Wenhai Ji, Hao Hu, Yiyu Zhang, Bolun Zhang, Hong Wang, Yongfeng Zhu, Fazhi QI, Junrong Zhang</p><p>Neutron diffraction (ND) is essential for determining atomic positions, thereby revealing microscopic structures. However, traditional Rietveld refinement of ND data is manual and expertise-dependent, hindering automated analysis. To address this...</p><p>DOI: 10.1039/d6dd00489j</p>]]></description>
 </item>
 <item>
-<title>Surrogate-Gated Generation and Foundation-Model Embeddings for Bayesian Materials Design</title>
+<title>Surrogate-gated generation and foundation-model embeddings for Bayesian materials design</title>
 <link>https://doi.org/10.1039/d6dd00590j</link>
 <guid isPermaLink="false">10.1039/d6dd00590j</guid>
 <pubDate>Fri, 04 Dec 2026 14:03:01 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Sk Md Ahnaf Akif Alvi, Jan Janssen, Danny Perez, Douglas Allaire, Raymundo Arroyave</p><p>Closed-loop materials discovery iterates between proposing candidate structures and evaluating their properties, and property evaluation dominates the cost. In the generative variant, a learned prior proposes candidate crystals and a...</p><p>DOI: 10.1039/d6dd00590j</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Sk Md Ahnaf Akif Alvi, Jan Janssen, Danny Perez, Douglas Allaire, Raymundo Arróyave</p><p>A Gaussian process on frozen foundation-model embeddings selects which generated crystals reach an expensive property calculation. Generators steered by reinforcement learning then match ungated fine-tuning with 2 to 7 times fewer oracle calls.</p><p>DOI: 10.1039/d6dd00590j</p>]]></description>
 </item>
 <item>
 <title>Strongly correlated chemical test systems for quantum algorithms</title>
@@ -156,7 +163,7 @@
 <link>https://doi.org/10.1039/d6dd00391e</link>
 <guid isPermaLink="false">10.1039/d6dd00391e</guid>
 <pubDate>Mon, 30 Nov 2026 13:03:17 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Víctor Sabanza Gil, Matéo Tatzber, Jeff Guo, Jeremy Luterbacher, Philippe Schwaller</p><p>Generative molecular design promises to accelerate drug and materials discovery through the proposal of optimized candidates for given molecular properties. However, current models still struggle to incorporate key synthetic constraints...</p><p>DOI: 10.1039/d6dd00391e</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Víctor Sabanza-Gil, Matéo Tatzber, Jeff Guo, Jeremy S. Luterbacher, Philippe Schwaller</p><p>We bring reaction conditions into the molecular generative design loop. The proposed molecules have synthetic routes that enforce or avoid chosen solvents, reagents and catalysts, letting users tailor the design to custom experimental needs.</p><p>DOI: 10.1039/d6dd00391e</p>]]></description>
 </item>
 <item>
 <title>Retrieval augmentation improves reliability of large language models for specialist instrumentation: a three-stage evaluation using the scanning vibrating electrode technique</title>
