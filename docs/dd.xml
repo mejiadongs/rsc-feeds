@@ -3,7 +3,21 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Mon, 14 Dec 2026 14:28:49 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 14:09:04 +0000</lastBuildDate>
+<item>
+<title>From AI agents for materials science to agentic materials science: evaluating autonomy, evidence and decision rights</title>
+<link>https://doi.org/10.1039/d6dd00774k</link>
+<guid isPermaLink="false">10.1039/d6dd00774k</guid>
+<pubDate>Tue, 15 Dec 2026 11:57:43 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Shuai Lv, Muyuan Peng, Yufan Yao, Yihong Zhang, Lizhong Fu, Yan Yu, Jing Peng, Changzheng Wu, Shizhe Jiao, Wei Hu</p><p>This review proposes DAC criteria, MAS-6 profiles, and the AME matrix to assess scientific autonomy in materials AI agents. It highlights the limits of architectural complexity and the need for grounded, world-model-enabled systems.</p><p>DOI: 10.1039/d6dd00774k</p>]]></description>
+</item>
+<item>
+<title>AI-guided discovery for low-resource peptide engineering using evolutionary scale modeling</title>
+<link>https://doi.org/10.1039/d6dd00832a</link>
+<guid isPermaLink="false">10.1039/d6dd00832a</guid>
+<pubDate>Tue, 15 Dec 2026 07:03:37 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Leo Andrekson, Robin Rydbergh, Rocío Mercado, Michaela Wenzel</p><p>Data scarcity is a major bottleneck in artificial intelligence (AI)-guided peptide engineering, where experimental training sets often contain only tens to a few hundred sequences, and it is difficult to...</p><p>DOI: 10.1039/d6dd00832a</p>]]></description>
+</item>
 <item>
 <title>Mapping Unconventional Chemical Space for Near-Infrared Organic Emitters with Tailored Photophysical Properties</title>
 <link>https://doi.org/10.1039/d6dd00878j</link>
@@ -117,11 +131,11 @@
 <description><![CDATA[<p><b>Authors:</b> Qingyi Zhu, Emma King-Smith</p><p>Discernment of optical rotation of natural products and related structures via machine learning.</p><p>DOI: 10.1039/d6dd00766j</p>]]></description>
 </item>
 <item>
-<title>Rongzai agent: A Large Language Model-Based Autonomous Assistant for Rietveld Refinement of Neutron Diffraction Data</title>
+<title>Rongzai agent: a large language model-based autonomous assistant for Rietveld refinement of neutron diffraction data</title>
 <link>https://doi.org/10.1039/d6dd00489j</link>
 <guid isPermaLink="false">10.1039/d6dd00489j</guid>
 <pubDate>Fri, 04 Dec 2026 22:43:42 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Qingmeng LI, Hao Wang, Dongbo Xiong, rong Du, Zhengde ZHANG, Jiajun Zhong, Wenhai Ji, Hao Hu, Yiyu Zhang, Bolun Zhang, Hong Wang, Yongfeng Zhu, Fazhi QI, Junrong Zhang</p><p>Neutron diffraction (ND) is essential for determining atomic positions, thereby revealing microscopic structures. However, traditional Rietveld refinement of ND data is manual and expertise-dependent, hindering automated analysis. To address this...</p><p>DOI: 10.1039/d6dd00489j</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Qingmeng Li, Hao Wang, Dongbo Xiong, Rong Du, Zhengde Zhang, Jiajun Zhong, Wenhai Ji, Hao Hu, Yiyu Zhang, Bolun Zhang, Hong Wang, Yongfeng Zhu, Fazhi Qi, Junrong Zhang</p><p>Rongzai is the first intelligent agent for autonomous NPD Rietveld refinement. It integrates an LLM with expert refinement knowledge and matches or surpasses two human specialists in refinement quality.</p><p>DOI: 10.1039/d6dd00489j</p>]]></description>
 </item>
 <item>
 <title>Surrogate-gated generation and foundation-model embeddings for Bayesian materials design</title>
@@ -157,19 +171,5 @@
 <guid isPermaLink="false">10.1039/d6dd00327c</guid>
 <pubDate>Wed, 02 Dec 2026 17:57:28 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Arkanil Roy, Young Woo Kim, Heidi Klem</p><p>QMzyme is a Python package that automates systematic generation of QM-based enzyme models, enabling rigorous evaluation of how model construction decisions affect computed outcomes while improving reproducibility and transparency.</p><p>DOI: 10.1039/d6dd00327c</p>]]></description>
-</item>
-<item>
-<title>Synthesis-constrained molecular design with direct optimization of reaction conditions</title>
-<link>https://doi.org/10.1039/d6dd00391e</link>
-<guid isPermaLink="false">10.1039/d6dd00391e</guid>
-<pubDate>Mon, 30 Nov 2026 13:03:17 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Víctor Sabanza-Gil, Matéo Tatzber, Jeff Guo, Jeremy S. Luterbacher, Philippe Schwaller</p><p>We bring reaction conditions into the molecular generative design loop. The proposed molecules have synthetic routes that enforce or avoid chosen solvents, reagents and catalysts, letting users tailor the design to custom experimental needs.</p><p>DOI: 10.1039/d6dd00391e</p>]]></description>
-</item>
-<item>
-<title>Retrieval augmentation improves reliability of large language models for specialist instrumentation: a three-stage evaluation using the scanning vibrating electrode technique</title>
-<link>https://doi.org/10.1039/d6dd00414h</link>
-<guid isPermaLink="false">10.1039/d6dd00414h</guid>
-<pubDate>Mon, 30 Nov 2026 12:27:26 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Leonardo B. Coelho, Luiza Bonin, Sajjad Akbarzadeh, Jon Ustarroz, Marjorie Olivier</p><p>Blind expert evaluation across an expertise gradient reveals that retrieval grounding eliminates fluent specialist errors invisible to non-experts.</p><p>DOI: 10.1039/d6dd00414h</p>]]></description>
 </item>
 </channel></rss>
