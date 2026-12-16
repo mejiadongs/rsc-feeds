@@ -3,7 +3,28 @@
 <title>RSC - Chemical Science</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/sc</link>
 <description>RSC - Chemical Science (via Crossref)</description>
-<lastBuildDate>Tue, 15 Dec 2026 14:08:53 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 08:42:20 +0000</lastBuildDate>
+<item>
+<title>Enhanced Abiotic RNA Homopolymer Formation in Recirculated Microdroplet Reactions</title>
+<link>https://doi.org/10.1039/d6sc04660f</link>
+<guid isPermaLink="false">10.1039/d6sc04660f</guid>
+<pubDate>Tue, 15 Dec 2026 16:23:12 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Samantha E Pryor, Morgan F Schaller, Jacob T. Shelley</p><p>The air-water boundary of Earth’s oceans is a global reservoir for organic-compound accumulation and surficial chemistry. Sea-spray aerosols offer largely unexplored kinetic and thermodynamic advantages for chemical reactions and provide...</p><p>DOI: 10.1039/d6sc04660f</p>]]></description>
+</item>
+<item>
+<title>El Agente Gráfico: A Semantic Execution Runtime for Scientific Agents</title>
+<link>https://doi.org/10.1039/d6sc06851k</link>
+<guid isPermaLink="false">10.1039/d6sc06851k</guid>
+<pubDate>Tue, 15 Dec 2026 15:51:04 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Jiaru Bai, Abdulrahman Aldossary, Thomas Swanick, Marcel Müller, Yeonghun Kang, Changhyeok Choi, Naruki Yoshikawa, Zijian Zhang, Jin Won Lee, Tsz Ko, Aiwei Yin, Mohammad Ghazivakili, Chris Crebolder, Varinia Bernales, Alan Aspuru-Guzik</p><p>Scientific agents built on large language models (LLMs) need a consistent way to manage state across computational and experimental tools. We present El Agente Gráfico, a semantic execution runtime that...</p><p>DOI: 10.1039/d6sc06851k</p>]]></description>
+</item>
+<item>
+<title>Coherent Recrossing Challenges Mechanistic Interpretations from Surface Hopping</title>
+<link>https://doi.org/10.1039/d6sc07301h</link>
+<guid isPermaLink="false">10.1039/d6sc07301h</guid>
+<pubDate>Tue, 15 Dec 2026 15:00:44 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Juan Alberto Guzman Abrego, Anik Mukhopadhyay, Rafael Souza Mattos, Josene M Toldo, Mario Barbatti</p><p>Surface hopping is widely used to assign mechanisms in ultrafast molecular photodynamics, yet the resulting mechanistic picture can become strongly method-dependent when electronic coherence survives across recurrent nonadiabatic interactions. We...</p><p>DOI: 10.1039/d6sc07301h</p>]]></description>
+</item>
 <item>
 <title>Divergent access to aza-sulfur( vi ) functionality from aryl sulfonium salts via energy transfer catalysis</title>
 <link>https://doi.org/10.1039/d6sc07761g</link>
@@ -194,11 +215,11 @@
 <description><![CDATA[<p><b>Authors:</b> Teppei Takahara, Junichi Usuba, Shinpei Kusaka, Hiroaki Iguchi, Wataru Kosaka, Hitoshi Miyasaka, Ryotaro Matsuda</p><p>An interdigitated-layer metal–organic framework incorporating [3.3]metacyclophane as a surrogate for isophthalate exhibits high hydrophobicity without sacrificing adsorption capacity.</p><p>DOI: 10.1039/d6sc06730a</p>]]></description>
 </item>
 <item>
-<title>Regulating Anode/Cathode Interphases and Electrolyte Flammability via a Trifunctional Phosphate Additive for High-Voltage Lithium Metal Batteries</title>
+<title>Regulating anode/cathode interphases and electrolyte flammability via a trifunctional phosphate additive for high-voltage lithium metal batteries</title>
 <link>https://doi.org/10.1039/d6sc08060j</link>
 <guid isPermaLink="false">10.1039/d6sc08060j</guid>
 <pubDate>Tue, 08 Dec 2026 11:22:52 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Xiao Liu, Yaning Jia #, Yazhou Chen, Yunpeng Guo, Yutong Zhang, Yanli Yu, Jianwen Zhou, Sui Dong, Donglei Guo, Naiteng Wu, Guilong Liu, Xianming Liu, Shimou Chen, Peng Zhang</p><p>Interfacial stability between electrodes and electrolytes, together with device safety, constitutes a central frontier for the energy-storage community. Yet simultaneously constructing stable electrode/electrolyte interphases and attaining intrinsic safety in lithium...</p><p>DOI: 10.1039/d6sc08060j</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Xiao Liu, Yaning Jia, Yazhou Chen, Yunpeng Guo, Yutong Zhang, Yanli Yu, Jianwen Zhou, Dong Sui, Donglei Guo, Naiteng Wu, Guilong Liu, Xianming Liu, Shimou Chen, Peng Zhang</p><p>A tri-functional additive, vinylphosphonic acid dimethyl ester, was designed to form a robust SEI on Li metal, tailors the CEI on NCM811, and impart flame retardant, enabling high-loading Li‖NCM811 cells to retain 91.4% capacity after 300 cycles.</p><p>DOI: 10.1039/d6sc08060j</p>]]></description>
 </item>
 <item>
 <title>Total synthesis of defined post-translational modified DBD-Myc transcription factor reveals phosphorylation-dependent oligomerization and DNA interactions</title>
@@ -352,7 +373,7 @@
 <link>https://doi.org/10.1039/d6sc07316f</link>
 <guid isPermaLink="false">10.1039/d6sc07316f</guid>
 <pubDate>Thu, 03 Dec 2026 08:43:01 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Mikhail Batov, Neel Deroukhkar, Thayalan Rajeshkumar, Rosario Scopelliti, Ivica Zivkovic, Laurent Maron, Marinella Mazzanti</p><p>Multimetallic cooperativity between metal centres provides a route to multielectron activation of N 2 , but well-defined dinitrogen complexes containing more than two metal centres remain extremely rare. Here, we report a...</p><p>DOI: 10.1039/d6sc07316f</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Mikhail Batov, Neel Deorukhkar, Thayalan Rajeshkumar, Rosario Scopelliti, Ivica Zivkovic, Laurent Maron, Marinella Mazzanti</p><p>A binucleating phenolate ligand promotes the controlled assembly of four uranium( iii ) centers enabling cooperative multielectron reduction of azobenzene and N 2 . Substrate sterics and solvent nature are key in determining the reaction outcome.</p><p>DOI: 10.1039/d6sc07316f</p>]]></description>
 </item>
 <item>
 <title>DNA-Encoded Chemical Diversification of mRNA Display Libraries</title>
@@ -444,61 +465,5 @@
 <guid isPermaLink="false">10.1039/d6sc07149j</guid>
 <pubDate>Wed, 02 Dec 2026 07:03:22 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Hui-Xing Shu, Liang-Liang Wu, Shuo Xu, Wai-Pong To, Lili Du, Xiao-Yong Chang, David Lee Phillips, Chi-Ming Che</p><p>Carbo[ n ]helicene-ethynylene ( n = 4–9) gold( i ) complexes reveal how π-conjugation tunes triplet states and exciton localization (delocalized S 1 vs. localized T 1 ), achieving circularly polarized fluorescence and phosphorescence.</p><p>DOI: 10.1039/d6sc07149j</p>]]></description>
-</item>
-<item>
-<title>Metal complexes targeting amyloidogenic proteins in neurodegeneration: shared mechanisms and therapeutic opportunities</title>
-<link>https://doi.org/10.1039/d6sc08009j</link>
-<guid isPermaLink="false">10.1039/d6sc08009j</guid>
-<pubDate>Tue, 01 Dec 2026 16:03:28 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Grace Leech, Tim Storr</p><p>We discuss the use of metal complexes as modulators of Alzheimer’s disease (AD) and Parkinson’s disease (PD) and emphasize the potential of multifunctional compounds that target multiple pathological hallmarks with a single molecular scaffold.</p><p>DOI: 10.1039/d6sc08009j</p>]]></description>
-</item>
-<item>
-<title>A multiple-performance record-breaking deep-ultraviolet nonlinear optical crystal assembled from non-π-conjugated cyclic modules</title>
-<link>https://doi.org/10.1039/d6sc06737a</link>
-<guid isPermaLink="false">10.1039/d6sc06737a</guid>
-<pubDate>Tue, 01 Dec 2026 16:03:28 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Haotian Tian, Pifu Gong, Haochen Li, Hongrui Liu, Bing Li, Qian Wu, Tao Yan, Ning Ye, Min Luo, Mingjun Xia</p><p>Based on a C 3 non-π-conjugated cyclic module, a new NLO crystal, C 3 H 6 O 3 , was obtained, which exhibits a strong SHG effect, large birefringence, short UV cutoff and PM limit, setting multiple performance records for non-π-conjugated DUV NLO crystals.</p><p>DOI: 10.1039/d6sc06737a</p>]]></description>
-</item>
-<item>
-<title>Unraveling the impact of interlayer charge separation on photocatalytic O 2 evolution in layered oxyiodides</title>
-<link>https://doi.org/10.1039/d6sc07495b</link>
-<guid isPermaLink="false">10.1039/d6sc07495b</guid>
-<pubDate>Tue, 01 Dec 2026 13:22:48 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Reiya Takahashi, Hajime Suzuki, Makoto Ogawa, Yusuke Ishii, Osamu Tomita, Akinobu Nakada, Shunsuke Nozawa, Akinori Saeki, Ryu Abe</p><p>This study reveals the role of interlayer charge separation in enhancing photocatalytic O 2 evolution in layered oxyiodides through electronic structure engineering using cation substitutions.</p><p>DOI: 10.1039/d6sc07495b</p>]]></description>
-</item>
-<item>
-<title>Switching nonradiative relaxation pathways in amino maleimides through structure and solvent</title>
-<link>https://doi.org/10.1039/d6sc06310a</link>
-<guid isPermaLink="false">10.1039/d6sc06310a</guid>
-<pubDate>Tue, 01 Dec 2026 12:43:44 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Kexin Pan, Mohammad Salehi, Jack Dalton, Reza Omidyan, Vasilios G. Stavros</p><p>Ultrafast spectroscopy and excited-state calculations reveal how alkylamino-to-arylamino substitution switches the dominant decay pathway in maleimides from solvent-assisted relaxation to intrinsic torsion/stretch-driven conical-intersection decay.</p><p>DOI: 10.1039/d6sc06310a</p>]]></description>
-</item>
-<item>
-<title>Bisallylation–double cyclization entry to 1-azaspirocyclic systems and conformation-guided total synthesis of cephalotaxine-type alkaloids</title>
-<link>https://doi.org/10.1039/d6sc06644e</link>
-<guid isPermaLink="false">10.1039/d6sc06644e</guid>
-<pubDate>Tue, 01 Dec 2026 12:22:59 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Yuting Zhao, Tianyu Wang, Xiangyu Zhang</p><p>A bisallylation–double cyclization strategy enables efficient construction of 1-azaspirocyclic frameworks and conformation-guided racemic total synthesis of cephalotaxine-type alkaloids.</p><p>DOI: 10.1039/d6sc06644e</p>]]></description>
-</item>
-<item>
-<title>Enzymatic H2AK119Ub nucleosome reconstruction reveals DNA-anchoring role of USP16 BUZ domain essential for nucleosomal deubiquitination</title>
-<link>https://doi.org/10.1039/d6sc05469b</link>
-<guid isPermaLink="false">10.1039/d6sc05469b</guid>
-<pubDate>Tue, 01 Dec 2026 12:02:56 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Yun Liu, Zaozhen He, Mengqi Ding, Meixuan Xin, Xin Chen, Akejiang Adeerjiang, Qi Shu, Huasong Ai</p><p>A practical E1–E2–E3 cascade enables site-specific preparation of H2AK119Ub nucleosomes. Biochemical analyses reveal that the USP16 BUZ domain promotes nucleosomal deubiquitination by anchoring USP16 to nucleosomal DNA.</p><p>DOI: 10.1039/d6sc05469b</p>]]></description>
-</item>
-<item>
-<title>Photophysics of organic radical anions in solution: from sub-picosecond to nanosecond excited-state lifetimes</title>
-<link>https://doi.org/10.1039/d6sc07371a</link>
-<guid isPermaLink="false">10.1039/d6sc07371a</guid>
-<pubDate>Tue, 01 Dec 2026 09:56:23 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Johannes Wega, Paula Schmalenbach, Johannes C. B. Dietschreit, Leticia González, Eric Vauthey</p><p>Vastly different excited-state lifetimes were measured with several radical anions in room-temperature liquids. High-level quantum-chemical calculations suggest that this disparity stems from the nature of the lowest excited state.</p><p>DOI: 10.1039/d6sc07371a</p>]]></description>
-</item>
-<item>
-<title>Shared chemistry and complementarity between water microdroplets and arc plasmas in prebiotic chemistry on early Earth</title>
-<link>https://doi.org/10.1039/d6sc07730g</link>
-<guid isPermaLink="false">10.1039/d6sc07730g</guid>
-<pubDate>Tue, 01 Dec 2026 01:23:16 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Sining Li, Shuwen Xie, Min Zhang, Feng Yuan, Yuxin Leng, Yupeng Li, Yuanji Gao</p><p>Water microdroplets and arc plasmas share reactive ions and exhibit redox reactivity. In early Earth marine storms, lightning may have supplied energy and reactive species to high-field microdroplet interfaces, enabling prebiotic reactions.</p><p>DOI: 10.1039/d6sc07730g</p>]]></description>
 </item>
 </channel></rss>

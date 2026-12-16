@@ -3,7 +3,21 @@
 <title>RSC - Materials Horizons</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/mh</link>
 <description>RSC - Materials Horizons (via Crossref)</description>
-<lastBuildDate>Tue, 15 Dec 2026 14:08:29 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 08:41:55 +0000</lastBuildDate>
+<item>
+<title>Emerging Electronic Functionalities in High-Entropy Oxide Thin Films</title>
+<link>https://doi.org/10.1039/d6mh02026g</link>
+<guid isPermaLink="false">10.1039/d6mh02026g</guid>
+<pubDate>Tue, 15 Dec 2026 17:43:02 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Hao Luo, Ji Zhang, Yongxin Lyu, Parkarsh Kumar, Yunlong Sun, Siyuan Zhang, Chaoyun Zhang, Nagarajan Valanoor, Danyang Wang</p><p>High-entropy oxides (HEOs) have emerged as a rapidly developing class of materials owing to their vast compositional design space and unconventional functionalities. Although early research primarily focused on bulk HEOs,...</p><p>DOI: 10.1039/d6mh02026g</p>]]></description>
+</item>
+<item>
+<title>Autonomous Optimization of Complex Oxides for Thermochemical Fuel Production</title>
+<link>https://doi.org/10.1039/d6mh01874b</link>
+<guid isPermaLink="false">10.1039/d6mh01874b</guid>
+<pubDate>Tue, 15 Dec 2026 15:50:33 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Shuiping Gong, Mingcheng Li, Han Hao, Zhenhao Zhou, Yi Li, Xiaobo Liao, Cheng Fang, Jian Deng, Jiangang He, Wenpei Gao, Yakun Yuan, Tao Deng, Chaochao Dun, Runxia Cai, Zhenpeng Yao</p><p>Two-step thermochemical cycles for H2O and CO2 splitting offer a promising route to sustainable fuel production. Their performance depends on redox-active oxides that undergo cyclic reduction and oxidation reactions. Achieving...</p><p>DOI: 10.1039/d6mh01874b</p>]]></description>
+</item>
 <item>
 <title>Inside front cover</title>
 <link>https://doi.org/10.1039/d6mh90130a</link>
@@ -117,11 +131,11 @@
 <description><![CDATA[<p><b>Authors:</b> Jeong In Jeon, Daehyun Kim, Seong Hyeok Kwon, Seunghwan Jo, Geunpyo Choe, Jung Inn Sohn, Ilhwan Ryu, John Hong</p><p>The RuO 2 /Ru electrocatalyst prepared via electroless self-deposition exhibits enhanced pH-universal OER activity and stability.</p><p>DOI: 10.1039/d6mh02101h</p>]]></description>
 </item>
 <item>
-<title>Oil-Phase Microenvironment Engineering for High-SPF Organic Sunscreen Emulsions with Reduced Skin Permeation</title>
+<title>Oil-phase microenvironment engineering for high-SPF organic sunscreen emulsions with reduced skin permeation</title>
 <link>https://doi.org/10.1039/d6mh02018f</link>
 <guid isPermaLink="false">10.1039/d6mh02018f</guid>
 <pubDate>Wed, 09 Dec 2026 00:23:22 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jaeyeong Kwon, Sung Yun Hong, Jihui Jang, Sungsu Han, Woojoo Mun, Sunyoung Kim, Hyeonjoo Lim, Jun Bae Lee, Hyomin Lee</p><p>Conventional sunscreen formulation improves UV protection largely by increasing organic UV filter loading, an approach constrained by formulation stability, sensory properties, regulatory limits, and skin permeation. Here, we introduce oil-phase...</p><p>DOI: 10.1039/d6mh02018f</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Jaeyeong Kwon, Sung Yun Hong, Jihui Jang, Sungsu Han, Woojoo Mun, Sunyoung Kim, Hyeonjoo Lim, Jun Bae Lee, Hyomin Lee</p><p>Cooperative oil-phase structuring by PCAA and glyceryl monooleate regulates UV filter aggregation and mobility, enhancing SPF without increasing UV filter loading while reducing skin permeation.</p><p>DOI: 10.1039/d6mh02018f</p>]]></description>
 </item>
 <item>
 <title>Translating metal–organic frameworks into process-ready platforms for gas separation</title>
@@ -152,11 +166,11 @@
 <description><![CDATA[<p><b>Authors:</b> Jeong Yeon Im, So-Jeong Park, Seonghyeon Jeong, Hanbin Lee, Ji Won Park, Youngmin Kim, Minji Choi, Dae Hwan Kim, Yoon Jung Lee, Junjong Lee, Min-Ho Kang, Hideo Hosono, Junghwan Kim, Sung-Jin Choi</p><p>Spatial oxygen-vacancy engineering converts parasitic double turn-on behavior into a functional mechanism for monolithic ternary logic.</p><p>DOI: 10.1039/d6mh02102f</p>]]></description>
 </item>
 <item>
-<title>Current Compliance-Driven Multilevel Conductance and Bipolar Weight Programming in Y2O3 Memristor Differential Pairs</title>
+<title>Current compliance-driven multilevel conductance and bipolar weight programming in Y 2 O 3 memristor differential pairs</title>
 <link>https://doi.org/10.1039/d6mh01842d</link>
 <guid isPermaLink="false">10.1039/d6mh01842d</guid>
 <pubDate>Mon, 07 Dec 2026 23:03:13 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Wei-Lun Chen, Chun-Yi Chen, Kuan-Han Lin, Jen-Sue Chen</p><p>To overcome the von Neumann bottleneck, multilevel memristors have emerged as the promising synaptic weight representative hardware in neuromorphic computing networks. However, mapping negative synaptic weights in a single memristor...</p><p>DOI: 10.1039/d6mh01842d</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Wei-Lun Chen, Chun-Yi Chen, Kuan-Han Lin, Jen-Sue Chen</p><p>A forming-free Y 2 O 3 -based memristor with compliance-current-controlled conductance tuning and a non-uniform state distribution strategy achieves the theoretical maximum number of differential states for neuromorphic computing.</p><p>DOI: 10.1039/d6mh01842d</p>]]></description>
 </item>
 <item>
 <title>Recent advances in structural design for anti-icing surfaces</title>
@@ -241,19 +255,5 @@
 <guid isPermaLink="false">10.1039/d6mh02106a</guid>
 <pubDate>Wed, 02 Dec 2026 00:23:41 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Wei-Chen Gao, Ben Fan, Junmei Hu, Yu-Dong Zhao, Xiang Sun, Defeng Cui, Jing Qiao, Ying-Shi Guan</p><p>A PEDOT:PSS/sulfonated polyurethane conductive elastomer combining high conductivity, stretchability, and self-healing enables electrophysiological recording and stretchable organic electrochemical transistors.</p><p>DOI: 10.1039/d6mh02106a</p>]]></description>
-</item>
-<item>
-<title>Recent advances of In 2 O 3 –metal sulfide heterojunctions toward solar-driven photocatalytic conversions</title>
-<link>https://doi.org/10.1039/d6mh02031c</link>
-<guid isPermaLink="false">10.1039/d6mh02031c</guid>
-<pubDate>Tue, 01 Dec 2026 09:43:02 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Ren Wen, Fang-Jian Xiao, Jia-Le Xu, Yu-Qing Yan, Xirong Chen, Weiya Huang, Kai Yang, Kang-Qiang Lu</p><p>Indium oxide (In 2 O 3 ) has emerged as a promising photocatalyst owing to its favorable band structure, excellent photochemical stability and low biotoxicity, while its practical application is severely restricted by insufficient...</p><p>DOI: 10.1039/d6mh02031c</p>]]></description>
-</item>
-<item>
-<title>Dual charge-neutral π-conjugated molecular motifs: enabling large polarizability anisotropy in borate crystals</title>
-<link>https://doi.org/10.1039/d6mh01941b</link>
-<guid isPermaLink="false">10.1039/d6mh01941b</guid>
-<pubDate>Tue, 01 Dec 2026 07:03:12 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Haoran Wang, Chenxu Li, Xiaona Li, Zhihua Yang, Min Zhang</p><p>Charge-neutral dual π-conjugated molecular motifs enable hydrogen-bond-directed assembly of borates, affording wide-bandgap crystals possessing exceptional birefringence for UV optical applications.</p><p>DOI: 10.1039/d6mh01941b</p>]]></description>
 </item>
 </channel></rss>

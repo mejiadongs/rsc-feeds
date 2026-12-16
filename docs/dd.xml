@@ -3,7 +3,14 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Tue, 15 Dec 2026 14:09:04 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 08:42:33 +0000</lastBuildDate>
+<item>
+<title>LLM-Guided Hypothesis Learning from Autonomous Scanning Probe Microscopy Experiments</title>
+<link>https://doi.org/10.1039/d6dd00632a</link>
+<guid isPermaLink="false">10.1039/d6dd00632a</guid>
+<pubDate>Wed, 16 Dec 2026 03:03:20 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Boris Slautin, Utkarsh Pratiush, Yu Liu, Kamyar Barakati, Sergei V. Kalinin</p><p>Autonomous experimentation has transformed microscopy and materials discovery by enabling closed-loop optimization including imaging and spectroscopy tuning, strucutre property relationship discovery, and exploration of combinatorial libraries. However, most current workflows...</p><p>DOI: 10.1039/d6dd00632a</p>]]></description>
+</item>
 <item>
 <title>From AI agents for materials science to agentic materials science: evaluating autonomy, evidence and decision rights</title>
 <link>https://doi.org/10.1039/d6dd00774k</link>
@@ -26,11 +33,11 @@
 <description><![CDATA[<p><b>Authors:</b> R. Nikhitha, Sandhyarani Pal, Pachaiyappan Rajamalli, Anirban Mondal</p><p>Near-infrared (NIR) organic emitters are vital for advanced optoelectronic, optical communication, and bioimaging technologies, yet designing molecules that simultaneously achieve long-wavelength emission and controlled excited-state dynamics remains hindered by the...</p><p>DOI: 10.1039/d6dd00878j</p>]]></description>
 </item>
 <item>
-<title>Machine-Learning Interatomic Potentials Provide Transferable Physicochemical Representations for Molecular pKa Prediction</title>
+<title>Machine-learning interatomic potentials provide transferable physicochemical representations for molecular p K a prediction</title>
 <link>https://doi.org/10.1039/d6dd00858e</link>
 <guid isPermaLink="false">10.1039/d6dd00858e</guid>
 <pubDate>Fri, 11 Dec 2026 16:02:58 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Qiaolin Gou, Qun Su, Hui Zhang, Mengzhe Dai, Yu Kang, Chang-Yu Hsieh, Huanxiang Liu, Jike Wang, Tingjun Hou</p><p>Machine-learning interatomic potentials (MLIPs) learn structured physicochemical representations from quantum-chemical potential-energy landscapes, but whether these pretrained representations provide a consequential starting point for end-to-end experimental property learning, and how they...</p><p>DOI: 10.1039/d6dd00858e</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Qiaolin Gou, Qun Su, Hui Zhang, Mengzhe Dai, Yu Kang, Chang-Yu Hsieh, Huanxiang Liu, Jike Wang, Tingjun Hou</p><p>LiTEN-p K a transfers SPICE-pretrained physicochemical representations to molecular p K a prediction, jointly identifying ionization centers and predicting p K a without requiring externally supplied site information.</p><p>DOI: 10.1039/d6dd00858e</p>]]></description>
 </item>
 <item>
 <title>Gaussian Process Transfer Active Learning for Data-Efficient Gas Mixtures Adsorption Predictions in Metal Organic Frameworks (MOFs)</title>
