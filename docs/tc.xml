@@ -3,7 +3,21 @@
 <title>RSC - Journal of Materials Chemistry C</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/tc</link>
 <description>RSC - Journal of Materials Chemistry C (via Crossref)</description>
-<lastBuildDate>Wed, 16 Dec 2026 08:41:43 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 21:13:26 +0000</lastBuildDate>
+<item>
+<title>Structurally induced porphyrinoid switching</title>
+<link>https://doi.org/10.1039/d6tc02311h</link>
+<guid isPermaLink="false">10.1039/d6tc02311h</guid>
+<pubDate>Wed, 16 Dec 2026 14:45:40 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Mona Alshammari, Asma Alajmi, Colin Lambert, Ali Ismael</p><p>Extended macrocycles are promising building blocks for molecular electronics because their delocalised π-systems, structural flexibility and tunable electronic properties enable charge transport to be controlled through molecular design.</p><p>DOI: 10.1039/d6tc02311h</p>]]></description>
+</item>
+<item>
+<title>Phosphate-based interface engineering for efficient tin-based perovskite LEDs</title>
+<link>https://doi.org/10.1039/d6tc02966c</link>
+<guid isPermaLink="false">10.1039/d6tc02966c</guid>
+<pubDate>Wed, 16 Dec 2026 09:48:01 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Xi Chen, Changchun Chai, Jiayi Liu, Ziqiang Chen, Qian Miao, Lanlan Zhai, He Huang, Yun Yang, Lijie Zhang, Jun Zou, Wai-Yeung Wong, Yunjun Li, Chao Zou</p><p>PFA-mediated buried interface engineering improves film coverage and quality by influencing the crystallization kinetics of tin-based perovskites, thereby enhancing the performance of near-infrared PeLEDs.</p><p>DOI: 10.1039/d6tc02966c</p>]]></description>
+</item>
 <item>
 <title>Ferroelectric and Structural Control of Magnetic Anisotropy and Spin-Valley States in GdIBr/Ga₂Te₃ van der Waals Heterostructures</title>
 <link>https://doi.org/10.1039/d6tc03558b</link>
@@ -40,18 +54,18 @@
 <description><![CDATA[<p><b>Authors:</b> Xuze Xiao, Xinhua Zhao, Zhenxu Li, Tongtong Qi, Zhu Zhang, Yi Zhang, Tingting Wang, Dachi Yang</p><p>3D Sm 2 O 3 /ZnO porous nanosheet clusters with Au nanoparticles are developed. The sensor exhibits a ppb-level detection limit and selective sensing of H 2 S.</p><p>DOI: 10.1039/d6tc03004a</p>]]></description>
 </item>
 <item>
-<title>Unsymmetrical Blue Squaraine Dye for Indoor Photovoltaics: Controlling Aggregation for Enhanced Visible Light Absorption</title>
-<link>https://doi.org/10.1039/d6tc02678h</link>
-<guid isPermaLink="false">10.1039/d6tc02678h</guid>
-<pubDate>Tue, 15 Dec 2026 07:03:48 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Abhishek Singh, Annu Annie George, Jewel Thomas, Jesna Siby, Suraj Soman, Jayaraj Nithyanandhan</p><p>Indoline functionalized with the alkyl-groups has been used as donor moiety in an unsymmetrical blue squaraine dye, AB2.Here, alkyl-groups connected to the donor units to control dye-aggregation on the TiO 2 ...</p><p>DOI: 10.1039/d6tc02678h</p>]]></description>
-</item>
-<item>
 <title>Pyrazole-Tetraphenylethylene: A Multifunctional Thermo-Aggregation-Induced Emission Hybrid Luminogen</title>
 <link>https://doi.org/10.1039/d6tc03606f</link>
 <guid isPermaLink="false">10.1039/d6tc03606f</guid>
 <pubDate>Tue, 15 Dec 2026 07:03:48 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Sivakumar Shanmugam, Rameshbabu Ajaydev, Natrajan Savitha Devi, Shu-Pao Wu</p><p>Developing multi-stimuli-temperature-responsive luminescent materials for broad photophysical applications is a critical challenge. Herein, we design and synthesize N-(4-methoxyphenyl)-3-(4-(1,2,2-triphenylvinyl)phenyl)-1H-pyrazol-5-amine (Py-TPE), a novel donor-acceptor-donor (D-A-D) hybrid material with tunable aggregation-induced emission (AIE),...</p><p>DOI: 10.1039/d6tc03606f</p>]]></description>
+</item>
+<item>
+<title>Unsymmetrical Blue Squaraine Dye for Indoor Photovoltaics: Controlling Aggregation for Enhanced Visible Light Absorption</title>
+<link>https://doi.org/10.1039/d6tc02678h</link>
+<guid isPermaLink="false">10.1039/d6tc02678h</guid>
+<pubDate>Tue, 15 Dec 2026 07:03:48 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Abhishek Singh, Annu Annie George, Jewel Thomas, Jesna Siby, Suraj Soman, Jayaraj Nithyanandhan</p><p>Indoline functionalized with the alkyl-groups has been used as donor moiety in an unsymmetrical blue squaraine dye, AB2.Here, alkyl-groups connected to the donor units to control dye-aggregation on the TiO 2 ...</p><p>DOI: 10.1039/d6tc02678h</p>]]></description>
 </item>
 <item>
 <title>Interplay of Oxygen Incorporation and Crystalline Coherence in Governing the Magnetic, Electronic and Thermoelectric Properties of Epitaxial LaCoO3 Thin Films</title>
@@ -313,11 +327,11 @@
 <description><![CDATA[<p><b>Authors:</b> Yaya Wang, Shuo Du, Jian Zhu</p><p>Sn–Co@C nanocages enable dendrite-free Li deposition with extended cycle life for sustainable energy storage.</p><p>DOI: 10.1039/d6tc02158a</p>]]></description>
 </item>
 <item>
-<title>Synergistic Charge-Transfer Engineering in Irregular Dual-Pore 2D Covalent Organic Frameworks for Multifunctional Photoredox Catalysis</title>
+<title>Synergistic charge-transfer engineering in irregular dual-pore 2D covalent organic frameworks for multifunctional photoredox catalysis</title>
 <link>https://doi.org/10.1039/d6tc02964g</link>
 <guid isPermaLink="false">10.1039/d6tc02964g</guid>
 <pubDate>Tue, 08 Dec 2026 13:03:06 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Anupma Yadav, Rajesh K. Yadav, Vikrant Yadav, Ranjana Yadav, Shaifali Mishra, Kanchan Sharma, Mohit Mohit, Kamlesh Kumar, Jin-Ook Baeg</p><p>We report a synergistic, irregular dual-pore, two-dimensional covalent organic framework (DP-2D-COFs) as an effective visible-light-active photocatalyst for dual-metal-catalyzed transformations. The DP-2D-COFs efficiently promote the regeneration of five different NAD+ analogue...</p><p>DOI: 10.1039/d6tc02964g</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Anupma Yadav, Rajesh K. Yadav, Vikrant Yadav, Ranjana Yadav, Shaifali Mishra, Kanchan Sharma, Mohit, Kamlesh Kumar, Jin Ook Baeg</p><p>We report synergistic, irregular dual-pore, two-dimensional covalent organic frameworks (DP-2D-COFs) as an effective visible-light-active photocatalyst for dual-metal-catalyzed transformations.</p><p>DOI: 10.1039/d6tc02964g</p>]]></description>
 </item>
 <item>
 <title>Engineering long-lived photoexcited states in WSe 2 /WS 2 /MoS 2 heterostructures</title>
@@ -369,11 +383,11 @@
 <description><![CDATA[<p><b>Authors:</b> Huan Xiao, Y. L. He, Gang Xu, Xingyi Tan</p><p>Resolving the trade-off between Fermi-level pinning (FLP) and efficient carrier tunneling is therefore essential for advanced 2D contact engineering. Here, using first-principles calculations combined with quantum transport simulations, we demonstrate...</p><p>DOI: 10.1039/d6tc03759c</p>]]></description>
 </item>
 <item>
-<title>ALD Al 2 O 3 /TiO 2 Nanolaminate Interlayer for Leakage Suppression in Ultrathin Dielectric MIM Capacitors</title>
+<title>An ALD Al 2 O 3 /TiO 2 nanolaminate interlayer for leakage suppression in ultrathin dielectric MIM capacitors</title>
 <link>https://doi.org/10.1039/d6tc02323a</link>
 <guid isPermaLink="false">10.1039/d6tc02323a</guid>
 <pubDate>Tue, 08 Dec 2026 00:23:40 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Mahesh Nepal, Tanka Prasad P. Bhushal, Tara Dhakal</p><p>Aggressive scaling of oxide dielectrics to the few-nanometer regime is essential for advanced electronic devices, but such films frequently suffer from excessive leakage. Here, we demonstrate an atomic layer deposition...</p><p>DOI: 10.1039/d6tc02323a</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Mahesh Nepal, Tanka P. Bhushal, Tara P. Dhakal</p><p>A defect-engineered Al 2 O 3 /TiO 2 nanolaminate interlayer suppresses leakage by several orders of magnitude in MIM capacitors with few-nanometer Al 2 O 3 and SiO 2 dielectrics, offering a strategy for ultrathin dielectric scaling.</p><p>DOI: 10.1039/d6tc02323a</p>]]></description>
 </item>
 <item>
 <title>Cr-induced defect engineering of magnetic, dielectric and magneto-optical properties in BaSnO 3 nanostructures</title>
@@ -425,11 +439,11 @@
 <description><![CDATA[<p><b>Authors:</b> Manoj Kangsabanik, Rabindra Nath Gayen</p><p>Ag-driven bulk transport and Sr-modulated grain-boundary conduction reveal dopant-specific mechanisms for defect engineering and improved CZTSSe absorber quality in next-generation thin-film photovoltaics.</p><p>DOI: 10.1039/d6tc02602h</p>]]></description>
 </item>
 <item>
-<title>Engineering Magneto-Niosomes: physicochemical properties and biocompatibility of niosomes incorporating hydrophobic iron oxide nanoparticles coated with oleic acid</title>
+<title>Engineering magneto-niosomes: physicochemical properties and biocompatibility of niosomes loaded with hydrophobic oleic acid-coated iron oxide nanoparticles</title>
 <link>https://doi.org/10.1039/d6tc01642a</link>
 <guid isPermaLink="false">10.1039/d6tc01642a</guid>
 <pubDate>Mon, 07 Dec 2026 14:03:30 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> María Emilia Arriaga, Matias Ariel Crosio, Santiago  Daniel Salas, Melisa Rut Rut Ferreyra, Emiliano Saldari, Miriam Virgolini, Mariana Adela Fernández, Raquel Viviana Vico</p><p>This study reports the design, preparation, comprehensive characterization, and biocompatibility of novel magneto-niosomes incorporating hydrophobic oleic acid-coated iron oxide nanoparticles (IONP-OA) within the vesicle. Niosomes composed of Tween 80 and...</p><p>DOI: 10.1039/d6tc01642a</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> María Emilia Arriaga, Matias Ariel Crosio, Santiago Daniel Salas, Melisa Rut Ferreyra, Emiliano Saldari, Miriam Beatriz Virgolini, Mariana Adela Fernández, Raquel Viviana Vico</p><p>This study reports the design, preparation, comprehensive characterization, and biocompatibility of novel magneto-niosomes incorporating hydrophobic oleic acid-coated iron oxide nanoparticles (IONP-OA) within the vesicles.</p><p>DOI: 10.1039/d6tc01642a</p>]]></description>
 </item>
 <item>
 <title>Realizing photodetection, volatile and nonvolatile synaptic plasticity in Pt/ZnO/Pt via defect engineering</title>

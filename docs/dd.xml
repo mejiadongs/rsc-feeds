@@ -3,7 +3,14 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Wed, 16 Dec 2026 08:42:33 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 21:13:41 +0000</lastBuildDate>
+<item>
+<title>The Reverse Pourbaix Explorer: a condition-first screening tool of aqueous stability on the Materials Project</title>
+<link>https://doi.org/10.1039/d6dd00845c</link>
+<guid isPermaLink="false">10.1039/d6dd00845c</guid>
+<pubDate>Wed, 16 Dec 2026 09:23:11 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Leo Karlsson, Min-Hsueh Chiu, Tyler S Mathis, Brendan Foley, Mathias  Stokkebye Nissen, Peter Beck, Patrick Huck, Kristin Persson, Alexander Bagger</p><p>Aqueous stability is a critical constraint in the discovery of materials for electrocatalysis, corrosion-resistant systems, and electrochemical energy technologies. Conventional Pourbaix analysis follows a material-first workflow in which a predefined...</p><p>DOI: 10.1039/d6dd00845c</p>]]></description>
+</item>
 <item>
 <title>LLM-Guided Hypothesis Learning from Autonomous Scanning Probe Microscopy Experiments</title>
 <link>https://doi.org/10.1039/d6dd00632a</link>
@@ -124,11 +131,11 @@
 <description><![CDATA[<p><b>Authors:</b> Gayatri Prakash, Bo Chan Seo, Aaron Zeng, Frank Gu</p><p>Rheological characterization provides key performance metrics for hydrogel formulations and pre-formulations. However, it remains a bottleneck in formulation optimization due to the long measurement times and limited throughput of conventional...</p><p>DOI: 10.1039/d6dd00692b</p>]]></description>
 </item>
 <item>
-<title>Evaluating Modular Retrieval-Augmented Generation Pipelines for Solid-State Electrolyte Knowledge Extraction</title>
+<title>Evaluating modular retrieval-augmented generation pipelines for solid-state electrolyte knowledge extraction</title>
 <link>https://doi.org/10.1039/d6dd00348f</link>
 <guid isPermaLink="false">10.1039/d6dd00348f</guid>
 <pubDate>Mon, 07 Dec 2026 07:03:37 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> limin Li, Mingzhe Li, Rui Su, Di Zhang, Xinyu Ma, Luxiang Lin, Aoni Xu, Hao Li, Piao Ma</p><p>The accelerated discovery of high-performance inorganic solid-state electrolytes (SSEs) is currently limited by the fragmented nature of experimental data buried within decades of unstructured academic literature. While Large Language Models...</p><p>DOI: 10.1039/d6dd00348f</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Limin Li, Mingzhe Li, Rui Su, Di Zhang, Xinyu Ma, Luxiang Lin, Aoni Xu, Piao Ma, Hao Li</p><p>Knowledge of inorganic solid-state electrolyte (SSE) synthesis is dispersed across scientific literature containing dense chemical notation and complex processing protocols.</p><p>DOI: 10.1039/d6dd00348f</p>]]></description>
 </item>
 <item>
 <title>Machine learning for predicting the configuration of small molecules</title>
