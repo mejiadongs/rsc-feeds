@@ -3,7 +3,14 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Wed, 16 Dec 2026 21:13:41 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 06:06:05 +0000</lastBuildDate>
+<item>
+<title>What DINO saw: ALiBi positional encoding reduces positional bias in Vision Transformers</title>
+<link>https://doi.org/10.1039/d6dd00612d</link>
+<guid isPermaLink="false">10.1039/d6dd00612d</guid>
+<pubDate>Thu, 17 Dec 2026 02:22:58 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Moritz Pawlowsky, Antony Vamvakeros, Alexander Weiss, Anja Bielefeld, Samuel J Cooper, Ronan Docherty</p><p>Vision transformers (ViTs) - especially feature foundation models like DINOv2 - learn rich representations useful for many downstream tasks. However, architectural choices (such as positional encoding) can lead to these...</p><p>DOI: 10.1039/d6dd00612d</p>]]></description>
+</item>
 <item>
 <title>The Reverse Pourbaix Explorer: a condition-first screening tool of aqueous stability on the Materials Project</title>
 <link>https://doi.org/10.1039/d6dd00845c</link>
@@ -178,12 +185,5 @@
 <guid isPermaLink="false">10.1039/d6dd00792a</guid>
 <pubDate>Thu, 03 Dec 2026 15:31:07 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Miguel Alberto Flores-Ortiz, Andrés Aguilar-Granda</p><p>Functional groups provide a chemically meaningful link between molecular structure and reactivity.</p><p>DOI: 10.1039/d6dd00792a</p>]]></description>
-</item>
-<item>
-<title>QMzyme: a Python package for automated and systematic QM-based enzyme modeling</title>
-<link>https://doi.org/10.1039/d6dd00327c</link>
-<guid isPermaLink="false">10.1039/d6dd00327c</guid>
-<pubDate>Wed, 02 Dec 2026 17:57:28 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Arkanil Roy, Young Woo Kim, Heidi Klem</p><p>QMzyme is a Python package that automates systematic generation of QM-based enzyme models, enabling rigorous evaluation of how model construction decisions affect computed outcomes while improving reproducibility and transparency.</p><p>DOI: 10.1039/d6dd00327c</p>]]></description>
 </item>
 </channel></rss>
