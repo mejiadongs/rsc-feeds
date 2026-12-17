@@ -3,7 +3,21 @@
 <title>RSC - Physical Chemistry Chemical Physics</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/cp</link>
 <description>RSC - Physical Chemistry Chemical Physics (via Crossref)</description>
-<lastBuildDate>Thu, 17 Dec 2026 13:26:18 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 22:14:15 +0000</lastBuildDate>
+<item>
+<title>Machine-learning forcefield molecular dynamics simulations of TMAO zwitterion solvation</title>
+<link>https://doi.org/10.1039/d6cp02437h</link>
+<guid isPermaLink="false">10.1039/d6cp02437h</guid>
+<pubDate>Thu, 17 Dec 2026 18:20:04 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Xufeng Liu, Pranab Sarker, Size Zheng, Yi Liu, Tao Wei</p><p>Our study establishes ML-MD as an effective approach for investigating zwitterion hydration and uncovers the molecular origins of the hydration behavior and structural stability of TMAO in aqueous environments.</p><p>DOI: 10.1039/d6cp02437h</p>]]></description>
+</item>
+<item>
+<title>Structure-factor-based reweighting of molecular dynamics ensembles for atomic displacement modelling in X-ray diffraction</title>
+<link>https://doi.org/10.1039/d6cp03492f</link>
+<guid isPermaLink="false">10.1039/d6cp03492f</guid>
+<pubDate>Thu, 17 Dec 2026 13:22:43 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Michael Patzer</p><p>Atomic motion is represented by molecular dynamics ensembles whose weights are refined against experimental X-ray diffraction data using ensemble-averaged quantum-chemical structure factors.</p><p>DOI: 10.1039/d6cp03492f</p>]]></description>
+</item>
 <item>
 <title>Polarized Raman response and anisotropic strain-phonon coupling in monolayer MoOX 2 oxyhalides</title>
 <link>https://doi.org/10.1039/d6cp03957j</link>
@@ -240,7 +254,7 @@
 <link>https://doi.org/10.1039/d6cp04268f</link>
 <guid isPermaLink="false">10.1039/d6cp04268f</guid>
 <pubDate>Mon, 14 Dec 2026 12:23:23 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Luis Alvarez-Thon</p><p>Whether the transition states (TSs) of pericyclic reactions are aromatic has been questioned, because topological analyses of the electron localisation function (ELF) show that the new bonds are not yet...</p><p>DOI: 10.1039/d6cp04268f</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Luis Alvarez-Thon</p><p>Partly formed bonds in pericyclic transition states carry the full ring current, a direct and quantitative measure of transition-state aromaticity.</p><p>DOI: 10.1039/d6cp04268f</p>]]></description>
 </item>
 <item>
 <title>Water Layering and Orientation Modulate Lanthanide Hydration in Carbon Nanotubes</title>

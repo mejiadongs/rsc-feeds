@@ -3,7 +3,28 @@
 <title>RSC - Chemical Science</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/sc</link>
 <description>RSC - Chemical Science (via Crossref)</description>
-<lastBuildDate>Thu, 17 Dec 2026 13:26:25 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 22:14:18 +0000</lastBuildDate>
+<item>
+<title>Ai2-Kit: Streamlining AI-Accelerated Ab Initio Workflows for Complex Chemical Systems</title>
+<link>https://doi.org/10.1039/d6sc05551f</link>
+<guid isPermaLink="false">10.1039/d6sc05551f</guid>
+<pubDate>Thu, 17 Dec 2026 16:23:04 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Sheng Bi, Wei-Hong Xu, Yong-Bin Zhuang, Jia-Xin Zhu, Jiang-Peng Qiu, Yu-Hang Tang, Xianglong Du, Xuanjie Chen, Qi You, Yunpei Liu, Fu-Qiang Gong, Yu-Xin Guo, Yi-Ze Wang, Cheng-Xuan Wang, Zi-Heng Gong, Zi-Qiang Chen, Chang Liu, Si-Yuan Han, Jian Gu, Jia-Xin Li, Yi-Ming Chen, Lin Huang, Si-Jie Chen, Bo-Ying Huang, Jie-Zhen Xia, Fanjie Xu, Su-Yang Zhong, Peng-Wei Xu, Junyi Wang, Xing-Yun Xie, Yu-Lei Gong, Yan-Yi Su, Yue Liu, Rui-Hao Bi, Lang Li, Feiteng Wang, Jingxiang Zou, Mei Jia, Jieqiong Li, Min Lin, Qiyuan Fan, Juanjuan Sun, Jiabo Le, Zixuan Wei, Jinyuan Hu, Menglei Jia, Yan Sun, Xiaohui Yang, Fujie Tang, Feng Wang, Jun Cheng</p><p>Molecular simulations of complex chemical systems, such as catalysis, electrochemistry, and energy storage, often need to capture the interplay of effects such as electronic structure, finite-temperature fluctuations, and electric-field response....</p><p>DOI: 10.1039/d6sc05551f</p>]]></description>
+</item>
+<item>
+<title>First-row transition metal catalysts for fluorination reactions</title>
+<link>https://doi.org/10.1039/d6sc07812e</link>
+<guid isPermaLink="false">10.1039/d6sc07812e</guid>
+<pubDate>Thu, 17 Dec 2026 13:33:42 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Cyriac Barra, Peter H. Seeberger, Charlotte S. Teschers</p><p>We discuss multiple roles that first-row transition metal catalysts can play in different mechanistic scenarios of site-selective fluorination, with emphasis on radical fluorination enabled by first-row transition metals.</p><p>DOI: 10.1039/d6sc07812e</p>]]></description>
+</item>
+<item>
+<title>Sterically overcrowded antiaromatic [ n ]cyclodibenzopentalenes and their radical anion and dianion</title>
+<link>https://doi.org/10.1039/d6sc07826e</link>
+<guid isPermaLink="false">10.1039/d6sc07826e</guid>
+<pubDate>Thu, 17 Dec 2026 13:26:03 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Andrej Weber, Herdya S. Torchon, Jan S. Wössner, Mathias Hermann, Zheng Wei, Julia Kohn, Stefan Grimme, Marina A. Petrukhina, Birgit Esser</p><p>Gold- and platinum-mediated macrocyclization of dibenzopentalene affords nanohoops of varying ring sizes and stereoisomerism. Chemical reduction provides its radical anion and closed-shell ground-state dianion, as single crystals.</p><p>DOI: 10.1039/d6sc07826e</p>]]></description>
+</item>
 <item>
 <title>Low-Frequency Coherent Modes Reveal the Ion Transport Dynamics of Highly Concentrated Lithium Salt Electrolytes in Acetonitrile</title>
 <link>https://doi.org/10.1039/d6sc05600h</link>
@@ -110,11 +131,11 @@
 <description><![CDATA[<p><b>Authors:</b> Samantha E Pryor, Morgan F Schaller, Jacob T. Shelley</p><p>The air-water boundary of Earth’s oceans is a global reservoir for organic-compound accumulation and surficial chemistry. Sea-spray aerosols offer largely unexplored kinetic and thermodynamic advantages for chemical reactions and provide...</p><p>DOI: 10.1039/d6sc04660f</p>]]></description>
 </item>
 <item>
-<title>El Agente Gráfico: A Semantic Execution Runtime for Scientific Agents</title>
+<title>El Agente Gráfico: a semantic execution runtime for scientific agents</title>
 <link>https://doi.org/10.1039/d6sc06851k</link>
 <guid isPermaLink="false">10.1039/d6sc06851k</guid>
 <pubDate>Tue, 15 Dec 2026 15:51:04 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jiaru Bai, Abdulrahman Aldossary, Thomas Swanick, Marcel Müller, Yeonghun Kang, Changhyeok Choi, Naruki Yoshikawa, Zijian Zhang, Jin Won Lee, Tsz Ko, Aiwei Yin, Mohammad Ghazivakili, Chris Crebolder, Varinia Bernales, Alan Aspuru-Guzik</p><p>Scientific agents built on large language models (LLMs) need a consistent way to manage state across computational and experimental tools. We present El Agente Gráfico, a semantic execution runtime that...</p><p>DOI: 10.1039/d6sc06851k</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Jiaru Bai, Abdulrahman Aldossary, Thomas Swanick, Marcel Müller, Yeonghun Kang, Changhyeok Choi, Naruki Yoshikawa, Zijian Zhang, Jin Won Lee, Tsz Wai Ko, Aiwei Yin, Mohammad Ghazi Vakili, Chris Crebolder, Varinia Bernales, Alán Aspuru-Guzik</p><p>El Agente Gráfico replaces free-text handoffs with typed object exchange, uniting computational and physical workflows while tracking state and provenance.</p><p>DOI: 10.1039/d6sc06851k</p>]]></description>
 </item>
 <item>
 <title>Coherent Recrossing Challenges Mechanistic Interpretations from Surface Hopping</title>
@@ -138,11 +159,11 @@
 <description><![CDATA[<p><b>Authors:</b> Xuan Lin, Jin Hu, Chunwen Pan, Xuefeng Wang</p><p>Quadruple bonding between carbon and transition metals remains experimentally elusive. Here we report the evidence that carbon is able to form quadruple bonding interactions with cobalt and iron in the...</p><p>DOI: 10.1039/d6sc07820f</p>]]></description>
 </item>
 <item>
-<title>Mode of action of chiral luminescent probes for α₁-AGP: from protein determination in diluted serum to drug inhibition assays</title>
+<title>Mode of action of chiral luminescent probes for α 1 -AGP: from protein determination in diluted serum to drug inhibition assays</title>
 <link>https://doi.org/10.1039/d6sc07452a</link>
 <guid isPermaLink="false">10.1039/d6sc07452a</guid>
 <pubDate>Mon, 14 Dec 2026 21:03:02 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Huishan Li, David Parker, Lok Wan Ng, Wei Han, Artemijs Krimovs, Robert Pal</p><p>The enantiomeric europium(III) complexes, SS-[EuL1]⁺ and RR-[EuL1]⁺serve as selective chiroptical probes for α-1-acid glycoprotein (α₁-AGP-1) in the presence of human serum albumin. Circularly polarized luminescence (CPL) spectroscopy, aided by molecular...</p><p>DOI: 10.1039/d6sc07452a</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Huishan Li, Sally Lok-Wan Ng, Wei Han, Artemijs Krimovs, Robert Pal, David Parker</p><p>The enantiomeric europium( iii ) complexes, SS -[EuL 1 ] + and RR -[EuL 1 ] + serve as selective chiroptical probes for α-1-acid glycoprotein (α 1 -AGP-1) in the presence of human serum albumin.</p><p>DOI: 10.1039/d6sc07452a</p>]]></description>
 </item>
 <item>
 <title>Electrostatic tuning of benzoyllysine influences binding to reader AF9 YEATS domain and erasure by deacylase enzymes Hst2/Sirt2</title>
@@ -299,11 +320,11 @@
 <description><![CDATA[<p><b>Authors:</b> Mathieu Pascaretti, Vincent Sukienik, Eliot Starck, Aurélien Blanc, Ava Bousselat, Jérôme Blanchet, Jean-Marc Weibel, Patrick Pale, Catherine Taillier, Vincent Dalla</p><p>A powerful silyl hexafluoroantimonate catalysis, initiated by the highly electrophilic gold complex (F 5 Ph) 3 PAu(MeCN)SbF 6 , is introduced. Efficient cooperative activation of various π-organosilanes enables high-performance C–C bond-forming reactions.</p><p>DOI: 10.1039/d6sc07023j</p>]]></description>
 </item>
 <item>
-<title>Phase Separation of PAAT Protein Confers Cellular Resistance to Peroxynitrite Stress</title>
+<title>Phase separation of PAAT protein confers cellular resistance to peroxynitrite stress</title>
 <link>https://doi.org/10.1039/d6sc07280a</link>
 <guid isPermaLink="false">10.1039/d6sc07280a</guid>
 <pubDate>Wed, 09 Dec 2026 07:03:57 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Dandan Liu, Minzi Ju, Lanlan Wang, Siqi Yuan, Jiarui Wan, Jiaqi Li, Yuqi Chen, Yinlin Zuo, Menghan Li, Baoxing Shen</p><p>Peroxynitrite (ONOO⁻)-driven mitochondrial damage is a central pathological feature of neuroinflammation, but the mechanisms that confer cellular resilience to this insult remain poorly defined. Here, quantitative proteomics of LPS-challenged BV2...</p><p>DOI: 10.1039/d6sc07280a</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Dandan Liu, Minzi Ju, Lanlan Wang, Siqi Yuan, Jiarui Wan, Jiaqi Li, Yuqi Chen, Yinlin Zuo, Menghan Li, Baoxing Shen</p><p>Peroxynitrite induces the phase separation of the mitochondria-associated protein PAAT, driving the formation of dynamic condensates that mediate mitochondrial homeostasis.</p><p>DOI: 10.1039/d6sc07280a</p>]]></description>
 </item>
 <item>
 <title>A water-resistant metal–organic framework with sp 3 -carbon-covered interdigitated layers constructed from a [3.3]metacyclophane isophthalate surrogate</title>

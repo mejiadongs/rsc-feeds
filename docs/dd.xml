@@ -3,7 +3,35 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Thu, 17 Dec 2026 13:26:39 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 22:14:25 +0000</lastBuildDate>
+<item>
+<title>Knowledge Infrastructure: Building Better Ways to Know in Materials Science and Chemistry with Large Language Models</title>
+<link>https://doi.org/10.1039/d6dd00815a</link>
+<guid isPermaLink="false">10.1039/d6dd00815a</guid>
+<pubDate>Thu, 17 Dec 2026 15:03:11 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Aritra Roy, Kevin Shen, Andrew Macbride, Awwal Oladipupo, Ahmad D Abbas, Abbas A Abdullahi, Fariha Agbere, David  Obeh Alobo, Adeel Atta, Toheeb Balogun, Christina J Bayard, Lejla Š Biberić, Joshua D Bocarsly, Esma B Boydas, Defne Circi, Nathan Daelman, Aminu R Doguwa, Sathya Edamadaka, Christina Ertural, Matthew Evans, Merve Fedai, Thomas Frank, Abhijeet Gangan, Jennifer Garland, Maryam Ghadrdran, Sara U Gracia, Gabriel L Graves, Kevin P Greenman, Alexander J Haibel, Nathan D Harms, Qiyao He, Kostiantyn Hubaiev Ac, Intal Donald, Kevin Ishimwe, Katharina Jager, Hyewon Jeong, Michael Jirásek, Tyler R Josephson, Nisarg Joshi, Remya Ann Mathews Kalapurakal, Sugan kanagasenthinathan, Kübra Kaygisiz, Muhammad Uzair Khan, Sascha Klawohn, Ritesh Kumar, Shashank Kushwaha, Magdalena Lederbauer, Zhanzhao Li, Chayaphol Lortaraprasert, Arokia Anto Royan M, Carlos Madariaga, Ravikumar Mohan, Bernadette Mohr, Rubel Mozumder, Mrigi Munjal, Shankha Nag, Ebrahim Norouzi, Ryotaro Okabe, Sebastian Pagel, Daniel Palmer, Angela Pan, Prakul Pandit, Hemangi Patel, Elena Patyukova, Tim Pongratz, Akhila Ponugoti, Fabio Priante, Mohammad J Raei, Md Habibur Rahman, Subhashree Rajasekaran, Tawfiqur Rakib, Tatem Rios, Lucas da Silva Rodrigues, Joseph Rudzinski, Jesus Diaz Sanchez, Arthur da Silva Sousa Santos, Mauliady Satria, Jörg Schaarschmidt, Sherjeel Shabih, Faezeh Shahmoradi, Samiha Sharlin, Abubakar D Shuaibu, Benjamin Smith, Elena Stojanovska, Mudassra Taskeen, Surya Prakash Tiwari, Febin Tom, Vallabh Vasudevan, Rahul Verma, Lucia Vina-Lopez, Wolfgang Wenzel, Yue Wu, Jodie A. Yuwono, Mohd Zaki, Ian Foster, Ben J Blaiszik</p><p>In the third LLM Hackathon for Applications in Materials Science and Chemistry, with more than 120 teams across four continents, we observed a striking maturation of projects that strengthen the...</p><p>DOI: 10.1039/d6dd00815a</p>]]></description>
+</item>
+<item>
+<title>Fast training of bespoke Open Force Field valence parameters using machine learning interatomic potentials</title>
+<link>https://doi.org/10.1039/d6dd00446f</link>
+<guid isPermaLink="false">10.1039/d6dd00446f</guid>
+<pubDate>Thu, 17 Dec 2026 14:03:07 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Finlay Clark, Thomas Pope, Sarah Maier, Simon Boothroyd, Joshua Horton, Kevin Ryczko, Andrea Bortolato, Daniel Cole</p><p>Molecular mechanics force fields enable the thorough sampling required for applications such as alchemical binding free energy calculations for computer-aided drug design. However, parameters from transferable molecular mechanics force fields...</p><p>DOI: 10.1039/d6dd00446f</p>]]></description>
+</item>
+<item>
+<title>Active Learning–Driven Discovery of BPA-Free Dental Resin Candidates through Backbone Screening and Cured-Network Validation</title>
+<link>https://doi.org/10.1039/d6dd00689b</link>
+<guid isPermaLink="false">10.1039/d6dd00689b</guid>
+<pubDate>Thu, 17 Dec 2026 13:43:22 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Sai Harshit Harshit Balantrapu, Sabrina Sochacki, Ganesh Sivaraman</p><p>Bisphenol A-glycidyl methacrylate (Bis-GMA) is widely used in dental resins, but its BPA-derived chemistry motivates the search for structurally distinct monomers that retain favorable cured-material properties. Here we introduce EloKriti,...</p><p>DOI: 10.1039/d6dd00689b</p>]]></description>
+</item>
+<item>
+<title>Fair Model Comparison: Avoiding Overfit, Data Leakage, Biased Modelling. Recommended Techniques for Consistence, Scaling, Standards, Applicability Domain</title>
+<link>https://doi.org/10.1039/d6dd00380j</link>
+<guid isPermaLink="false">10.1039/d6dd00380j</guid>
+<pubDate>Thu, 17 Dec 2026 13:23:12 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Karoly Heberger</p><p>Present scientific works focus on comparisons of methods, models and algorithms but different customs emerged across to various paradigms (chemometrics, machine learning and deep learning fields) along with the ongoing...</p><p>DOI: 10.1039/d6dd00380j</p>]]></description>
+</item>
 <item>
 <title>What DINO saw: ALiBi positional encoding reduces positional bias in Vision Transformers</title>
 <link>https://doi.org/10.1039/d6dd00612d</link>
@@ -131,11 +159,11 @@
 <description><![CDATA[<p><b>Authors:</b> Doogie Oh, Yongdoo Park</p><p>Seq2seq models with ESM-2 encoders were fine-tuned on protein–peptide pairs. The models can generate candidate peptide binders from a target protein sequence alone without requiring structural information or a predefined peptide length.</p><p>DOI: 10.1039/d6dd00461j</p>]]></description>
 </item>
 <item>
-<title>AERIS: an Automated Extensional Rheology Imaging System for rapid, high-throughput characterization of soft materials</title>
+<title>AERIS: an automated extensional rheology imaging system for rapid, high-throughput characterization of soft materials</title>
 <link>https://doi.org/10.1039/d6dd00692b</link>
 <guid isPermaLink="false">10.1039/d6dd00692b</guid>
 <pubDate>Mon, 07 Dec 2026 14:36:33 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Gayatri Prakash, Bo Chan Seo, Aaron Zeng, Frank Gu</p><p>Rheological characterization provides key performance metrics for hydrogel formulations and pre-formulations. However, it remains a bottleneck in formulation optimization due to the long measurement times and limited throughput of conventional...</p><p>DOI: 10.1039/d6dd00692b</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Gayatri Prakash, Bo Chan Seo, Aaron Zeng, Frank X. Gu</p><p>AERIS is a modular, open source, low-cost platform for rapid, autonomous rheological characterization of complex soft material formulations during discovery.</p><p>DOI: 10.1039/d6dd00692b</p>]]></description>
 </item>
 <item>
 <title>Evaluating modular retrieval-augmented generation pipelines for solid-state electrolyte knowledge extraction</title>
