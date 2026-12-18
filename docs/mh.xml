@@ -3,7 +3,7 @@
 <title>RSC - Materials Horizons</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/mh</link>
 <description>RSC - Materials Horizons (via Crossref)</description>
-<lastBuildDate>Thu, 17 Dec 2026 22:14:10 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 05:36:21 +0000</lastBuildDate>
 <item>
 <title>Spatial and Temporal Encoding in Multistable Mechanical Metamaterials</title>
 <link>https://doi.org/10.1039/d6mh02006b</link>
@@ -96,18 +96,18 @@
 <description><![CDATA[<p><b>Authors:</b> Vincenzo Tedeschi, Alberto Picchi, Pietro Mancini, Alessandra Saponaro, Angela Punzi, Hanna Pryshchepa, Marco Carlotti, benedetta. carlotti, Andrea Pucci, Gianluca Maria Farinola, Davide Blasi</p><p>Luminescent solar concentrators (LSCs) require luminophores that combine efficient absorption and emission with large spectral separation to minimize reabsorption losses. Conventional organic fluorophores generally rely on ground-state donor–acceptor architectures to...</p><p>DOI: 10.1039/d6mh01981a</p>]]></description>
 </item>
 <item>
-<title>Piezoionic Nanogenerator for Biomechanical Power Harvesting and Energy-Autonomous Sensing</title>
-<link>https://doi.org/10.1039/d6mh01977c</link>
-<guid isPermaLink="false">10.1039/d6mh01977c</guid>
-<pubDate>Mon, 14 Dec 2026 07:03:48 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Zhihao Ma, Qing Yin, Dong Wang, Derek Ho</p><p>Energy harvesting from biomechanical sources holds significant promise for energy-autonomous bio-integrated devices. However, high-efficiency energy conversion in the low-frequency range relevant to biomotion using soft materials remains a notorious challenge....</p><p>DOI: 10.1039/d6mh01977c</p>]]></description>
-</item>
-<item>
 <title>Guests Encapsulated in Metal-Organic Frameworks for Rechargeable Lithium-Based Batteries</title>
 <link>https://doi.org/10.1039/d6mh02366e</link>
 <guid isPermaLink="false">10.1039/d6mh02366e</guid>
 <pubDate>Mon, 14 Dec 2026 07:03:48 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Runhao Zhang, Meng Xian Zheng, Zelong Zhuang, Chenxu Li, Lei Zhang, Jiajia Li, Jingwei Liu</p><p>Metal-organic frameworks (MOFs) provide a structurally programmable platform for modulating electrochemical processes in rechargeable lithium-based batteries. Their intrinsic constraints, including low electronic conductivity, inadequate binding affinity toward specific ionic or...</p><p>DOI: 10.1039/d6mh02366e</p>]]></description>
+</item>
+<item>
+<title>Piezoionic Nanogenerator for Biomechanical Power Harvesting and Energy-Autonomous Sensing</title>
+<link>https://doi.org/10.1039/d6mh01977c</link>
+<guid isPermaLink="false">10.1039/d6mh01977c</guid>
+<pubDate>Mon, 14 Dec 2026 07:03:48 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Zhihao Ma, Qing Yin, Dong Wang, Derek Ho</p><p>Energy harvesting from biomechanical sources holds significant promise for energy-autonomous bio-integrated devices. However, high-efficiency energy conversion in the low-frequency range relevant to biomotion using soft materials remains a notorious challenge....</p><p>DOI: 10.1039/d6mh01977c</p>]]></description>
 </item>
 <item>
 <title>Endogenous Albumin-Inspired Thiol-Enhanced Tough Wet-Tissue Adhesive for Instant Wound Closure</title>
@@ -262,12 +262,5 @@
 <guid isPermaLink="false">10.1039/d6mh02206e</guid>
 <pubDate>Fri, 04 Dec 2026 08:47:28 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Zehui Li, Ruihan Jing, Shiqi Liu, Qian Ren, Hao Zhou, Baozhong Lü, Yupeng Chen, Feng Peng, Gegu Chen</p><p>Hierarchical nano-engineering of wood integrates interfacial reinforcement and inorganic flame-retardant protection, enabling the fabrication of a strong, tough, flame-retardant, and water-resistant composite.</p><p>DOI: 10.1039/d6mh02206e</p>]]></description>
-</item>
-<item>
-<title>Electrochemical access to tough thermoplastics by multigram-scale macromolecular electrolysis</title>
-<link>https://doi.org/10.1039/d6mh01669c</link>
-<guid isPermaLink="false">10.1039/d6mh01669c</guid>
-<pubDate>Thu, 03 Dec 2026 13:31:31 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Graham C. Gilchrist, Joshua D. Marquez, Kyle P. Stiles-Ryan, Nikta Izadi, Sean R. Gitter, Rhys W. Hughes, Chase M. Hartquist, Brent S. Sumerlin, Austin M. Evans</p><p>Herein, we report a multigram-scale electrochemical post-polymerization modification strategy for generating poly(styrene- co -ethylene) from redox-active styrenic copolymer precursors.</p><p>DOI: 10.1039/d6mh01669c</p>]]></description>
 </item>
 </channel></rss>

@@ -3,7 +3,7 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Thu, 17 Dec 2026 22:14:25 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 05:36:47 +0000</lastBuildDate>
 <item>
 <title>Knowledge Infrastructure: Building Better Ways to Know in Materials Science and Chemistry with Large Language Models</title>
 <link>https://doi.org/10.1039/d6dd00815a</link>
@@ -192,26 +192,5 @@
 <guid isPermaLink="false">10.1039/d6dd00590j</guid>
 <pubDate>Fri, 04 Dec 2026 14:03:01 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Sk Md Ahnaf Akif Alvi, Jan Janssen, Danny Perez, Douglas Allaire, Raymundo Arróyave</p><p>A Gaussian process on frozen foundation-model embeddings selects which generated crystals reach an expensive property calculation. Generators steered by reinforcement learning then match ungated fine-tuning with 2 to 7 times fewer oracle calls.</p><p>DOI: 10.1039/d6dd00590j</p>]]></description>
-</item>
-<item>
-<title>Strongly correlated chemical test systems for quantum algorithms</title>
-<link>https://doi.org/10.1039/d6dd00873a</link>
-<guid isPermaLink="false">10.1039/d6dd00873a</guid>
-<pubDate>Thu, 03 Dec 2026 21:43:25 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Srivathsan Poyyapakkam Sundar, Vibin Abraham, Bo Peng, Ayush Asthana</p><p>Chemically motivated strongly correlated systems reveal the importance of operator-pool design and adaptive subspace construction in quantum algorithms.</p><p>DOI: 10.1039/d6dd00873a</p>]]></description>
-</item>
-<item>
-<title>A traceable agentic framework for chemistry research query and analysis with thermoML database</title>
-<link>https://doi.org/10.1039/d6dd00753h</link>
-<guid isPermaLink="false">10.1039/d6dd00753h</guid>
-<pubDate>Thu, 03 Dec 2026 16:22:59 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Yunkai Sun, Adwaith Ravichandran, Hassan Harb, Rajeev S. Assary, Brian J. Ingram, Zhenzhen Yang</p><p>Hierarchical agents adequately answer everyday chemistry-context-heavy dynamic research questions by turning ThermoML’s nested per-DOI records into replies with grounded, traceable values and reasoning traces.</p><p>DOI: 10.1039/d6dd00753h</p>]]></description>
-</item>
-<item>
-<title>Functional groups as chemical information in digital organic synthesis</title>
-<link>https://doi.org/10.1039/d6dd00792a</link>
-<guid isPermaLink="false">10.1039/d6dd00792a</guid>
-<pubDate>Thu, 03 Dec 2026 15:31:07 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Miguel Alberto Flores-Ortiz, Andrés Aguilar-Granda</p><p>Functional groups provide a chemically meaningful link between molecular structure and reactivity.</p><p>DOI: 10.1039/d6dd00792a</p>]]></description>
 </item>
 </channel></rss>
