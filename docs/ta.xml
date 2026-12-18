@@ -3,7 +3,28 @@
 <title>RSC - Journal of Materials Chemistry A</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/ta</link>
 <description>RSC - Journal of Materials Chemistry A (via Crossref)</description>
-<lastBuildDate>Fri, 18 Dec 2026 12:58:54 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 22:09:35 +0000</lastBuildDate>
+<item>
+<title>Quantifying the sub-bandgap photothermal feedback of metallic lead in degrading halide perovskite solar cells: a spectral design map</title>
+<link>https://doi.org/10.1039/d6ta09683b</link>
+<guid isPermaLink="false">10.1039/d6ta09683b</guid>
+<pubDate>Fri, 18 Dec 2026 15:02:58 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Dongwook Lee, Jiwon Seo</p><p>Metallic lead (Pb 0 ) formed during halide-perovskite degradation can absorb sub-bandgap nearinfrared (NIR) light and heat the film, potentially accelerating further degradation. We estimate this feedback using a defect-chemistry model coupled...</p><p>DOI: 10.1039/d6ta09683b</p>]]></description>
+</item>
+<item>
+<title>Stabilization of Cu-doped La 0.3 Sr 1.7 Fe 1.5 Mo 0.5 O 6−δ decorated with bimetallic nanoparticles for the improvement of syngas production</title>
+<link>https://doi.org/10.1039/d6ta05926k</link>
+<guid isPermaLink="false">10.1039/d6ta05926k</guid>
+<pubDate>Fri, 18 Dec 2026 15:02:58 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Agata Ducka, Patryk Błaszczak, Muhammad Imran Asghar, Beata Bochentyn, Piotr Jasiński</p><p>A Cu-doped double perovskite series, La 0.3 Sr 1.7 Fe 1.5−0.75 x Mo 0.5−0.25 x Cu x O 6− δ (LSFCM, x = 0.10, 0.15, 0.2) was synthesized and studied for enhanced redox stability and catalytic performance in RWGS reaction. Novel quasi-core-shell NPs were formed.</p><p>DOI: 10.1039/d6ta05926k</p>]]></description>
+</item>
+<item>
+<title>Synthesis of Sn/hard carbon composites by carbothermal reduction of organotin compounds for sodium-ion battery anodes</title>
+<link>https://doi.org/10.1039/d6ta07782j</link>
+<guid isPermaLink="false">10.1039/d6ta07782j</guid>
+<pubDate>Fri, 18 Dec 2026 13:50:17 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> David Schuster, Philipp Materna, Johanna Lang, Clara Roller, Glen Smales, Heike M. A. Ehmann, Julian M. Rosalie, Max Schmallegger, Susanne Kerschberger, Ana Bogovic, Pia Winter, Sebastijan Kovačič, Bernd Fuchsbichler, Christian Slugovc</p><p>Organotin precursor structure controls Sn nanoparticle size in pDCPD-derived hard carbon, enabling high volumetric capacity and stable cycling.</p><p>DOI: 10.1039/d6ta07782j</p>]]></description>
+</item>
 <item>
 <title>Recent Advances in Nanostructure Engineering of Cathode Catalysts for Proton Exchange Membrane Fuel Cells</title>
 <link>https://doi.org/10.1039/d6ta04321f</link>
@@ -131,18 +152,18 @@
 <description><![CDATA[<p><b>Authors:</b> Zhen Zhang, Hang Zhang, Zhaoqi Song, Liangcheng Lin, Xiangchen Zeng, Qili Sun, Xiaoyu Ren</p><p>The intrinsic mechanism by which rare-earth incorporation in Ni hydroxides enhances catalytic performance, together with the dynamic structural evolution of the electrocatalyst under operating conditions, remains insufficiently resolved. Herein, we...</p><p>DOI: 10.1039/d6ta09037k</p>]]></description>
 </item>
 <item>
-<title>Generative AI-Driven Inverse Design of Visible-Light-Responsive Sr-Ti-M-O Photocatalysts for Solar Hydrogen Production</title>
-<link>https://doi.org/10.1039/d6ta09357d</link>
-<guid isPermaLink="false">10.1039/d6ta09357d</guid>
-<pubDate>Thu, 17 Dec 2026 01:43:21 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Hui Yang, Yifei Wang, Delin Yuan, Chaonan Cui, Zhou-Jun Wang</p><p>SrTiO3 is a benchmark photocatalyst for solar hydrogen production, yet its wide band gap severely constrains visible-light harvesting, hindering practical utilization. Developing visible-light-responsive alternatives with desirable band structures remains a...</p><p>DOI: 10.1039/d6ta09357d</p>]]></description>
-</item>
-<item>
 <title>Origins of Micro-Short Circuits and Capacity Decay in Ag/C-Based Anode-Free All-Solid-State Batteries</title>
 <link>https://doi.org/10.1039/d6ta07876a</link>
 <guid isPermaLink="false">10.1039/d6ta07876a</guid>
 <pubDate>Thu, 17 Dec 2026 01:43:21 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Bing Ding, Han Cui, Dongyan Wang, Zengjie Fan, Yangchen Wu, Hao Dang, Xiaogang Zhang</p><p>Anode-free all-solid-state batteries (ASSBs) employing nanosized silver/carbon (nAg/C) interlayers can increase cell-level energy density by eliminating preloaded Li anode. However, their limited cyclable Li inventory makes cell performances highly sensitive...</p><p>DOI: 10.1039/d6ta07876a</p>]]></description>
+</item>
+<item>
+<title>Generative AI-Driven Inverse Design of Visible-Light-Responsive Sr-Ti-M-O Photocatalysts for Solar Hydrogen Production</title>
+<link>https://doi.org/10.1039/d6ta09357d</link>
+<guid isPermaLink="false">10.1039/d6ta09357d</guid>
+<pubDate>Thu, 17 Dec 2026 01:43:21 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Hui Yang, Yifei Wang, Delin Yuan, Chaonan Cui, Zhou-Jun Wang</p><p>SrTiO3 is a benchmark photocatalyst for solar hydrogen production, yet its wide band gap severely constrains visible-light harvesting, hindering practical utilization. Developing visible-light-responsive alternatives with desirable band structures remains a...</p><p>DOI: 10.1039/d6ta09357d</p>]]></description>
 </item>
 <item>
 <title>Enhancing carrier transport in layered oxyhalide photocatalysts Bi 2 MO 4 Cl (M = rare-earth element) through orbital overlap modulation</title>
@@ -474,11 +495,11 @@
 <description><![CDATA[<p><b>Authors:</b> Dongwook Lee, Jiwon Seo</p><p>A central task in solid-electrolyte design is ranking candidate materials for their resistance to filamentary (dendritic) short circuit, and migration-barrier disorder is often reduced to a single scalar width for...</p><p>DOI: 10.1039/d6ta08951h</p>]]></description>
 </item>
 <item>
-<title>A Biazulene-Terpyridine Coordination Polymer Framework with a Narrow Bandgap for Efficient Photothermal CO₂ Methanation</title>
+<title>A biazulene–terpyridine coordination polymer framework with a narrow bandgap for efficient photothermal CO 2 methanation</title>
 <link>https://doi.org/10.1039/d6ta08226b</link>
 <guid isPermaLink="false">10.1039/d6ta08226b</guid>
 <pubDate>Fri, 11 Dec 2026 22:03:24 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Shahzeb Ali Samad, Muhammad Salman Nasir, Senhe Huang, Ziyu Fang, Boxu Feng, Kaiyue Jiang, Feng Qiu, Huiping Ji, Xiaodong Zhuang</p><p>Photothermal CO2 hydrogenation (PCH) offers a direct route to solar fuels, yet selective C-H bond formation in PCH without sacrificial agents or external heating remains elusive. Here, we report the...</p><p>DOI: 10.1039/d6ta08226b</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Shahzeb Ali Samad, Muhammad Salman Nasir, Senhe Huang, Ziyu Fang, Boxu Feng, Kaiyue Jiang, Feng Qiu, Huiping Ji, Xiaodong Zhuang</p><p>A biazulene–terpyridine coordination polymer framework with a narrow bandgap has been applied as an efficient catalyst for photothermal CO 2 methanation without external heating or sacrificial agents.</p><p>DOI: 10.1039/d6ta08226b</p>]]></description>
 </item>
 <item>
 <title>β-PbO₂ Positive Active Mass Formed with Bismuth Oxide and Sodium Tripolyphosphate: Crystallite Refinement, Discharge Capacity, Impedance, and a Cluster-Model View of Interfacial Binding</title>
@@ -544,11 +565,11 @@
 <description><![CDATA[<p><b>Authors:</b> Laura Femmer, Lukas Köbbing, Juliane Heitkämper, Sibylle Riedel, Devran Cay, Florin Adler, Birgit Esser, Alexander J. C. Kuehne, Zhirong Zhao-Karger, Piotr de Silva, Juan Maria García-Lastra, Birger Horstmann</p><p>A combined theoretical and experimental study unveils how distinct metal-ion binding motifs govern the different capacities of poly(1,4-anthraquinone).</p><p>DOI: 10.1039/d6ta07410c</p>]]></description>
 </item>
 <item>
-<title>Uncertainty-Aware Retrospective Active Learning for Electrodeposited Fe-Co-Ni Oxygen Evolution Catalysts</title>
+<title>Uncertainty-aware retrospective active learning for electrodeposited Fe–Co–Ni oxygen evolution catalysts</title>
 <link>https://doi.org/10.1039/d6ta06613e</link>
 <guid isPermaLink="false">10.1039/d6ta06613e</guid>
 <pubDate>Thu, 10 Dec 2026 16:23:00 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Samuel Brhane Alemayohu, Andraž Stariha, Marjan Bele, Črtomir Donik, Irena Paulin, Jakob Starec Oman, Vid Pungerčar, Miha Osredkar, Nejc Hodnik, Ana Rebeka Kamšek, Luka Suhadolnik</p><p>The development of efficient and stable oxygen evolution catalysts based on earth-abundant elements remains a challenge for scalable water electrolysis. A strong composition-property sensitivity and substantial variability in experiments challenge...</p><p>DOI: 10.1039/d6ta06613e</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Samuel Brhane Alemayohu, Andraž Stariha, Marjan Bele, Črtomir Donik, Irena Paulin, Jakob Starec Oman, Vid Pungerčar, Miha Osredkar, Nejc Hodnik, Ana Rebeka Kamšek, Luka Suhadolnik</p><p>Uncertainty-aware machine learning on 100 electrodeposited Fe–Co–Ni films maps how composition affects catalytic activity for the oxygen evolution reaction. The model identifies a Ni-rich, intermediate-Fe region predicted to be among the most active.</p><p>DOI: 10.1039/d6ta06613e</p>]]></description>
 </item>
 <item>
 <title>Cation redistribution-induced modifications of spin dynamics and enhancement of interfacial charge transfer in ZnFe 2 O 4 anodes by aliovalent substitution</title>
