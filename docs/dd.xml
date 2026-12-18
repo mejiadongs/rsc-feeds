@@ -3,7 +3,7 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Fri, 18 Dec 2026 05:36:47 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 12:59:14 +0000</lastBuildDate>
 <item>
 <title>Knowledge Infrastructure: Building Better Ways to Know in Materials Science and Chemistry with Large Language Models</title>
 <link>https://doi.org/10.1039/d6dd00815a</link>
@@ -47,11 +47,11 @@
 <description><![CDATA[<p><b>Authors:</b> Leo Karlsson, Min-Hsueh Chiu, Tyler S Mathis, Brendan Foley, Mathias  Stokkebye Nissen, Peter Beck, Patrick Huck, Kristin Persson, Alexander Bagger</p><p>Aqueous stability is a critical constraint in the discovery of materials for electrocatalysis, corrosion-resistant systems, and electrochemical energy technologies. Conventional Pourbaix analysis follows a material-first workflow in which a predefined...</p><p>DOI: 10.1039/d6dd00845c</p>]]></description>
 </item>
 <item>
-<title>LLM-Guided Hypothesis Learning from Autonomous Scanning Probe Microscopy Experiments</title>
+<title>LLM-guided hypothesis learning from autonomous scanning probe microscopy experiments</title>
 <link>https://doi.org/10.1039/d6dd00632a</link>
 <guid isPermaLink="false">10.1039/d6dd00632a</guid>
 <pubDate>Wed, 16 Dec 2026 03:03:20 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Boris Slautin, Utkarsh Pratiush, Yu Liu, Kamyar Barakati, Sergei V. Kalinin</p><p>Autonomous experimentation has transformed microscopy and materials discovery by enabling closed-loop optimization including imaging and spectroscopy tuning, strucutre property relationship discovery, and exploration of combinatorial libraries. However, most current workflows...</p><p>DOI: 10.1039/d6dd00632a</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Boris N. Slautin, Utkarsh Pratiush, Yu Liu, Kamyar Barakati, Sergei V. Kalinin</p><p>We combine symbolic regression and LLM-based physical evaluation to generate and refine analytical hypotheses during autonomous scanning probe microscopy. The approach is demonstrated using ferroelectric domain switching in PZT.</p><p>DOI: 10.1039/d6dd00632a</p>]]></description>
 </item>
 <item>
 <title>From AI agents for materials science to agentic materials science: evaluating autonomy, evidence and decision rights</title>
