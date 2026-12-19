@@ -3,7 +3,42 @@
 <title>RSC - All subscribed journals</title>
 <link>https://pubs.rsc.org</link>
 <description>RSC - All subscribed journals (via Crossref)</description>
-<lastBuildDate>Sat, 19 Dec 2026 05:26:38 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 12:29:33 +0000</lastBuildDate>
+<item>
+<title>[TA] Perovskite-pyrochlore heterostructuring enables exceptional high-field cycling stability in lead-free relaxor ferroelectrics †</title>
+<link>https://doi.org/10.1039/d6ta08754j</link>
+<guid isPermaLink="false">10.1039/d6ta08754j</guid>
+<pubDate>Sat, 19 Dec 2026 11:03:09 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> TianCheng Luo, Hongmei Jing, Hu Zhang, Wenjun Cao, Jingru Xu, Ye Tian, Pan Gao, Ting Wang, Wanbiao Hu, Zibin Chen, Jin Li, Zixiong Sun</p><p>Maintaining high energy-storage performance under prolonged high-field electrical cycling remains a critical challenge for lead-free dielectric capacitors because local electric-field concentration and defect-mediated charge transport can progressively destabilize polarization and...</p><p>DOI: 10.1039/d6ta08754j</p>]]></description>
+</item>
+<item>
+<title>[NR] Steering selective HMF photooxidation to DFF over defective ZnIn2S4 by reaction network engineering</title>
+<link>https://doi.org/10.1039/d6nr03988j</link>
+<guid isPermaLink="false">10.1039/d6nr03988j</guid>
+<pubDate>Sat, 19 Dec 2026 10:03:37 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Chuang Han, Ziteng Wang, Wencong Liu, Yajuan Wang, Baoan Fan, Lan Yuan</p><p>Photocatalytic selective oxidation of 5-hydroxymethylfurfural (HMF) to 2,5-diformylfuran (DFF) faces several competing reaction pathways, and thus requires rational catalyst design and reaction network engineering. Herein, we engineered sulfur vacancies into...</p><p>DOI: 10.1039/d6nr03988j</p>]]></description>
+</item>
+<item>
+<title>[CP] Exploring Pendulum Rotor Dynamics in 2H5-Phenylethynide-modified MFU-4l via Low-Temperature NMR and Computational Simulations</title>
+<link>https://doi.org/10.1039/d6cp02839j</link>
+<guid isPermaLink="false">10.1039/d6cp02839j</guid>
+<pubDate>Sat, 19 Dec 2026 10:03:37 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Jennifer Schnabel, Tobias Bode, DEBOLINA MUKHERJEE, Bjoern Bredenkoetter, Marko Bertmer, Eike Brunner, Dirk Volkmer</p><p>Implementing functional groups in metal-organic frameworks (MOFs) giving rise to pendular motion calls for a strategic congruence of rigid lattice architectures and clapper-like molecular rotors acting as pendulum rotors which...</p><p>DOI: 10.1039/d6cp02839j</p>]]></description>
+</item>
+<item>
+<title>[TA] Layer Arrangement Engineering of High-Loading Composite Cathodes for All-Solid-State Lithium-Sulfur Batteries</title>
+<link>https://doi.org/10.1039/d6ta09141e</link>
+<guid isPermaLink="false">10.1039/d6ta09141e</guid>
+<pubDate>Sat, 19 Dec 2026 07:03:12 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Seung-Bo Hong, Jeong-Tae Kim, Jung-Ho Lee, Hun-Gi Jung, Jieun Lee</p><p>High-loading all-solid-state lithium-sulfur batteries require careful control of composite cathode composition and architecture to sustain electrochemical performance in thick sulfur cathodes. Herein, cathodes with different carbon-tosolid-electrolyte ratios were investigated at...</p><p>DOI: 10.1039/d6ta09141e</p>]]></description>
+</item>
+<item>
+<title>[DD] The Same and Not the Same: Towards an AI-Assisted, Machine-Auditable Genealogy of Chemical Theories</title>
+<link>https://doi.org/10.1039/d6dd00967k</link>
+<guid isPermaLink="false">10.1039/d6dd00967k</guid>
+<pubDate>Sat, 19 Dec 2026 07:03:11 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Junyi Gong, Zijie Qiu, Zheng Zhao, Ben Zhong Tang</p><p>Chemical theory is transmitted through local models, inherited rules and mechanistic narratives whose relations are rarely explicit. AI now makes candidate propositions, translations and proofs cheap to generate, but it...</p><p>DOI: 10.1039/d6dd00967k</p>]]></description>
+</item>
 <item>
 <title>[TC] Quadruple Anti-Icing Films Based on a 3D Network of PDMS@Ti 3 C 2 Microspheres</title>
 <link>https://doi.org/10.1039/d6tc02621d</link>
@@ -54,18 +89,18 @@
 <description><![CDATA[<p><b>Authors:</b> Claudia-Rosa Santiago-Ramírez, Abu Bakar Siddique, Nicolás Antonio Ulloa-Castillo, Raúl RLP Lucio-Porto, Roxana RBP Berlanga-Pérez, David Avellaneda Avellaneda, Miguel-Angel Gracia-Pinilla</p><p>Composite photocatalysts are routinely classified as heterojunctions from ex situ observables, most commonly Mott-Schottky (M-S) intercepts and Tauc gaps used to construct band diagrams. Here that inference is tested directly...</p><p>DOI: 10.1039/d6sc06679h</p>]]></description>
 </item>
 <item>
-<title>[TA] Quantifying the sub-bandgap photothermal feedback of metallic lead in degrading halide perovskite solar cells: a spectral design map</title>
-<link>https://doi.org/10.1039/d6ta09683b</link>
-<guid isPermaLink="false">10.1039/d6ta09683b</guid>
-<pubDate>Fri, 18 Dec 2026 15:02:58 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Dongwook Lee, Jiwon Seo</p><p>Metallic lead (Pb 0 ) formed during halide-perovskite degradation can absorb sub-bandgap nearinfrared (NIR) light and heat the film, potentially accelerating further degradation. We estimate this feedback using a defect-chemistry model coupled...</p><p>DOI: 10.1039/d6ta09683b</p>]]></description>
-</item>
-<item>
 <title>[TA] Stabilization of Cu-doped La 0.3 Sr 1.7 Fe 1.5 Mo 0.5 O 6−δ decorated with bimetallic nanoparticles for the improvement of syngas production</title>
 <link>https://doi.org/10.1039/d6ta05926k</link>
 <guid isPermaLink="false">10.1039/d6ta05926k</guid>
 <pubDate>Fri, 18 Dec 2026 15:02:58 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Agata Ducka, Patryk Błaszczak, Muhammad Imran Asghar, Beata Bochentyn, Piotr Jasiński</p><p>A Cu-doped double perovskite series, La 0.3 Sr 1.7 Fe 1.5−0.75 x Mo 0.5−0.25 x Cu x O 6− δ (LSFCM, x = 0.10, 0.15, 0.2) was synthesized and studied for enhanced redox stability and catalytic performance in RWGS reaction. Novel quasi-core-shell NPs were formed.</p><p>DOI: 10.1039/d6ta05926k</p>]]></description>
+</item>
+<item>
+<title>[TA] Quantifying the sub-bandgap photothermal feedback of metallic lead in degrading halide perovskite solar cells: a spectral design map</title>
+<link>https://doi.org/10.1039/d6ta09683b</link>
+<guid isPermaLink="false">10.1039/d6ta09683b</guid>
+<pubDate>Fri, 18 Dec 2026 15:02:58 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Dongwook Lee, Jiwon Seo</p><p>Metallic lead (Pb 0 ) formed during halide-perovskite degradation can absorb sub-bandgap nearinfrared (NIR) light and heat the film, potentially accelerating further degradation. We estimate this feedback using a defect-chemistry model coupled...</p><p>DOI: 10.1039/d6ta09683b</p>]]></description>
 </item>
 <item>
 <title>[TC] Pyrene-based blue-emitting materials for organic light-emitting diodes: challenges, design strategies, and structure–property insights</title>
@@ -1657,18 +1692,18 @@
 <description><![CDATA[<p><b>Authors:</b> Yeeun Song, Youngho Han, Nikhil Bhalla, Doojin Lee</p><p>Hydrodynamic slip is commonly associated with hydrophobicity, while hydrophilic surfaces are ex- pected to impose stronger liquid pinning. Here we show that this hierarchy can reverse under shear. Using overtone-resolved...</p><p>DOI: 10.1039/d6nr02951e</p>]]></description>
 </item>
 <item>
-<title>[TC] Unsymmetrical Blue Squaraine Dye for Indoor Photovoltaics: Controlling Aggregation for Enhanced Visible Light Absorption</title>
-<link>https://doi.org/10.1039/d6tc02678h</link>
-<guid isPermaLink="false">10.1039/d6tc02678h</guid>
-<pubDate>Tue, 15 Dec 2026 07:03:48 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Abhishek Singh, Annu Annie George, Jewel Thomas, Jesna Siby, Suraj Soman, Jayaraj Nithyanandhan</p><p>Indoline functionalized with the alkyl-groups has been used as donor moiety in an unsymmetrical blue squaraine dye, AB2.Here, alkyl-groups connected to the donor units to control dye-aggregation on the TiO 2 ...</p><p>DOI: 10.1039/d6tc02678h</p>]]></description>
-</item>
-<item>
 <title>[TC] Pyrazole-Tetraphenylethylene: A Multifunctional Thermo-Aggregation-Induced Emission Hybrid Luminogen</title>
 <link>https://doi.org/10.1039/d6tc03606f</link>
 <guid isPermaLink="false">10.1039/d6tc03606f</guid>
 <pubDate>Tue, 15 Dec 2026 07:03:48 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Sivakumar Shanmugam, Rameshbabu Ajaydev, Natrajan Savitha Devi, Shu-Pao Wu</p><p>Developing multi-stimuli-temperature-responsive luminescent materials for broad photophysical applications is a critical challenge. Herein, we design and synthesize N-(4-methoxyphenyl)-3-(4-(1,2,2-triphenylvinyl)phenyl)-1H-pyrazol-5-amine (Py-TPE), a novel donor-acceptor-donor (D-A-D) hybrid material with tunable aggregation-induced emission (AIE),...</p><p>DOI: 10.1039/d6tc03606f</p>]]></description>
+</item>
+<item>
+<title>[TC] Unsymmetrical Blue Squaraine Dye for Indoor Photovoltaics: Controlling Aggregation for Enhanced Visible Light Absorption</title>
+<link>https://doi.org/10.1039/d6tc02678h</link>
+<guid isPermaLink="false">10.1039/d6tc02678h</guid>
+<pubDate>Tue, 15 Dec 2026 07:03:48 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Abhishek Singh, Annu Annie George, Jewel Thomas, Jesna Siby, Suraj Soman, Jayaraj Nithyanandhan</p><p>Indoline functionalized with the alkyl-groups has been used as donor moiety in an unsymmetrical blue squaraine dye, AB2.Here, alkyl-groups connected to the donor units to control dye-aggregation on the TiO 2 ...</p><p>DOI: 10.1039/d6tc02678h</p>]]></description>
 </item>
 <item>
 <title>[TA] Coupling Undercoordinated Co Sites with Photoinduced Interfacial Electron Transfer for Nonradical Peracetic Acid Activation</title>
@@ -2294,18 +2329,18 @@
 <description><![CDATA[<p><b>Authors:</b> Ziwei Hu, Soh Kushida, Takeshi Yasuda, Yohei Yamamoto, Takaki Kanbara, Junpei Kuwabara</p><p>Terminal groups in π-conjugated polymers are present in small amounts but can strongly influence excited-state behaviour.Herein, dye-terminated thieno [3,4-c]pyrrole-4,6-dione (TPD)/fluorene-based conjugated polymers were synthesised by direct arylation to clarify how...</p><p>DOI: 10.1039/d6tc03509d</p>]]></description>
 </item>
 <item>
-<title>[MH] Piezoionic Nanogenerator for Biomechanical Power Harvesting and Energy-Autonomous Sensing</title>
-<link>https://doi.org/10.1039/d6mh01977c</link>
-<guid isPermaLink="false">10.1039/d6mh01977c</guid>
-<pubDate>Mon, 14 Dec 2026 07:03:48 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Zhihao Ma, Qing Yin, Dong Wang, Derek Ho</p><p>Energy harvesting from biomechanical sources holds significant promise for energy-autonomous bio-integrated devices. However, high-efficiency energy conversion in the low-frequency range relevant to biomotion using soft materials remains a notorious challenge....</p><p>DOI: 10.1039/d6mh01977c</p>]]></description>
-</item>
-<item>
 <title>[MH] Guests Encapsulated in Metal-Organic Frameworks for Rechargeable Lithium-Based Batteries</title>
 <link>https://doi.org/10.1039/d6mh02366e</link>
 <guid isPermaLink="false">10.1039/d6mh02366e</guid>
 <pubDate>Mon, 14 Dec 2026 07:03:48 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Runhao Zhang, Meng Xian Zheng, Zelong Zhuang, Chenxu Li, Lei Zhang, Jiajia Li, Jingwei Liu</p><p>Metal-organic frameworks (MOFs) provide a structurally programmable platform for modulating electrochemical processes in rechargeable lithium-based batteries. Their intrinsic constraints, including low electronic conductivity, inadequate binding affinity toward specific ionic or...</p><p>DOI: 10.1039/d6mh02366e</p>]]></description>
+</item>
+<item>
+<title>[MH] Piezoionic Nanogenerator for Biomechanical Power Harvesting and Energy-Autonomous Sensing</title>
+<link>https://doi.org/10.1039/d6mh01977c</link>
+<guid isPermaLink="false">10.1039/d6mh01977c</guid>
+<pubDate>Mon, 14 Dec 2026 07:03:48 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Zhihao Ma, Qing Yin, Dong Wang, Derek Ho</p><p>Energy harvesting from biomechanical sources holds significant promise for energy-autonomous bio-integrated devices. However, high-efficiency energy conversion in the low-frequency range relevant to biomotion using soft materials remains a notorious challenge....</p><p>DOI: 10.1039/d6mh01977c</p>]]></description>
 </item>
 <item>
 <title>[TC] Isolated [BiI 6 ] 3-octahedra in a zero-dimensional hybrid bismuth iodide perovskite enable ultralow-voltage switching and high-gain ultraviolet photodetection</title>

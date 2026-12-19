@@ -3,7 +3,21 @@
 <title>RSC - Journal of Materials Chemistry A</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/ta</link>
 <description>RSC - Journal of Materials Chemistry A (via Crossref)</description>
-<lastBuildDate>Sat, 19 Dec 2026 05:26:21 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 12:29:03 +0000</lastBuildDate>
+<item>
+<title>Perovskite-pyrochlore heterostructuring enables exceptional high-field cycling stability in lead-free relaxor ferroelectrics †</title>
+<link>https://doi.org/10.1039/d6ta08754j</link>
+<guid isPermaLink="false">10.1039/d6ta08754j</guid>
+<pubDate>Sat, 19 Dec 2026 11:03:09 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> TianCheng Luo, Hongmei Jing, Hu Zhang, Wenjun Cao, Jingru Xu, Ye Tian, Pan Gao, Ting Wang, Wanbiao Hu, Zibin Chen, Jin Li, Zixiong Sun</p><p>Maintaining high energy-storage performance under prolonged high-field electrical cycling remains a critical challenge for lead-free dielectric capacitors because local electric-field concentration and defect-mediated charge transport can progressively destabilize polarization and...</p><p>DOI: 10.1039/d6ta08754j</p>]]></description>
+</item>
+<item>
+<title>Layer Arrangement Engineering of High-Loading Composite Cathodes for All-Solid-State Lithium-Sulfur Batteries</title>
+<link>https://doi.org/10.1039/d6ta09141e</link>
+<guid isPermaLink="false">10.1039/d6ta09141e</guid>
+<pubDate>Sat, 19 Dec 2026 07:03:12 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Seung-Bo Hong, Jeong-Tae Kim, Jung-Ho Lee, Hun-Gi Jung, Jieun Lee</p><p>High-loading all-solid-state lithium-sulfur batteries require careful control of composite cathode composition and architecture to sustain electrochemical performance in thick sulfur cathodes. Herein, cathodes with different carbon-tosolid-electrolyte ratios were investigated at...</p><p>DOI: 10.1039/d6ta09141e</p>]]></description>
+</item>
 <item>
 <title>Metal Halide Perovskites: From Material Design to Electrochemical Energy Conversion and Storage</title>
 <link>https://doi.org/10.1039/d6ta07245c</link>
@@ -26,18 +40,18 @@
 <description><![CDATA[<p><b>Authors:</b> Yaolu Zhou, Sai Wang, Xiangju Meng, Qi Sun</p><p>Emerging contaminant removal demands selective discrimination of chemically diverse pollutants, often at trace concentrations in complex aqueous environments. Covalent organic framework (COF) membranes offer opportunities to address these challenges by...</p><p>DOI: 10.1039/d6ta09495c</p>]]></description>
 </item>
 <item>
-<title>Quantifying the sub-bandgap photothermal feedback of metallic lead in degrading halide perovskite solar cells: a spectral design map</title>
-<link>https://doi.org/10.1039/d6ta09683b</link>
-<guid isPermaLink="false">10.1039/d6ta09683b</guid>
-<pubDate>Fri, 18 Dec 2026 15:02:58 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Dongwook Lee, Jiwon Seo</p><p>Metallic lead (Pb 0 ) formed during halide-perovskite degradation can absorb sub-bandgap nearinfrared (NIR) light and heat the film, potentially accelerating further degradation. We estimate this feedback using a defect-chemistry model coupled...</p><p>DOI: 10.1039/d6ta09683b</p>]]></description>
-</item>
-<item>
 <title>Stabilization of Cu-doped La 0.3 Sr 1.7 Fe 1.5 Mo 0.5 O 6−δ decorated with bimetallic nanoparticles for the improvement of syngas production</title>
 <link>https://doi.org/10.1039/d6ta05926k</link>
 <guid isPermaLink="false">10.1039/d6ta05926k</guid>
 <pubDate>Fri, 18 Dec 2026 15:02:58 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Agata Ducka, Patryk Błaszczak, Muhammad Imran Asghar, Beata Bochentyn, Piotr Jasiński</p><p>A Cu-doped double perovskite series, La 0.3 Sr 1.7 Fe 1.5−0.75 x Mo 0.5−0.25 x Cu x O 6− δ (LSFCM, x = 0.10, 0.15, 0.2) was synthesized and studied for enhanced redox stability and catalytic performance in RWGS reaction. Novel quasi-core-shell NPs were formed.</p><p>DOI: 10.1039/d6ta05926k</p>]]></description>
+</item>
+<item>
+<title>Quantifying the sub-bandgap photothermal feedback of metallic lead in degrading halide perovskite solar cells: a spectral design map</title>
+<link>https://doi.org/10.1039/d6ta09683b</link>
+<guid isPermaLink="false">10.1039/d6ta09683b</guid>
+<pubDate>Fri, 18 Dec 2026 15:02:58 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Dongwook Lee, Jiwon Seo</p><p>Metallic lead (Pb 0 ) formed during halide-perovskite degradation can absorb sub-bandgap nearinfrared (NIR) light and heat the film, potentially accelerating further degradation. We estimate this feedback using a defect-chemistry model coupled...</p><p>DOI: 10.1039/d6ta09683b</p>]]></description>
 </item>
 <item>
 <title>Synthesis of Sn/hard carbon composites by carbothermal reduction of organotin compounds for sodium-ion battery anodes</title>
