@@ -3,7 +3,7 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Fri, 18 Dec 2026 22:09:48 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 05:26:34 +0000</lastBuildDate>
 <item>
 <title>Are superintelligent LLMs going to surpass synthetic chemists?</title>
 <link>https://doi.org/10.1039/d6dd00708b</link>
@@ -185,19 +185,5 @@
 <guid isPermaLink="false">10.1039/d6dd00766j</guid>
 <pubDate>Mon, 07 Dec 2026 07:03:13 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Qingyi Zhu, Emma King-Smith</p><p>Discernment of optical rotation of natural products and related structures via machine learning.</p><p>DOI: 10.1039/d6dd00766j</p>]]></description>
-</item>
-<item>
-<title>Rongzai agent: a large language model-based autonomous assistant for Rietveld refinement of neutron diffraction data</title>
-<link>https://doi.org/10.1039/d6dd00489j</link>
-<guid isPermaLink="false">10.1039/d6dd00489j</guid>
-<pubDate>Fri, 04 Dec 2026 22:43:42 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Qingmeng Li, Hao Wang, Dongbo Xiong, Rong Du, Zhengde Zhang, Jiajun Zhong, Wenhai Ji, Hao Hu, Yiyu Zhang, Bolun Zhang, Hong Wang, Yongfeng Zhu, Fazhi Qi, Junrong Zhang</p><p>Rongzai is the first intelligent agent for autonomous NPD Rietveld refinement. It integrates an LLM with expert refinement knowledge and matches or surpasses two human specialists in refinement quality.</p><p>DOI: 10.1039/d6dd00489j</p>]]></description>
-</item>
-<item>
-<title>Surrogate-gated generation and foundation-model embeddings for Bayesian materials design</title>
-<link>https://doi.org/10.1039/d6dd00590j</link>
-<guid isPermaLink="false">10.1039/d6dd00590j</guid>
-<pubDate>Fri, 04 Dec 2026 14:03:01 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Sk Md Ahnaf Akif Alvi, Jan Janssen, Danny Perez, Douglas Allaire, Raymundo Arróyave</p><p>A Gaussian process on frozen foundation-model embeddings selects which generated crystals reach an expensive property calculation. Generators steered by reinforcement learning then match ungated fine-tuning with 2 to 7 times fewer oracle calls.</p><p>DOI: 10.1039/d6dd00590j</p>]]></description>
 </item>
 </channel></rss>
