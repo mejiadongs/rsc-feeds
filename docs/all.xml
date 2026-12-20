@@ -3,7 +3,7 @@
 <title>RSC - All subscribed journals</title>
 <link>https://pubs.rsc.org</link>
 <description>RSC - All subscribed journals (via Crossref)</description>
-<lastBuildDate>Sun, 20 Dec 2026 12:36:29 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 21:45:12 +0000</lastBuildDate>
 <item>
 <title>[TC] Interfacial Engineering of AlCoSe@rGO Core-Shell Nanocubes with MXene Quantum Dots for Solid-State Asymmetric Supercapacitors</title>
 <link>https://doi.org/10.1039/d6tc03029g</link>
@@ -2343,18 +2343,18 @@
 <description><![CDATA[<p><b>Authors:</b> Ziwei Hu, Soh Kushida, Takeshi Yasuda, Yohei Yamamoto, Takaki Kanbara, Junpei Kuwabara</p><p>Terminal groups in π-conjugated polymers are present in small amounts but can strongly influence excited-state behaviour.Herein, dye-terminated thieno [3,4-c]pyrrole-4,6-dione (TPD)/fluorene-based conjugated polymers were synthesised by direct arylation to clarify how...</p><p>DOI: 10.1039/d6tc03509d</p>]]></description>
 </item>
 <item>
-<title>[MH] Guests Encapsulated in Metal-Organic Frameworks for Rechargeable Lithium-Based Batteries</title>
-<link>https://doi.org/10.1039/d6mh02366e</link>
-<guid isPermaLink="false">10.1039/d6mh02366e</guid>
-<pubDate>Mon, 14 Dec 2026 07:03:48 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Runhao Zhang, Meng Xian Zheng, Zelong Zhuang, Chenxu Li, Lei Zhang, Jiajia Li, Jingwei Liu</p><p>Metal-organic frameworks (MOFs) provide a structurally programmable platform for modulating electrochemical processes in rechargeable lithium-based batteries. Their intrinsic constraints, including low electronic conductivity, inadequate binding affinity toward specific ionic or...</p><p>DOI: 10.1039/d6mh02366e</p>]]></description>
-</item>
-<item>
 <title>[MH] Piezoionic Nanogenerator for Biomechanical Power Harvesting and Energy-Autonomous Sensing</title>
 <link>https://doi.org/10.1039/d6mh01977c</link>
 <guid isPermaLink="false">10.1039/d6mh01977c</guid>
 <pubDate>Mon, 14 Dec 2026 07:03:48 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Zhihao Ma, Qing Yin, Dong Wang, Derek Ho</p><p>Energy harvesting from biomechanical sources holds significant promise for energy-autonomous bio-integrated devices. However, high-efficiency energy conversion in the low-frequency range relevant to biomotion using soft materials remains a notorious challenge....</p><p>DOI: 10.1039/d6mh01977c</p>]]></description>
+</item>
+<item>
+<title>[MH] Guests Encapsulated in Metal-Organic Frameworks for Rechargeable Lithium-Based Batteries</title>
+<link>https://doi.org/10.1039/d6mh02366e</link>
+<guid isPermaLink="false">10.1039/d6mh02366e</guid>
+<pubDate>Mon, 14 Dec 2026 07:03:48 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Runhao Zhang, Meng Xian Zheng, Zelong Zhuang, Chenxu Li, Lei Zhang, Jiajia Li, Jingwei Liu</p><p>Metal-organic frameworks (MOFs) provide a structurally programmable platform for modulating electrochemical processes in rechargeable lithium-based batteries. Their intrinsic constraints, including low electronic conductivity, inadequate binding affinity toward specific ionic or...</p><p>DOI: 10.1039/d6mh02366e</p>]]></description>
 </item>
 <item>
 <title>[TC] Isolated [BiI 6 ] 3-octahedra in a zero-dimensional hybrid bismuth iodide perovskite enable ultralow-voltage switching and high-gain ultraviolet photodetection</title>
