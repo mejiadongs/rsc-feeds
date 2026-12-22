@@ -3,7 +3,35 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Mon, 21 Dec 2026 15:45:57 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 00:48:00 +0000</lastBuildDate>
+<item>
+<title>Machine learning-based screening of high-entropy alloy AlCoCrFeNi particles produced via high-energy mechanical alloying method</title>
+<link>https://doi.org/10.1039/d6dd00138f</link>
+<guid isPermaLink="false">10.1039/d6dd00138f</guid>
+<pubDate>Mon, 21 Dec 2026 20:43:16 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Keshav Palanchu, Stijn DeBaerdemacker, Gobinda C. Saha</p><p>There is a growing interest in exploring high entropy alloys (HEAs) due to their superior mechanical and thermal properties. Although numerous routes exist for producing HEA particles, mechanical alloying (MA)...</p><p>DOI: 10.1039/d6dd00138f</p>]]></description>
+</item>
+<item>
+<title>JAREX: An Acquisition Function for Multi-Objective Algorithmic Process Characterization</title>
+<link>https://doi.org/10.1039/d6dd00618c</link>
+<guid isPermaLink="false">10.1039/d6dd00618c</guid>
+<pubDate>Mon, 21 Dec 2026 19:23:12 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Xinyang Li, Kevin Stone, Ajit Vikram</p><p>Pharmaceutical process characterization is central to Quality by Design because it defines how variations in process parameters affect the ability to meet product quality specifications, thereby supporting proven acceptable ranges...</p><p>DOI: 10.1039/d6dd00618c</p>]]></description>
+</item>
+<item>
+<title>Topological Laplacian-Enhanced Multimodal Learning for Opioid Agonist -Antagonist Prediction</title>
+<link>https://doi.org/10.1039/d6dd00589f</link>
+<guid isPermaLink="false">10.1039/d6dd00589f</guid>
+<pubDate>Mon, 21 Dec 2026 19:23:12 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Dong Chen, Guowei Wei</p><p>Opioid receptor modulators are central to analgesia, opioid-use-disorder treatment, and receptor-subtype pharmacology. However, predicting which small molecules act as agonists or antagonists at specific opioid receptors remains challenging because activity...</p><p>DOI: 10.1039/d6dd00589f</p>]]></description>
+</item>
+<item>
+<title>E(3)-VERDE: A 3D-Equivariant Neural Network for the Complete Ground- and Excited-State Redox Landscape of Organic Photocatalysts</title>
+<link>https://doi.org/10.1039/d6dd00352d</link>
+<guid isPermaLink="false">10.1039/d6dd00352d</guid>
+<pubDate>Mon, 21 Dec 2026 16:03:06 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Steven A. Lopez, Andres Camilo Lopez Meza, Leticia Adao Gomes</p><p>Photoredox catalysis enables mild visible-light-driven chemical transformations; the rational design of organic photocatalysts is difficult because it requires ground- and excited-state redox potentials challenging to obtain by experiment or quantum...</p><p>DOI: 10.1039/d6dd00352d</p>]]></description>
+</item>
 <item>
 <title>The Same and Not the Same: Towards an AI-Assisted, Machine-Auditable Genealogy of Chemical Theories</title>
 <link>https://doi.org/10.1039/d6dd00967k</link>
@@ -82,11 +110,11 @@
 <description><![CDATA[<p><b>Authors:</b> Leo Andrekson, Robin Rydbergh, Rocío Mercado, Michaela Wenzel</p><p>Data scarcity is a major bottleneck in artificial intelligence (AI)-guided peptide engineering, where experimental training sets often contain only tens to a few hundred sequences, and it is difficult to...</p><p>DOI: 10.1039/d6dd00832a</p>]]></description>
 </item>
 <item>
-<title>Mapping Unconventional Chemical Space for Near-Infrared Organic Emitters with Tailored Photophysical Properties</title>
+<title>Mapping unconventional chemical space for near-infrared organic emitters with tailored photophysical properties</title>
 <link>https://doi.org/10.1039/d6dd00878j</link>
 <guid isPermaLink="false">10.1039/d6dd00878j</guid>
 <pubDate>Mon, 14 Dec 2026 13:04:06 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> R. Nikhitha, Sandhyarani Pal, Pachaiyappan Rajamalli, Anirban Mondal</p><p>Near-infrared (NIR) organic emitters are vital for advanced optoelectronic, optical communication, and bioimaging technologies, yet designing molecules that simultaneously achieve long-wavelength emission and controlled excited-state dynamics remains hindered by the...</p><p>DOI: 10.1039/d6dd00878j</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Nikhitha R., Sandhyarani Pal, Pachaiyappan Rajamalli, Anirban Mondal</p><p>An ML-guided strategy hybridizes photovoltaic NFAs with TADF emitters to screen 1849 molecules. The synthesized lead candidate, NIT-06, achieves 710 nm NIR emission and a 0.18 eV Δ E ST , unlocking unexplored chemical space.</p><p>DOI: 10.1039/d6dd00878j</p>]]></description>
 </item>
 <item>
 <title>Machine-learning interatomic potentials provide transferable physicochemical representations for molecular p K a prediction</title>
@@ -171,26 +199,5 @@
 <guid isPermaLink="false">10.1039/d6dd00461j</guid>
 <pubDate>Tue, 08 Dec 2026 01:23:18 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Doogie Oh, Yongdoo Park</p><p>Seq2seq models with ESM-2 encoders were fine-tuned on protein–peptide pairs. The models can generate candidate peptide binders from a target protein sequence alone without requiring structural information or a predefined peptide length.</p><p>DOI: 10.1039/d6dd00461j</p>]]></description>
-</item>
-<item>
-<title>AERIS: an automated extensional rheology imaging system for rapid, high-throughput characterization of soft materials</title>
-<link>https://doi.org/10.1039/d6dd00692b</link>
-<guid isPermaLink="false">10.1039/d6dd00692b</guid>
-<pubDate>Mon, 07 Dec 2026 14:36:33 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Gayatri Prakash, Bo Chan Seo, Aaron Zeng, Frank X. Gu</p><p>AERIS is a modular, open source, low-cost platform for rapid, autonomous rheological characterization of complex soft material formulations during discovery.</p><p>DOI: 10.1039/d6dd00692b</p>]]></description>
-</item>
-<item>
-<title>Evaluating modular retrieval-augmented generation pipelines for solid-state electrolyte knowledge extraction</title>
-<link>https://doi.org/10.1039/d6dd00348f</link>
-<guid isPermaLink="false">10.1039/d6dd00348f</guid>
-<pubDate>Mon, 07 Dec 2026 07:03:37 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Limin Li, Mingzhe Li, Rui Su, Di Zhang, Xinyu Ma, Luxiang Lin, Aoni Xu, Piao Ma, Hao Li</p><p>Knowledge of inorganic solid-state electrolyte (SSE) synthesis is dispersed across scientific literature containing dense chemical notation and complex processing protocols.</p><p>DOI: 10.1039/d6dd00348f</p>]]></description>
-</item>
-<item>
-<title>Machine learning for predicting the configuration of small molecules</title>
-<link>https://doi.org/10.1039/d6dd00766j</link>
-<guid isPermaLink="false">10.1039/d6dd00766j</guid>
-<pubDate>Mon, 07 Dec 2026 07:03:13 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Qingyi Zhu, Emma King-Smith</p><p>Discernment of optical rotation of natural products and related structures via machine learning.</p><p>DOI: 10.1039/d6dd00766j</p>]]></description>
 </item>
 </channel></rss>

@@ -3,7 +3,14 @@
 <title>RSC - Nanoscale</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/nr</link>
 <description>RSC - Nanoscale (via Crossref)</description>
-<lastBuildDate>Mon, 21 Dec 2026 15:45:28 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 00:47:34 +0000</lastBuildDate>
+<item>
+<title>Pitch-Guided Strategy for Preparing a Highly Thermally Conductive Carbon-Carbon Composite Film</title>
+<link>https://doi.org/10.1039/d6nr04243k</link>
+<guid isPermaLink="false">10.1039/d6nr04243k</guid>
+<pubDate>Mon, 21 Dec 2026 16:02:58 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Litao Hou, Weizhi Lin, Yongzheng Zhang, Feng Chen, Qiang Fu</p><p>Graphite-based composites exhibit exceptional thermal conductivity and are widely used in thermal management.However, their inherent anisotropy restricts most applications to highly thermally conductive films and fibers, where heat transport is...</p><p>DOI: 10.1039/d6nr04243k</p>]]></description>
+</item>
 <item>
 <title>Radiolysis-Induced Electric Fields during Liquid-Phase Transmission Electron Microscopy</title>
 <link>https://doi.org/10.1039/d6nr04005e</link>
@@ -124,11 +131,11 @@
 <description><![CDATA[<p><b>Authors:</b> Di Zhao, Mengqing Hu, Ming Zhou, Mingli Li, Lei Zhang, Irfan Ali Soomro, Feixue Han, Liang Wang, Porun Liu, Yuan Mei, Huijun Zhao, Yun Wang</p><p>The mechanical properties of MXenes are governed by coupled structural, compositional, electronic, and surface-chemical factors, making their dominant descriptors difficult to isolate. Here, Elastic Net, Random Forest, XGBoost, and support...</p><p>DOI: 10.1039/d6nr02407f</p>]]></description>
 </item>
 <item>
-<title>In Situ Reduc-tion-Driven Structural Evo-lution of Cu-S Catalysts for Enhanced CO2 Electroreduc-tion to Formate</title>
+<title>In situ reduction-driven structural evolution of Cu–S catalysts for enhanced CO 2 electroreduction to formate</title>
 <link>https://doi.org/10.1039/d6nr04046b</link>
 <guid isPermaLink="false">10.1039/d6nr04046b</guid>
 <pubDate>Tue, 15 Dec 2026 23:23:26 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Longyun Lin, Chao Qu, Zi-Qian Shi, Ting-Ting You, Nan Yang, Xiaoyang Fan, Yu-Kun Gao, Peng-Gang Yin</p><p>Sulphur modification has been demonstrated as an effective strategy for enhancing the selectivity of copper‐based catalysts toward formate (HCOOH) in CO2 electroreduction (CO2RR). However, the exact active species and dynamic...</p><p>DOI: 10.1039/d6nr04046b</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Longyun Lin, Chao Qu, Ziqian Shi, Tingting You, Nan Yang, Xiaoyang Fan, Yukun Gao, Penggang Yin</p><p>In situ reduction promotes the formation of *OCHO while suppressing the *COOH pathway.</p><p>DOI: 10.1039/d6nr04046b</p>]]></description>
 </item>
 <item>
 <title>Programmable Assembly of Protein-DNA Nanostructures via Chemically-induced CRISPR-dCas12a Dimerization</title>
@@ -423,33 +430,5 @@
 <guid isPermaLink="false">10.1039/d6nr90164f</guid>
 <pubDate>Tue, 08 Dec 2026 07:21:17 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Rodolphe Antoine, Tapasi Sen, Ayan Datta</p><p>Rodolphe Antoine, Tapasi Sen and Ayan Datta introduce the Nanoscale and PCCP themed collection: current advancements in photonic materials and spectroscopy, celebrating the 60th birthday of Professor Amitava Patra.</p><p>DOI: 10.1039/d6nr90164f</p>]]></description>
-</item>
-<item>
-<title>Synergistic effects in Co–Cu–Pd ternary alloy nanoparticles for enhanced alcohol electrooxidation</title>
-<link>https://doi.org/10.1039/d6nr03249d</link>
-<guid isPermaLink="false">10.1039/d6nr03249d</guid>
-<pubDate>Mon, 07 Dec 2026 16:36:01 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Haifeng Wei, Changcheng Wu, Dan Li, Xun Shen, Guiqi Gao, Ruiwen Yan</p><p>The Co 7 Cu 3 Pd 10 (111) surface exhibited moderate OH* adsorption and weakened CO* binding, and demonstrated remarkable catalytic performance toward MOR and EOR. This provides valuable insights to guide the development of fuel cell catalysts.</p><p>DOI: 10.1039/d6nr03249d</p>]]></description>
-</item>
-<item>
-<title>Oxygen nanobubbles attenuate kidney and liver tissue damage during static cold storage</title>
-<link>https://doi.org/10.1039/d6nr03819k</link>
-<guid isPermaLink="false">10.1039/d6nr03819k</guid>
-<pubDate>Mon, 07 Dec 2026 16:34:46 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Anika Bushra, Moussa Fall, Dalton Jayne, Mia Sands, Joseph Irudayaraj</p><p>Niosome Oxygen Nanobubbles (NONs) offer a promising oxygen supplementation tool for static cold storage solutions by attenuating hypoxia-induced damage while preserving tissue and endothelial integrity.</p><p>DOI: 10.1039/d6nr03819k</p>]]></description>
-</item>
-<item>
-<title>Signatures of coupled contact gating and drain electrostatics in dual-gate aligned carbon nanotube transistors</title>
-<link>https://doi.org/10.1039/d6nr03983a</link>
-<guid isPermaLink="false">10.1039/d6nr03983a</guid>
-<pubDate>Mon, 07 Dec 2026 16:17:46 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Yifan Wang, Yongfeng Wang, Yang Liu</p><p>Experiments and calculations reveal a gate-path asymmetry with a direct spatial electrostatic basis: mixed off-point coefficients differ between gate paths; barrier-weighted lever arms show stronger BG contact-edge control.</p><p>DOI: 10.1039/d6nr03983a</p>]]></description>
-</item>
-<item>
-<title>Prospects for van der Waals Two-Dimensional Materials in Scalable Terahertz Focal Plane Arrays: Detection Mechanisms, Quantitative Benchmarks, and a Device-to-System Integration Roadmap</title>
-<link>https://doi.org/10.1039/d6nr03339c</link>
-<guid isPermaLink="false">10.1039/d6nr03339c</guid>
-<pubDate>Mon, 07 Dec 2026 10:22:49 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jianwei Chen, Yike Zhao, Xiaoyang Fu, Yajie Guo, Rongsheng Lin, Libin Wang</p><p>Van der Waals (vdW) two-dimensional (2D) materials are frequently presented as a transformative platform for terahertz (THz) focal plane arrays (FPAs), on the strength of roomtemperature operation, picosecond-scale intrinsic response,...</p><p>DOI: 10.1039/d6nr03339c</p>]]></description>
 </item>
 </channel></rss>
