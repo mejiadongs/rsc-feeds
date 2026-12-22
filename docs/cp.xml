@@ -3,7 +3,154 @@
 <title>RSC - Physical Chemistry Chemical Physics</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/cp</link>
 <description>RSC - Physical Chemistry Chemical Physics (via Crossref)</description>
-<lastBuildDate>Tue, 22 Dec 2026 00:47:41 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 14:20:28 +0000</lastBuildDate>
+<item>
+<title>Real-space visualization of orientation-dependent enzymatic degradation pathways in semicrystalline polymer thin films</title>
+<link>https://doi.org/10.1039/d6cp04040c</link>
+<guid isPermaLink="false">10.1039/d6cp04040c</guid>
+<pubDate>Tue, 22 Dec 2026 13:45:14 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Michinari Toyonaga, Hisao Matsuno, Keiji Tanaka</p><p>Semicrystalline biodegradable polymers exhibit heterogeneous enzymatic degradation behaviors because of the coexistence of crystalline and amorphous regions. However, how crystalline morphology governs degradation pathways remains poorly understood. Here, we investigated...</p><p>DOI: 10.1039/d6cp04040c</p>]]></description>
+</item>
+<item>
+<title>Fatty-acid content of commercially available bovine serum albumin affects rotational and translational diffusion under crowding conditions</title>
+<link>https://doi.org/10.1039/d6cp02781d</link>
+<guid isPermaLink="false">10.1039/d6cp02781d</guid>
+<pubDate>Tue, 22 Dec 2026 13:23:18 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> David Haselberger, Maria Ott, Hauke Lilie, Dariush Hinderberger, Kay Saalwaechter</p><p>Bovine serum albumin (BSA) is a frequently used model protein commercially available from various suppliers. Due to differences in bound fatty-acid (FA) content, physicochemical properties may vary between aqueous BSA...</p><p>DOI: 10.1039/d6cp02781d</p>]]></description>
+</item>
+<item>
+<title>REACTION KINETICS OF THE METHYLIDYNE RADICAL (CH, X 2 Π) WITH ACRYLONITRILE (CH2CHCN, X 1 A′) UNDER SINGLE COLLISION CONDITIONS</title>
+<link>https://doi.org/10.1039/d6cp04337b</link>
+<guid isPermaLink="false">10.1039/d6cp04337b</guid>
+<pubDate>Tue, 22 Dec 2026 13:03:17 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> N M Azyazov, L I Krikunova, Vladislav S. Krasnoukhov, Ivan Antonov, Ralf I. Kaiser, Alexander Mebel, Valeriy N. Azyazov</p><p>Using high-level quantum-chemical calculations in conjunction with Rice-Ramsperger-Kassel-Marcus (RRKM) theory and microcanonical transition state theory, relative energies of the reactants, intermediates, transition states, and products were determined, and the most...</p><p>DOI: 10.1039/d6cp04337b</p>]]></description>
+</item>
+<item>
+<title>Molecular insights into nanoscale confinement effects on kerogen pyrolysis for shale oil and gas generation</title>
+<link>https://doi.org/10.1039/d6cp03652j</link>
+<guid isPermaLink="false">10.1039/d6cp03652j</guid>
+<pubDate>Tue, 22 Dec 2026 11:44:39 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Mingzhu Xu, Ya-Pu Zhao, Xianfu Huang</p><p>Nanoscale confinement has a limited influence on the overall product distribution of kerogen pyrolysis but significantly suppresses local bond cleavage, with the strongest stabilization observed for structures containing CC bonds.</p><p>DOI: 10.1039/d6cp03652j</p>]]></description>
+</item>
+<item>
+<title>First-principles insights into C 3 N 5.4 -supported single-atom transition metal catalysts for lithium polysulfide anchoring and catalysis</title>
+<link>https://doi.org/10.1039/d6cp03508f</link>
+<guid isPermaLink="false">10.1039/d6cp03508f</guid>
+<pubDate>Tue, 22 Dec 2026 11:36:49 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Hongyang Yu, Hao Gu, Chenchi Zhang, Haoyuan Zheng, Yingkai Xia, Xu Zhang, Yanzhao Song, Ding Shen, Shaobin Yang, Xiaodong Hong, Wei Dong</p><p>Using first-principles calculations, this work investigates single-atom catalysts TM@C 3 N 5.4 (TM = Mn, Fe, Co, and Ni). It reveals the regulation of the adsorption and catalytic conversion of lithium polysulfides via metal–substrate coupling.</p><p>DOI: 10.1039/d6cp03508f</p>]]></description>
+</item>
+<item>
+<title>Brueckner Orbitals in Local Pair Natural Orbital Coupled-Cluster Theory: DLPNO-BCCD(T) and DLPNO-BCCD(T)Λ2</title>
+<link>https://doi.org/10.1039/d6cp04353d</link>
+<guid isPermaLink="false">10.1039/d6cp04353d</guid>
+<pubDate>Tue, 22 Dec 2026 11:02:52 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Andy Jiang, Tibor Gyori, Elizabeth C Toth, Gabor Czako, Henry F. Schaefer</p><p>In this work, we implement closed-shell Brueckner orbitals for the efficient domain-based local pair natural orbital DLPNO-CCSD(T) and DLPNO-CCSD(T)_Lambda methods of the free and open-source Psi4 package. We introduce a...</p><p>DOI: 10.1039/d6cp04353d</p>]]></description>
+</item>
+<item>
+<title>Composite divide-and-conquer method combining density-matrix- and energy-based approaches for static electron correlation</title>
+<link>https://doi.org/10.1039/d6cp03314h</link>
+<guid isPermaLink="false">10.1039/d6cp03314h</guid>
+<pubDate>Tue, 22 Dec 2026 09:39:44 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Chinami Takashima, Hiromi Nakai</p><p>A fragmentation method for static correlation is developed within the framework of the divide-and-conquer (DC) scheme and is termed the composite DC method. The advantages of both density-matrix-based and energy-based DC methods are exploited.</p><p>DOI: 10.1039/d6cp03314h</p>]]></description>
+</item>
+<item>
+<title>Biocompatible ternary glass-forming matrices for efficient dissolution dynamic nuclear polarization</title>
+<link>https://doi.org/10.1039/d6cp02877b</link>
+<guid isPermaLink="false">10.1039/d6cp02877b</guid>
+<pubDate>Tue, 22 Dec 2026 09:35:36 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Alessandra Flori, Roberto Francischello, Giulio Giovannetti, Francesca Frijia, Massimo Giannoni, Giuseppe Annino, Elpidio Tombari, Simone Capaccioli, Andrea Barison, Luca Menichetti</p><p>Ternary glass-forming systems composed of biocompatible glycols, saline, and a sucrose-based polymer (Ficoll) provide stable solvent matrices for 13 C and 1 H hyperpolarization, in alternative to conventional d-DNP formulations.</p><p>DOI: 10.1039/d6cp02877b</p>]]></description>
+</item>
+<item>
+<title>Real time observation of the breathing of the solvent cage, geminate recombination, and initiation of a solvent quake subsequent to photodissociation of I 3 -</title>
+<link>https://doi.org/10.1039/d6cp04578b</link>
+<guid isPermaLink="false">10.1039/d6cp04578b</guid>
+<pubDate>Tue, 22 Dec 2026 09:22:51 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Sharon  Priya Gnanasekar, Iqra Yousaf, Martina Havenith, Claudius Hoberg</p><p>While solute-solvent interactions contribute substantially to the reaction in the solution, most experimental techniques focus on the time evolution of the reactants and products. Here we follow the solvent cage...</p><p>DOI: 10.1039/d6cp04578b</p>]]></description>
+</item>
+<item>
+<title>Optical excitation and ultrafast carrier dynamics in Ag@ZIF-8</title>
+<link>https://doi.org/10.1039/d6cp03869g</link>
+<guid isPermaLink="false">10.1039/d6cp03869g</guid>
+<pubDate>Tue, 22 Dec 2026 09:21:18 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Junais Habeeb Mokkath</p><p>Real-time TDDFT reveals a strongly nonadditive photoresponse in Ag79@ZIF-8, with ∼89% of excited electrons and 88.5% of holes associated with the framework. Near-Fermi-level transitions contribute substantially to the optical response.</p><p>DOI: 10.1039/d6cp03869g</p>]]></description>
+</item>
+<item>
+<title>Realizing Multistate Memory in Bilayer Sc2CO2 Multiferroic Tunnel Junctions</title>
+<link>https://doi.org/10.1039/d6cp03333d</link>
+<guid isPermaLink="false">10.1039/d6cp03333d</guid>
+<pubDate>Tue, 22 Dec 2026 09:03:08 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Weipeng Xu, Xing Yu, Xiaohong Zheng, Xiaolong Zhu, Yan-Hong Zhou</p><p>We systematically investigate the spin-dependent transport properties of van der Waals multiferroic tunnel junctions composed of a bilayer Sc 2 CO 2 ferroelectric barrier and 1T-VSe 2 magnetic electrodes by...</p><p>DOI: 10.1039/d6cp03333d</p>]]></description>
+</item>
+<item>
+<title>A High-Temperature Molecular Dynamics-Based Docking Approach toward Efficient Optimization of Anti-Prion Compounds</title>
+<link>https://doi.org/10.1039/d6cp03938c</link>
+<guid isPermaLink="false">10.1039/d6cp03938c</guid>
+<pubDate>Tue, 22 Dec 2026 07:03:53 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Sakura Hyakuta, Takuya Nishinakagawa, Yuji O. Kamatari, Satoshi Mizuta, Daisuke Ishibashi, Takeshi Ishikawa</p><p>We introduced a high-temperature molecular dynamics (MD)-based docking approach for the efficient optimization of antiprion compounds targeting the cellular prion protein (PrP C ). In this method, multiple high-temperature MD...</p><p>DOI: 10.1039/d6cp03938c</p>]]></description>
+</item>
+<item>
+<title>Hydrogen Spillover on Carbon Nanotubes: Surface-Adsorbed vs. Buried Pt Particles and the Influence of Trace Pt Impurities on Long-Range Diffusion</title>
+<link>https://doi.org/10.1039/d6cp02980a</link>
+<guid isPermaLink="false">10.1039/d6cp02980a</guid>
+<pubDate>Tue, 22 Dec 2026 07:03:53 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Andres Frausto De Alba, Jaime Gustavo Rodríguez-Zavala, Ricardo Alberto Guirado Lopez</p><p>We present density functional theory calculations of hydrogen adsorption, dissociation, spillover, and diffusion in Pt-decorated single-walled carbon nanotubes (SWCNTs), with emphasis on the role of the local Pt–C interfacial structure...</p><p>DOI: 10.1039/d6cp02980a</p>]]></description>
+</item>
+<item>
+<title>Monohydration of sulfur and oxygen containing molecules of atmospheric relevance: A comparative study</title>
+<link>https://doi.org/10.1039/d6cp02647h</link>
+<guid isPermaLink="false">10.1039/d6cp02647h</guid>
+<pubDate>Tue, 22 Dec 2026 07:03:52 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Lucas Albouy, Majdi Hochlaf, Piotr Szymon Żuchowski, Muneerah M. Al mogren, Emilie-Laure Zins</p><p>Sulfur-and oxygen-containing molecules play a key role in the atmosphere. Monohydration can influence their spectroscopy and reactivity. In this work, we investigate the monohydration of H₂S, OCS, CS₂, H₂CS, dimethyl...</p><p>DOI: 10.1039/d6cp02647h</p>]]></description>
+</item>
+<item>
+<title>Sustained Immobilization of PFASs and Thermal Degradation Products by ZrO2@Al2O3 Composites</title>
+<link>https://doi.org/10.1039/d6cp02998a</link>
+<guid isPermaLink="false">10.1039/d6cp02998a</guid>
+<pubDate>Tue, 22 Dec 2026 07:03:37 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Lirong Yao, Xinyi Xiao, Yao Chen, Yaoguo Wang, Zhiyuan Kong, Yufen Wang, Jiahui Zhou, Ning Wang, Hao Zhao, Xiaobo Pan</p><p>Per- and polyfluoroalkyl substances (PFASs) pose severe environmental threats, and conventional thermal treatments often trigger secondary pollution through toxic inorganic fluoride emissions. Herein, we report a rationally designed dual-functional ZrO2@Al2O3...</p><p>DOI: 10.1039/d6cp02998a</p>]]></description>
+</item>
+<item>
+<title>Intermolecular Organization of Mixed Aβ42/Aβ40 Oligomers Revealed by Solid-State NMR</title>
+<link>https://doi.org/10.1039/d6cp04204j</link>
+<guid isPermaLink="false">10.1039/d6cp04204j</guid>
+<pubDate>Tue, 22 Dec 2026 07:03:26 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Han-Wen Chang, Min-Hao Li, Pin-Jui Chen, Shing-Jong Huang, Jerry Chun Chung Chan</p><p>Soluble amyloid-β (Aβ) oligomers are implicated in Alzheimer’s disease, yet how Aβ40 and Aβ42 are molecularly organized within mixed oligomers remains unclear. Here, we prepare oligomers with defined Aβ42:Aβ40 compositions...</p><p>DOI: 10.1039/d6cp04204j</p>]]></description>
+</item>
+<item>
+<title>Ferromagnetic and Antiferromagnetic Contributions in a Spirocyclic Nitroxide Crystal</title>
+<link>https://doi.org/10.1039/d6cp04436k</link>
+<guid isPermaLink="false">10.1039/d6cp04436k</guid>
+<pubDate>Tue, 22 Dec 2026 04:03:17 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Yuki Nagai, Masaya Enomoto, Takuya Kanetomo</p><p>The spirocyclic nitroxide 10 H -spiro[acridine-9,9'-fluorene]-10-oxyl forms head-to-tail dimers linked by C-H•••O contacts.Theoretical calculations predict ferromagnetic coupling (2 J / k B = +46.37 K) for a dimer in the crystal geometry, whereas the magnetic susceptibility...</p><p>DOI: 10.1039/d6cp04436k</p>]]></description>
+</item>
+<item>
+<title>Regioselective Halogenation Engineering for External Electric Field Responsive Ambipolar Charge Transport in Non-Fullerene Acceptors</title>
+<link>https://doi.org/10.1039/d6cp03278h</link>
+<guid isPermaLink="false">10.1039/d6cp03278h</guid>
+<pubDate>Tue, 22 Dec 2026 02:43:17 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Lulu Fu, Jingjing Hu, Fei Liu, Zhi Fan</p><p>Achieving balanced charge transport in organic photovoltaics requires precise control over field-dependent ambipolar transport in non-fullerene acceptors (NFAs). However, the molecular mechanisms by which regioselective substitution regulates these fieldresponsive charge...</p><p>DOI: 10.1039/d6cp03278h</p>]]></description>
+</item>
+<item>
+<title>Engineering Au–NHC Electronic Coupling for Molecular and Supramolecular Control of Chemical Interface Damping in Single Gold Nanorods</title>
+<link>https://doi.org/10.1039/d6cp03879d</link>
+<guid isPermaLink="false">10.1039/d6cp03879d</guid>
+<pubDate>Tue, 22 Dec 2026 01:43:27 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Geun Wan Kim, Mukunthan Ramasamy, Ji Won Ha</p><p>Chemical interface damping (CID) provides an additional pathway for plasmon energy dissipation at metal–molecule interfaces, yet its active control remains challenging. Here, we investigate CID in gold nanorods functionalized with...</p><p>DOI: 10.1039/d6cp03879d</p>]]></description>
+</item>
+<item>
+<title>Functionalization-and Strain-Regulated Contact Characteristics in Ti 3 C 2 X 2 /SiH van der Waals Heterostructures</title>
+<link>https://doi.org/10.1039/d6cp02205g</link>
+<guid isPermaLink="false">10.1039/d6cp02205g</guid>
+<pubDate>Tue, 22 Dec 2026 01:43:27 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Xinyu Xie, Dongqing Zou, Wei Chao, Feng Gao, Yuliang Liu, Wenkai Zhao</p><p>The electrode contact bottleneck is one of the key factors limiting the practical applications of two-dimensional (2D) semiconductor devices. However, the interfacial contact characteristics between silicane (SiH), a high-mobility 2D...</p><p>DOI: 10.1039/d6cp02205g</p>]]></description>
+</item>
+<item>
+<title>Charge-Compensation-Driven Passivation of Nitrogen Vacancy Induced States in Ta3N5 via Elemental Doping of MoS2 : A Hybrid DFT Study</title>
+<link>https://doi.org/10.1039/d6cp02596j</link>
+<guid isPermaLink="false">10.1039/d6cp02596j</guid>
+<pubDate>Tue, 22 Dec 2026 01:43:22 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Oppong Emmanuel Fosu, Maoqi Zhang, Jiajia Wang</p><p>Ta3N5 is a promising photoanode for photoelectrochemical water splitting, yet its performance is severely limited by intrinsic nitrogen vacancies that introduce deep in-gap states acting as electron-hole recombination centres. Here...</p><p>DOI: 10.1039/d6cp02596j</p>]]></description>
+</item>
 <item>
 <title>Second-generation magnetic radical filter for producing tunable molecular radical beams</title>
 <link>https://doi.org/10.1039/d6cp03961h</link>
@@ -75,18 +222,18 @@
 <description><![CDATA[<p><b>Authors:</b> Nan Mu, Ruyu Wang, Yanyu Liu, Wei Zhou</p><p>With the intrinsic out-of-plane polarization, two-dimensional ferroelectric In 2 Se 3 exhibits promising tunable electrocatalytic performance. Here, the effects of biaxial strain and bending deformation on the hydrogen evolution reaction...</p><p>DOI: 10.1039/d6cp03657k</p>]]></description>
 </item>
 <item>
-<title>Calculated stabilities of oxicam complexes with physiologically relevant ions</title>
-<link>https://doi.org/10.1039/d6cp03476d</link>
-<guid isPermaLink="false">10.1039/d6cp03476d</guid>
-<pubDate>Mon, 21 Dec 2026 14:43:34 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Ran Friedman</p><p>Tetracycline and fluoroquinolone antibiotics chelate metal ions and form complexes that are inactive. Oxicams are non-steroidal anti-inflammatory drugs whose structures suggest ability to bind multivalent metal ions as well. Crystallographic...</p><p>DOI: 10.1039/d6cp03476d</p>]]></description>
-</item>
-<item>
 <title>A Generalized and Analytical n-Dimensional Framework of Simultaneous Non-linear Nucleation and Growth Kinetics</title>
 <link>https://doi.org/10.1039/d6cp03773a</link>
 <guid isPermaLink="false">10.1039/d6cp03773a</guid>
 <pubDate>Mon, 21 Dec 2026 14:43:34 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Keisuke Yazawa</p><p>A nucleation – growth model is one of the key foundations of materials science, directly relates to the performance of functional devices. This study provides a comprehensive theoretical framework of...</p><p>DOI: 10.1039/d6cp03773a</p>]]></description>
+</item>
+<item>
+<title>Calculated stabilities of oxicam complexes with physiologically relevant ions</title>
+<link>https://doi.org/10.1039/d6cp03476d</link>
+<guid isPermaLink="false">10.1039/d6cp03476d</guid>
+<pubDate>Mon, 21 Dec 2026 14:43:34 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Ran Friedman</p><p>Tetracycline and fluoroquinolone antibiotics chelate metal ions and form complexes that are inactive. Oxicams are non-steroidal anti-inflammatory drugs whose structures suggest ability to bind multivalent metal ions as well. Crystallographic...</p><p>DOI: 10.1039/d6cp03476d</p>]]></description>
 </item>
 <item>
 <title>Structure and Energetics of CoCp2 Intercalation in SnS2 from Density Functional Theory</title>
@@ -201,11 +348,11 @@
 <description><![CDATA[<p><b>Authors:</b> Qizhi Che, Qiaoxin Huang, Jiaxin Lei, Yuxin Xie, Di Li, Hongjing Dai, Xiaohua Chen</p><p>Colorectal cancer (CRC) remains a major global health burden, and dyskerin (DKC1), which is involved in ribosome biogenesis and telomere maintenance, represents a potential therapeutic target.In this study, molecular docking,...</p><p>DOI: 10.1039/d6cp04819f</p>]]></description>
 </item>
 <item>
-<title>Fast kinetics of Benzyldimethyldodecyl ammonium chloride in water with potential in both radiation therapy and the future of the energy industry</title>
+<title>Fast kinetics of benzyldimethyldodecyl ammonium chloride in water with potential in both radiation therapy and the future of the energy industry</title>
 <link>https://doi.org/10.1039/d6cp02145j</link>
 <guid isPermaLink="false">10.1039/d6cp02145j</guid>
 <pubDate>Fri, 18 Dec 2026 03:43:02 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Cody Landry, Alexander Morrison, Matthew Kreitzer, Khashayar Ghandi</p><p>We show that Benzyldimethyldodecyl ammonium chloride (Bac12) could be an ideal ionic liquid (IL) for several nuclear applications: in nuclear waste reprocessing, nuclear medicine (radiation therapy), and as a potential...</p><p>DOI: 10.1039/d6cp02145j</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Cody Landry, Alexander Morrison, Matthew Kreitzer, Khashayar Ghandi</p><p>Using complementary muon and electron radiolysis techniques on ps–10 μs timescale, we studied benzyldimethyldodecyl ammonium chloride ionic liquid for nuclear waste reprocessing, nuclear medicine (radiation therapy), and as an anticorrosion agent.</p><p>DOI: 10.1039/d6cp02145j</p>]]></description>
 </item>
 <item>
 <title>Machine-learning forcefield molecular dynamics simulations of TMAO zwitterion solvation</title>
@@ -296,7 +443,7 @@
 <link>https://doi.org/10.1039/d6cp04659b</link>
 <guid isPermaLink="false">10.1039/d6cp04659b</guid>
 <pubDate>Wed, 16 Dec 2026 08:44:21 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Ren-Hui Zheng, Zhiyan Liu, Hengyue Zhang, Zeyu Huang, Wen-Mei Wei</p><p>Water sustains life and mediates processes across diverse disciplines, with its interfacial behavior being particularly crucial in energy, atmospheric, materials, and biological sciences. Sum-frequency vibrational spectroscopy (SFVS) is a powerful...</p><p>DOI: 10.1039/d6cp04659b</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Ren-Hui Zheng, Zhiyan Liu, Hengyue Zhang, Zeyu Huang, Wen-Mei Wei</p><p>The high-frequency negative feature arises from the superposition of the interfacial electric dipole and the bulk magnetic dipole contributions.</p><p>DOI: 10.1039/d6cp04659b</p>]]></description>
 </item>
 <item>
 <title>Direct DNA Radiosensitization: How Iodine 3d Inner-Shell Photoionization Triggers the Fragmentation of 5-Iodouracil †</title>
@@ -460,11 +607,11 @@
 <description><![CDATA[<p><b>Authors:</b> Luis Alvarez-Thon</p><p>Partly formed bonds in pericyclic transition states carry the full ring current, a direct and quantitative measure of transition-state aromaticity.</p><p>DOI: 10.1039/d6cp04268f</p>]]></description>
 </item>
 <item>
-<title>Water Layering and Orientation Modulate Lanthanide Hydration in Carbon Nanotubes</title>
+<title>Water layering and orientation modulate lanthanide hydration in carbon nanotubes</title>
 <link>https://doi.org/10.1039/d6cp03872g</link>
 <guid isPermaLink="false">10.1039/d6cp03872g</guid>
 <pubDate>Mon, 14 Dec 2026 11:02:43 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Kailong Zhang, Jian Shi, Qing Shao</p><p>Nanoscale confinement can reorganize water molecules and alter ionic hydration, offering a potential route to separating chemically similar ions. We use molecular dynamics simulations with the MACE-MH-1 foundation machine-learning interatomic...</p><p>DOI: 10.1039/d6cp03872g</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Kailong Zhang, Jian Shi, Qing Shao</p><p>Competing water orientations and hydrogen-bond coupling modulate lanthanide hydration in carbon nanotubes, with first-shell orientational order reaching a minimum at the onset of multilayer water formation.</p><p>DOI: 10.1039/d6cp03872g</p>]]></description>
 </item>
 <item>
 <title>Thermally tunable crystallization of Bi2WO6 glass-ceramics for direct X-ray detection</title>

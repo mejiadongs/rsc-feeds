@@ -3,7 +3,14 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Tue, 22 Dec 2026 00:48:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 14:21:22 +0000</lastBuildDate>
+<item>
+<title>NIMO controller: a self-driving laboratory orchestrator based on the model context protocol</title>
+<link>https://doi.org/10.1039/d6dd00769d</link>
+<guid isPermaLink="false">10.1039/d6dd00769d</guid>
+<pubDate>Tue, 22 Dec 2026 12:09:53 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Naruki Yoshikawa, Ryo Tamura</p><p>NIMO controller enables human users and AI agents to design and execute experimental workflows through a unified MCP interface, seamlessly connecting diverse laboratory hardware and NIMO's experimental planning algorithms.</p><p>DOI: 10.1039/d6dd00769d</p>]]></description>
+</item>
 <item>
 <title>Machine learning-based screening of high-entropy alloy AlCoCrFeNi particles produced via high-energy mechanical alloying method</title>
 <link>https://doi.org/10.1039/d6dd00138f</link>
@@ -107,7 +114,7 @@
 <link>https://doi.org/10.1039/d6dd00832a</link>
 <guid isPermaLink="false">10.1039/d6dd00832a</guid>
 <pubDate>Tue, 15 Dec 2026 07:03:37 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Leo Andrekson, Robin Rydbergh, Rocío Mercado, Michaela Wenzel</p><p>Data scarcity is a major bottleneck in artificial intelligence (AI)-guided peptide engineering, where experimental training sets often contain only tens to a few hundred sequences, and it is difficult to...</p><p>DOI: 10.1039/d6dd00832a</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Leo Andrekson, Robin Rydbergh, Rocío Mercado, Michaela Wenzel</p><p>SCARSE couples ESM2 embeddings with Gaussian process regression for peptide property prediction in low-data regimes, enriching top candidates up to 7-fold and forecasting active-learning success from as few as 50 labeled peptides.</p><p>DOI: 10.1039/d6dd00832a</p>]]></description>
 </item>
 <item>
 <title>Mapping unconventional chemical space for near-infrared organic emitters with tailored photophysical properties</title>
@@ -135,14 +142,14 @@
 <link>https://doi.org/10.1039/d6dd00388e</link>
 <guid isPermaLink="false">10.1039/d6dd00388e</guid>
 <pubDate>Thu, 10 Dec 2026 02:43:10 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Shunbo Hu, Tianhao Su, Zihang Li, Jianxin Zhong, Tong-Yi Zhang</p><p>We compare three established candidate-generation routes, topological, layered, and hybrid, on a common library of 143,259 Materials Project bulk structures. Shared deduplication, CHGNet relaxation, and dimensionality checks enable a consistent...</p><p>DOI: 10.1039/d6dd00388e</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Zihang Li, Tianhao Su, Jianxin Zhong, Shunbo Hu, Tong-Yi Zhang</p><p>Three exfoliation routes applied to a shared library of 143 259 bulk structures reveal complementary chemical sampling and yield 73 105 deduplicated initial two-dimensional candidates.</p><p>DOI: 10.1039/d6dd00388e</p>]]></description>
 </item>
 <item>
-<title>Discovery of novel magnetic Y-Mn-B compounds via advanced machine learning guided framework</title>
+<title>Discovery of novel magnetic Y–Mn–B compounds via an advanced machine learning guided framework</title>
 <link>https://doi.org/10.1039/d6dd00654j</link>
 <guid isPermaLink="false">10.1039/d6dd00654j</guid>
 <pubDate>Wed, 09 Dec 2026 14:43:08 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Weiyi Xia, Wei-Shen Tee, Maxim Moraru, Ying Wai Li, Cai Zhuang Wang</p><p>Rare-earth transition-metal borides offer critical structural motifs for permanent-magnet design; however, the manganese-rich regions within these compositional phase spaces remain largely unexplored. In this work, we develop an advanced machine-learning-assisted...</p><p>DOI: 10.1039/d6dd00654j</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Weiyi Xia, Wei-Shen Tee, Maxim Moraru, Ying Wai Li, Cai-Zhuang Wang</p><p>An MLIP-accelerated exa-AMD workflow uncovers five stable or near-stable Y–Mn–B phases and 84 metastable compounds, revealing that 1D chain borides Y 2 Mn 7 B 7 and YMn 4 B 4 recover robust Mn 3d ferromagnetism (∼1.1 µ B /Mn) where Fe analogs are quenched.</p><p>DOI: 10.1039/d6dd00654j</p>]]></description>
 </item>
 <item>
 <title>Bayesian optimization for constructing quantum control fields in optically-excited heterostructure nanomaterials</title>
@@ -159,11 +166,11 @@
 <description><![CDATA[<p><b>Authors:</b> Hatef Shahmohamadi, Jiří Hostaš, Daya Gaur, Maicon Pierre Lourenço, Dennis Salahub</p><p>Hybrid-functional (HSE06) bandgap prediction across the chemical and structural diversity of oxide A2BB′O6 double perovskites is essential for application-driven screening of semiconductors but prohibitively expensive at scale. Many prior machine-learning...</p><p>DOI: 10.1039/d6dd00610h</p>]]></description>
 </item>
 <item>
-<title>Self-Documenting Chemical Experiments Through In Situ Recognition of Laboratory Actions</title>
+<title>Self-documenting chemical experiments through in situ recognition of laboratory actions</title>
 <link>https://doi.org/10.1039/d6dd00650g</link>
 <guid isPermaLink="false">10.1039/d6dd00650g</guid>
 <pubDate>Wed, 09 Dec 2026 13:48:17 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Carlo Baldassari, Alexandre A. Schoepfer, Federico Zipoli, Teo Laino, Jerome Waser</p><p>The reliable transfer of experimental knowledge is central to chemical discovery, yet much of the procedural information generated in wet laboratories is still captured as incomplete, unstructured, and manually written...</p><p>DOI: 10.1039/d6dd00650g</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Carlo Baldassari, Alexandre A. Schoepfer, Federico Zipoli, Teodoro Laino, Jerome Waser</p><p>A framework combining dual in-hood video, ELN integration and action recognition enables self-documenting chemistry, reaching 84% retrospective accuracy and approximately 70% accuracy during prospective deployment.</p><p>DOI: 10.1039/d6dd00650g</p>]]></description>
 </item>
 <item>
 <title>Back cover</title>
