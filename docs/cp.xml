@@ -3,7 +3,28 @@
 <title>RSC - Physical Chemistry Chemical Physics</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/cp</link>
 <description>RSC - Physical Chemistry Chemical Physics (via Crossref)</description>
-<lastBuildDate>Tue, 22 Dec 2026 14:20:28 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 23:17:54 +0000</lastBuildDate>
+<item>
+<title>Electrostatic reaction control by an internal electric field in a BN-polarized azaboracoronene cage</title>
+<link>https://doi.org/10.1039/d6cp03174a</link>
+<guid isPermaLink="false">10.1039/d6cp03174a</guid>
+<pubDate>Tue, 22 Dec 2026 17:44:41 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Ramakrishnan Thushara, Cherumuttathu H. Suresh</p><p>BN-polarized azaboracoronene cages generate strong internal electric fields that preferentially stabilize transition states, lowering reaction barriers and enabling electrostatic reaction control.</p><p>DOI: 10.1039/d6cp03174a</p>]]></description>
+</item>
+<item>
+<title>On the selection of nuclear spin species in a cryogenic ion trap</title>
+<link>https://doi.org/10.1039/d6cp03057b</link>
+<guid isPermaLink="false">10.1039/d6cp03057b</guid>
+<pubDate>Tue, 22 Dec 2026 17:23:14 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Stephan Schlemmer, Divita Gupta, Thomas Salomon, Philipp Schmid, Oskar Asvany</p><p>Due to the Pauli exclusion principle, molecules containing a series of identical nuclei, such as H 2 , exist as different nuclear spin species. By the same principle, these species...</p><p>DOI: 10.1039/d6cp03057b</p>]]></description>
+</item>
+<item>
+<title>Fine structural tuning of exciton localisation in two-branched electron donor–acceptor dyes</title>
+<link>https://doi.org/10.1039/d6cp04144b</link>
+<guid isPermaLink="false">10.1039/d6cp04144b</guid>
+<pubDate>Tue, 22 Dec 2026 14:48:29 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Chinju Govind, Lysander Presser, Laura N. Kloeters, Thomas J. J. Müller, Eric Vauthey</p><p>Although the three A–D–A dyes contain the same electron donor (D) and acceptor (A) subunits, attachment of the donor at the ortho , meta or para position on the acceptor strongly impacts the propensity of the exciton to localise.</p><p>DOI: 10.1039/d6cp04144b</p>]]></description>
+</item>
 <item>
 <title>Real-space visualization of orientation-dependent enzymatic degradation pathways in semicrystalline polymer thin films</title>
 <link>https://doi.org/10.1039/d6cp04040c</link>
@@ -219,14 +240,7 @@
 <link>https://doi.org/10.1039/d6cp03657k</link>
 <guid isPermaLink="false">10.1039/d6cp03657k</guid>
 <pubDate>Mon, 21 Dec 2026 14:43:39 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Nan Mu, Ruyu Wang, Yanyu Liu, Wei Zhou</p><p>With the intrinsic out-of-plane polarization, two-dimensional ferroelectric In 2 Se 3 exhibits promising tunable electrocatalytic performance. Here, the effects of biaxial strain and bending deformation on the hydrogen evolution reaction...</p><p>DOI: 10.1039/d6cp03657k</p>]]></description>
-</item>
-<item>
-<title>A Generalized and Analytical n-Dimensional Framework of Simultaneous Non-linear Nucleation and Growth Kinetics</title>
-<link>https://doi.org/10.1039/d6cp03773a</link>
-<guid isPermaLink="false">10.1039/d6cp03773a</guid>
-<pubDate>Mon, 21 Dec 2026 14:43:34 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Keisuke Yazawa</p><p>A nucleation – growth model is one of the key foundations of materials science, directly relates to the performance of functional devices. This study provides a comprehensive theoretical framework of...</p><p>DOI: 10.1039/d6cp03773a</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Nan Mu, Ruyu Wang, Yanyu Liu, Wei Zhou</p><p>Owing to intrinsic out-of-plane polarization, two-dimensional ferroelectric In 2 Se 3 exhibits promising tunable electrocatalytic performance.</p><p>DOI: 10.1039/d6cp03657k</p>]]></description>
 </item>
 <item>
 <title>Calculated stabilities of oxicam complexes with physiologically relevant ions</title>
@@ -234,6 +248,13 @@
 <guid isPermaLink="false">10.1039/d6cp03476d</guid>
 <pubDate>Mon, 21 Dec 2026 14:43:34 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Ran Friedman</p><p>Tetracycline and fluoroquinolone antibiotics chelate metal ions and form complexes that are inactive. Oxicams are non-steroidal anti-inflammatory drugs whose structures suggest ability to bind multivalent metal ions as well. Crystallographic...</p><p>DOI: 10.1039/d6cp03476d</p>]]></description>
+</item>
+<item>
+<title>A Generalized and Analytical n-Dimensional Framework of Simultaneous Non-linear Nucleation and Growth Kinetics</title>
+<link>https://doi.org/10.1039/d6cp03773a</link>
+<guid isPermaLink="false">10.1039/d6cp03773a</guid>
+<pubDate>Mon, 21 Dec 2026 14:43:34 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Keisuke Yazawa</p><p>A nucleation – growth model is one of the key foundations of materials science, directly relates to the performance of functional devices. This study provides a comprehensive theoretical framework of...</p><p>DOI: 10.1039/d6cp03773a</p>]]></description>
 </item>
 <item>
 <title>Structure and Energetics of CoCp2 Intercalation in SnS2 from Density Functional Theory</title>
@@ -614,11 +635,11 @@
 <description><![CDATA[<p><b>Authors:</b> Kailong Zhang, Jian Shi, Qing Shao</p><p>Competing water orientations and hydrogen-bond coupling modulate lanthanide hydration in carbon nanotubes, with first-shell orientational order reaching a minimum at the onset of multilayer water formation.</p><p>DOI: 10.1039/d6cp03872g</p>]]></description>
 </item>
 <item>
-<title>Thermally tunable crystallization of Bi2WO6 glass-ceramics for direct X-ray detection</title>
+<title>Thermally tunable crystallization of Bi 2 WO 6 glass-ceramics for direct X-ray detection</title>
 <link>https://doi.org/10.1039/d6cp02927b</link>
 <guid isPermaLink="false">10.1039/d6cp02927b</guid>
 <pubDate>Mon, 14 Dec 2026 09:03:21 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Feng Jiang, Lishan Liu, Hanyue Zhou, Xinrui Zhao, Peng Zhao, Chuanming Li, Jingquan Liu, Xiangxin Tian, Zeliang Gao</p><p>Direct-conversion X-ray detectors based on single-crystal semiconductors (e.g., CZT, halide perovskites) deliver excellent performance but are fundamentally constrained by complicated crystal growth, high cost, and limited scalability. Glass-ceramics, where functional...</p><p>DOI: 10.1039/d6cp02927b</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Feng Jiang, Lishan Liu, Hanyue Zhou, Xinrui Zhao, Peng Zhao, Chuanming Li, Jingquan Liu, Xiangxin Tian, Zeliang Gao</p><p>Thermal annealing precipitates Aurivillius Bi 2 WO 6 nanocrystals in borate glass, yielding a highly sensitive glass-ceramic X-ray detector with low detection limit.</p><p>DOI: 10.1039/d6cp02927b</p>]]></description>
 </item>
 <item>
 <title>C 3 B monolayer as a high-resolution platform for DNA nucleobase sensing: A comparative DFT-NEGF study with graphene, C 3 N, and C 6 BN</title>

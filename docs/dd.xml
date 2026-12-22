@@ -3,7 +3,14 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Tue, 22 Dec 2026 14:21:22 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 23:18:07 +0000</lastBuildDate>
+<item>
+<title>Thermodynamics-Informed Machine Learning for Energy Materials Discovery</title>
+<link>https://doi.org/10.1039/d6dd00555a</link>
+<guid isPermaLink="false">10.1039/d6dd00555a</guid>
+<pubDate>Tue, 22 Dec 2026 15:30:22 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Pol Benítez Colominas, Cibrán López, Claudio Cazorla</p><p>Machine learning (ML) is transforming materials discovery by enabling rapid prediction of properties that previously required computationally expensive first-principles calculations. Yet most current ML models remain fundamentally limited to zero-temperature...</p><p>DOI: 10.1039/d6dd00555a</p>]]></description>
+</item>
 <item>
 <title>NIMO controller: a self-driving laboratory orchestrator based on the model context protocol</title>
 <link>https://doi.org/10.1039/d6dd00769d</link>
@@ -19,18 +26,18 @@
 <description><![CDATA[<p><b>Authors:</b> Keshav Palanchu, Stijn DeBaerdemacker, Gobinda C. Saha</p><p>There is a growing interest in exploring high entropy alloys (HEAs) due to their superior mechanical and thermal properties. Although numerous routes exist for producing HEA particles, mechanical alloying (MA)...</p><p>DOI: 10.1039/d6dd00138f</p>]]></description>
 </item>
 <item>
-<title>JAREX: An Acquisition Function for Multi-Objective Algorithmic Process Characterization</title>
-<link>https://doi.org/10.1039/d6dd00618c</link>
-<guid isPermaLink="false">10.1039/d6dd00618c</guid>
-<pubDate>Mon, 21 Dec 2026 19:23:12 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Xinyang Li, Kevin Stone, Ajit Vikram</p><p>Pharmaceutical process characterization is central to Quality by Design because it defines how variations in process parameters affect the ability to meet product quality specifications, thereby supporting proven acceptable ranges...</p><p>DOI: 10.1039/d6dd00618c</p>]]></description>
-</item>
-<item>
 <title>Topological Laplacian-Enhanced Multimodal Learning for Opioid Agonist -Antagonist Prediction</title>
 <link>https://doi.org/10.1039/d6dd00589f</link>
 <guid isPermaLink="false">10.1039/d6dd00589f</guid>
 <pubDate>Mon, 21 Dec 2026 19:23:12 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Dong Chen, Guowei Wei</p><p>Opioid receptor modulators are central to analgesia, opioid-use-disorder treatment, and receptor-subtype pharmacology. However, predicting which small molecules act as agonists or antagonists at specific opioid receptors remains challenging because activity...</p><p>DOI: 10.1039/d6dd00589f</p>]]></description>
+</item>
+<item>
+<title>JAREX: An Acquisition Function for Multi-Objective Algorithmic Process Characterization</title>
+<link>https://doi.org/10.1039/d6dd00618c</link>
+<guid isPermaLink="false">10.1039/d6dd00618c</guid>
+<pubDate>Mon, 21 Dec 2026 19:23:12 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Xinyang Li, Kevin Stone, Ajit Vikram</p><p>Pharmaceutical process characterization is central to Quality by Design because it defines how variations in process parameters affect the ability to meet product quality specifications, thereby supporting proven acceptable ranges...</p><p>DOI: 10.1039/d6dd00618c</p>]]></description>
 </item>
 <item>
 <title>E(3)-VERDE: A 3D-Equivariant Neural Network for the Complete Ground- and Excited-State Redox Landscape of Organic Photocatalysts</title>
@@ -159,11 +166,11 @@
 <description><![CDATA[<p><b>Authors:</b> Marjuka F. Lazin, Christian R. Shelton, Simon N. Sandhofer, Bryan M. Wong</p><p>We present a high-dimensional machine learning framework based on Bayesian optimization (BO) for constructing optimal control fields to drive targeted quantum-state transitions in nanoscale heterostructures.</p><p>DOI: 10.1039/d6dd00183a</p>]]></description>
 </item>
 <item>
-<title>Regime-aware active learning for hybrid-functional bandgap prediction across a gap-unfiltered A2BB′O6 double-perovskite space</title>
+<title>Regime-aware active learning for hybrid-functional bandgap prediction across a gap-unfiltered A 2 BB′O 6 double-perovskite space</title>
 <link>https://doi.org/10.1039/d6dd00610h</link>
 <guid isPermaLink="false">10.1039/d6dd00610h</guid>
 <pubDate>Wed, 09 Dec 2026 14:03:04 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Hatef Shahmohamadi, Jiří Hostaš, Daya Gaur, Maicon Pierre Lourenço, Dennis Salahub</p><p>Hybrid-functional (HSE06) bandgap prediction across the chemical and structural diversity of oxide A2BB′O6 double perovskites is essential for application-driven screening of semiconductors but prohibitively expensive at scale. Many prior machine-learning...</p><p>DOI: 10.1039/d6dd00610h</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Hatef Shahmohamadi, Jiří Hostaš, Daya Gaur, Maicon Pierre Lourenço, Dennis R. Salahub</p><p>Active learning over a gap-unfiltered double-perovskite space predicts bandgaps at hybrid-functional level; its most confident predictions match HSE06 references to 0.04 eV on average, guiding candidate choice for bandgap-specific applications.</p><p>DOI: 10.1039/d6dd00610h</p>]]></description>
 </item>
 <item>
 <title>Self-documenting chemical experiments through in situ recognition of laboratory actions</title>
