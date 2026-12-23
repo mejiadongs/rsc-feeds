@@ -3,7 +3,14 @@
 <title>RSC - Nanoscale</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/nr</link>
 <description>RSC - Nanoscale (via Crossref)</description>
-<lastBuildDate>Wed, 23 Dec 2026 14:04:07 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 23:13:10 +0000</lastBuildDate>
+<item>
+<title>Correction: Dendritic hybrid materials comprising polyhedral oligomeric silsesquioxane (POSS) and hyperbranched polyglycerol for effective antifungal drug delivery and therapy in systemic candidiasis</title>
+<link>https://doi.org/10.1039/d6nr90220k</link>
+<guid isPermaLink="false">10.1039/d6nr90220k</guid>
+<pubDate>Wed, 23 Dec 2026 15:46:53 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Mahboobeh Jafari, Samira Sadat Abolmaali, Sedigheh Borandeh, Haniyeh Najafi, Zahra Zareshahrabadi, Omid Koohi-Hosseinabadi, Negar Azarpira, Kamiar Zomorodian, Ali Mohammad Tamaddon</p><p>Correction for ‘Dendritic hybrid materials comprising polyhedral oligomeric silsesquioxane (POSS) and hyperbranched polyglycerol for effective antifungal drug delivery and therapy in systemic candidiasis’ by Mahboobeh Jafari et al. , Nanoscale , 2023, 15 , 16163–16177, https://doi.org/10.1039/d3nr04321e.</p><p>DOI: 10.1039/d6nr90220k</p>]]></description>
+</item>
 <item>
 <title>Self-Assembled MoS2 Nanoarchitectures with Biomimetic Rose Petal Morphology for Efficient Sweat pH Monitoring</title>
 <link>https://doi.org/10.1039/d6nr02216b</link>
@@ -208,11 +215,11 @@
 <description><![CDATA[<p><b>Authors:</b> Changle Liu, Qiuyi Song, Stefan Nastic, Pengfei Xu, Biao Xu</p><p>Porous structures, through the synergistic scattering of high-density pores and solid-gas interfaces, substantially shorten the phonon mean free path and reduce the effective group velocity, offering an efficient route toward...</p><p>DOI: 10.1039/d6nr04136a</p>]]></description>
 </item>
 <item>
-<title>Deep Learning Evaluation of Nanoparticle Scattering (DLENS) Using Convolutional Probabilistic Neural Networks and an Optimized Debye Scattering Equation</title>
+<title>Deep learning evaluation of nanoparticle scattering (DLENS) using convolutional probabilistic neural networks and an optimized Debye scattering equation</title>
 <link>https://doi.org/10.1039/d5nr04644k</link>
 <guid isPermaLink="false">10.1039/d5nr04644k</guid>
 <pubDate>Wed, 16 Dec 2026 02:43:07 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Yunsung Jang, Aasim F Hussain, Akshita Santra, Alexander Marras</p><p>Small-angle scattering (SAS) provides spatially averaged details about the size, shape, and internal characteristics of self-assembled nanoscale systems. Thorough quantification of these parameters traditionally requires human input to fit analytical...</p><p>DOI: 10.1039/d5nr04644k</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Yunsung Jang, Aasim F. Hussain, Akshita Santra, Alexander E. Marras</p><p>DLENS uses machine learning to extract nanoparticle structural parameters from small-angle scattering (SAS) data by predicting Gaussian probability distributions of the parameter values.</p><p>DOI: 10.1039/d5nr04644k</p>]]></description>
 </item>
 <item>
 <title>Unveiling Multidimensional Mechanical Properties of MXenes with Termination via Machine Learning</title>
