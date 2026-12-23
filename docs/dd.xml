@@ -3,7 +3,21 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Wed, 23 Dec 2026 06:16:55 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 14:05:24 +0000</lastBuildDate>
+<item>
+<title>MatCollect, an automated materials curation and stability screening tool across multiple databases</title>
+<link>https://doi.org/10.1039/d6dd00735j</link>
+<guid isPermaLink="false">10.1039/d6dd00735j</guid>
+<pubDate>Wed, 23 Dec 2026 12:22:59 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Haldun Bucak, Ismail Can OGUZ, Nabil Khossossi, Suleyman Er</p><p>Computational materials databases now contain tens of millions of calculated structures, yet assembling high-quality datasets across repositories remains a largely manual process requiring custom scripting, careful handling of inconsistent energy...</p><p>DOI: 10.1039/d6dd00735j</p>]]></description>
+</item>
+<item>
+<title>Off-the-shelf LLMs are not enough: why Circular Plastics decision support needs an engineered delivery architecture</title>
+<link>https://doi.org/10.1039/d6dd00875e</link>
+<guid isPermaLink="false">10.1039/d6dd00875e</guid>
+<pubDate>Wed, 23 Dec 2026 09:23:12 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Abdulqader Bin Sahl, Kim Ragaert, Sin Yong Teng</p><p>Large language models (LLMs) are increasingly used to retrieve and synthesize technical information, but meaningful circular-plastics decisions depend on evidence distributed across regulations, standards, scientific literature, supplier documentation, and proprietary...</p><p>DOI: 10.1039/d6dd00875e</p>]]></description>
+</item>
 <item>
 <title>Thermodynamics-Informed Machine Learning for Energy Materials Discovery</title>
 <link>https://doi.org/10.1039/d6dd00555a</link>
@@ -96,11 +110,11 @@
 <description><![CDATA[<p><b>Authors:</b> Moritz Pawlowsky, Antony Vamvakeros, Alexander Weiss, Anja Bielefeld, Samuel J Cooper, Ronan Docherty</p><p>Vision transformers (ViTs) - especially feature foundation models like DINOv2 - learn rich representations useful for many downstream tasks. However, architectural choices (such as positional encoding) can lead to these...</p><p>DOI: 10.1039/d6dd00612d</p>]]></description>
 </item>
 <item>
-<title>The Reverse Pourbaix Explorer: a condition-first screening tool of aqueous stability on the Materials Project</title>
+<title>The reverse Pourbaix explorer: a condition-first screening tool of aqueous stability on the materials project</title>
 <link>https://doi.org/10.1039/d6dd00845c</link>
 <guid isPermaLink="false">10.1039/d6dd00845c</guid>
 <pubDate>Wed, 16 Dec 2026 09:23:11 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Leo Karlsson, Min-Hsueh Chiu, Tyler S Mathis, Brendan Foley, Mathias  Stokkebye Nissen, Peter Beck, Patrick Huck, Kristin Persson, Alexander Bagger</p><p>Aqueous stability is a critical constraint in the discovery of materials for electrocatalysis, corrosion-resistant systems, and electrochemical energy technologies. Conventional Pourbaix analysis follows a material-first workflow in which a predefined...</p><p>DOI: 10.1039/d6dd00845c</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Leo Karlsson, Min-Hsueh Chiu, Tyler S. Mathis, Brendan Foley, Mathias S. Nissen, Peter Beck, Patrick Huck, Kristin A. Persson, Alexander Bagger</p><p>The reverse Pourbaix explorer on the materials project flips Pourbaix analysis: choose a pH and potential, retrieve every material predicted stable there, then narrow candidates by conductivity and open catalyst adsorption energies.</p><p>DOI: 10.1039/d6dd00845c</p>]]></description>
 </item>
 <item>
 <title>LLM-guided hypothesis learning from autonomous scanning probe microscopy experiments</title>

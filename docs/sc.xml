@@ -3,7 +3,35 @@
 <title>RSC - Chemical Science</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/sc</link>
 <description>RSC - Chemical Science (via Crossref)</description>
-<lastBuildDate>Wed, 23 Dec 2026 06:16:26 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 14:04:25 +0000</lastBuildDate>
+<item>
+<title>Oxidative interception of proton-triggered (poly)enyne cyclizations via α-carbonyl carbocations</title>
+<link>https://doi.org/10.1039/d6sc05892b</link>
+<guid isPermaLink="false">10.1039/d6sc05892b</guid>
+<pubDate>Wed, 23 Dec 2026 12:47:45 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Weilin Wang, Changsong Li, Anjing Wang, Qihang Yue, Desheng Zhang, Yongliang Zhang, Nuno Maulide, Ruopeng Bai, Youliang Wang</p><p>Vinyl cations from proton-promoted cyclizations of modular (poly)enynes were in situ oxidized into α-carbonyl carbocations, which diverged via lactonization or Wagner–Meerwein rearrangement to bridged lactones and rearranged cycles.</p><p>DOI: 10.1039/d6sc05892b</p>]]></description>
+</item>
+<item>
+<title>Analyte-Side Molecular Transduction for Improved Analytical Performance in Biological Nanopore Sensing</title>
+<link>https://doi.org/10.1039/d6sc08440k</link>
+<guid isPermaLink="false">10.1039/d6sc08440k</guid>
+<pubDate>Wed, 23 Dec 2026 10:23:30 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Yiheng Liu, Yanbo Li, Zhenghan Zhang, Linlin Shi, Shegan Gao, Xiaoding Lou, Fan Xia</p><p>Biological nanopores enable molecular recognition and analysis of dynamic processes by recording changes in ionic current induced by individual molecules. However, inefficient analyte capture, brief translocation events, and overlapping signals...</p><p>DOI: 10.1039/d6sc08440k</p>]]></description>
+</item>
+<item>
+<title>Enantioconvergent Pd-Catalyzed C(sp 2 )-P Coupling：A Modular Strategy for the Assembly of Axially Chiral StackPhos Ligands</title>
+<link>https://doi.org/10.1039/d6sc06777h</link>
+<guid isPermaLink="false">10.1039/d6sc06777h</guid>
+<pubDate>Wed, 23 Dec 2026 10:23:21 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Xinhan Li, Zhiping Yang, Fuk Yee Kwong, Jun Wang</p><p>StackPhos ligands stand as a privileged family of chiral P,N-ligands with demonstrated performance in asymmetric catalysis, yet their widespread synthetic and catalytic application has been hampered by multistep synthetic routes...</p><p>DOI: 10.1039/d6sc06777h</p>]]></description>
+</item>
+<item>
+<title>From event counts to reliable quantification: Metrological challenges in nanopore sensing</title>
+<link>https://doi.org/10.1039/d6sc07988a</link>
+<guid isPermaLink="false">10.1039/d6sc07988a</guid>
+<pubDate>Wed, 23 Dec 2026 08:04:37 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Xinjia Zhao, Jiarong Zhang, Xinghua Lu, Haijuan Qin, Guangyan Qing</p><p>Nanopore sensing provides electrical access to the sequence, structure and chemical diversity of individual biomolecules. Its development from nucleic acid analysis to protein reading, modification mapping and glycan discrimination has...</p><p>DOI: 10.1039/d6sc07988a</p>]]></description>
+</item>
 <item>
 <title>Triphenoxazoles: UV excitable molecular fluorescent dyes with tuneable and large pseudo-Stokes shifts</title>
 <link>https://doi.org/10.1039/d6sc02509a</link>
@@ -89,11 +117,11 @@
 <description><![CDATA[<p><b>Authors:</b> Man Yang, Yongquan Zhu, Chenjing Zhang, Zeyu Zhang, Jie Cui, Wengang Liu, Shaodong Sun</p><p>Heterogeneous Fenton-like catalysis is fundamentally constrained by sluggish redox cycling of metal centers and inefficient utilization of short-lived reactive oxygen species (ROSs), arising from the lack of coordinated electron supply,...</p><p>DOI: 10.1039/d6sc08010c</p>]]></description>
 </item>
 <item>
-<title>Grotthuss Proton Transport Enables Selective Nitrate-to-Ammonia Electrocatalysis</title>
+<title>Grotthuss proton transport enables selective nitrate-to-ammonia electrocatalysis</title>
 <link>https://doi.org/10.1039/d6sc07609b</link>
 <guid isPermaLink="false">10.1039/d6sc07609b</guid>
 <pubDate>Fri, 18 Dec 2026 09:03:03 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> wanchao Song, Mengxuan Wang, Zhihan Zhang, hua Zou, Guoshuai Liu, Shijie You</p><p>Electrocatalytic nitrate reduction (NO3RR) to ammonia offers a promising strategy for simultaneous nitrate removal and sustainable NH3 synthesis, yet its practical application is hindered by the sluggish kinetics and poor...</p><p>DOI: 10.1039/d6sc07609b</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Wanchao Song, Mengxuan Wang, Zhihan Zhang, Hua Zou, Guoshuai Liu, Shijie You</p><p>A bioinspired Cu–H x MoO 3 electrocatalyst for selective nitrate-to-ammonia conversion.</p><p>DOI: 10.1039/d6sc07609b</p>]]></description>
 </item>
 <item>
 <title>Ai2-Kit: Streamlining AI-Accelerated Ab Initio Workflows for Complex Chemical Systems</title>
@@ -117,11 +145,11 @@
 <description><![CDATA[<p><b>Authors:</b> Andrej Weber, Herdya S. Torchon, Jan S. Wössner, Mathias Hermann, Zheng Wei, Julia Kohn, Stefan Grimme, Marina A. Petrukhina, Birgit Esser</p><p>Gold- and platinum-mediated macrocyclization of dibenzopentalene affords nanohoops of varying ring sizes and stereoisomerism. Chemical reduction provides its radical anion and closed-shell ground-state dianion, as single crystals.</p><p>DOI: 10.1039/d6sc07826e</p>]]></description>
 </item>
 <item>
-<title>Low-Frequency Coherent Modes Reveal the Ion Transport Dynamics of Highly Concentrated Lithium Salt Electrolytes in Acetonitrile</title>
+<title>Low-frequency coherent modes reveal the ion transport dynamics of highly concentrated lithium salt electrolytes in acetonitrile</title>
 <link>https://doi.org/10.1039/d6sc05600h</link>
 <guid isPermaLink="false">10.1039/d6sc05600h</guid>
 <pubDate>Thu, 17 Dec 2026 12:22:52 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Daniel G Kuroda, Orlando Carrillo-Bohórquez, Mario González Jiménez, Klaas Wynne</p><p>High concentration electrolytes (HCEs) represent a paradigm shift in lithium-ion battery chemistry, in which the solvent no longer dictates electrochemical stability or ion transport. At high salt concentrations, strong ion-solvent...</p><p>DOI: 10.1039/d6sc05600h</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Daniel G. Kuroda, Mario González-Jiménez, Orlando Carrillo-Bohórquez, Klaas Wynne</p><p>Terahertz Kerr-effect spectroscopy shows phonon-like collective modes in high concentration electrolytes in acetonitrile, evidence for a correlated ionic network in which Li + moves by structural hopping.</p><p>DOI: 10.1039/d6sc05600h</p>]]></description>
 </item>
 <item>
 <title>A Structure- and Thermodynamics-Guided Workflow for Converting Riboswitches into Ratiometric Fluorescent Sensors for Imaging the Intracellular Folate Pool</title>
@@ -159,11 +187,11 @@
 <description><![CDATA[<p><b>Authors:</b> Pau Besalú-Sala, Song Yu, Miquel Torrent-Sucarrat, Josep M. Luis, Trevor A. Hamlin, Miquel Solà, F. Matthias Bickelhaupt</p><p>FDB-ASM/EDA enables rapid physical decomposition of electric-field effects on reactivity, providing a practical tool for understanding and designing field-controlled selectivity in chemical and enzymatic catalysis.</p><p>DOI: 10.1039/d6sc07819b</p>]]></description>
 </item>
 <item>
-<title>Reframing the Role of Microbeads in Electrochemiluminescencebased Immunoassays</title>
+<title>Reframing the role of microbeads in electrochemiluminescence-based immunoassays</title>
 <link>https://doi.org/10.1039/d6sc07646g</link>
 <guid isPermaLink="false">10.1039/d6sc07646g</guid>
 <pubDate>Wed, 16 Dec 2026 11:23:12 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Francesca Palla, Martina Casalini, Chiara Mariani, Alessandro Fracassa, Alessandra Zanut, Andrea Fiorani, Giovanni Valenti, Francesco Paolucci</p><p>The generation of light induced by electrochemical reactions, the electrochemiluminescence (ECL), is an established method of transduction in sensors, with main application in clinical analysis of biological entities, from small...</p><p>DOI: 10.1039/d6sc07646g</p>]]></description>
+<description><![CDATA[<p><b>Authors:</b> Francesca Palla, Martina Casalini, Chiara Mariani, Alessandro Fracassa, Alessandra Zanut, Andrea Fiorani, Giovanni Valenti, Francesco Paolucci</p><p>Microbeads in electrochemiluminescence (ECL) immunoassays have evolved from inert supports to active elements. Strategic engineering of bead architectures is crucial for controlling signal generation and increasing analytical performance.</p><p>DOI: 10.1039/d6sc07646g</p>]]></description>
 </item>
 <item>
 <title>High magnetic moments and divergent magnetic relaxation behaviors in divalent terbium and dysprosium metallocene complexes with 4fn5d1 electron configurations</title>
