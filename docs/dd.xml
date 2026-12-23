@@ -3,7 +3,7 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Tue, 22 Dec 2026 23:18:07 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 06:16:55 +0000</lastBuildDate>
 <item>
 <title>Thermodynamics-Informed Machine Learning for Energy Materials Discovery</title>
 <link>https://doi.org/10.1039/d6dd00555a</link>
@@ -206,12 +206,5 @@
 <guid isPermaLink="false">10.1039/d6dd90061e</guid>
 <pubDate>Wed, 09 Dec 2026 13:22:13 +0000</pubDate>
 <description><![CDATA[<p>DOI: 10.1039/d6dd90061e</p>]]></description>
-</item>
-<item>
-<title>De novo design of naturalistic peptide binders from target sequence alone by a jointly fine-tuned encoder–decoder architecture</title>
-<link>https://doi.org/10.1039/d6dd00461j</link>
-<guid isPermaLink="false">10.1039/d6dd00461j</guid>
-<pubDate>Tue, 08 Dec 2026 01:23:18 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Doogie Oh, Yongdoo Park</p><p>Seq2seq models with ESM-2 encoders were fine-tuned on protein–peptide pairs. The models can generate candidate peptide binders from a target protein sequence alone without requiring structural information or a predefined peptide length.</p><p>DOI: 10.1039/d6dd00461j</p>]]></description>
 </item>
 </channel></rss>
