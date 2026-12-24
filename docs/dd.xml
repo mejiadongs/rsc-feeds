@@ -3,7 +3,7 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Wed, 23 Dec 2026 23:13:43 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 06:24:26 +0000</lastBuildDate>
 <item>
 <title>MatCollect, an automated materials curation and stability screening tool across multiple databases</title>
 <link>https://doi.org/10.1039/d6dd00735j</link>
@@ -40,18 +40,18 @@
 <description><![CDATA[<p><b>Authors:</b> Keshav Palanchu, Stijn DeBaerdemacker, Gobinda C. Saha</p><p>There is a growing interest in exploring high entropy alloys (HEAs) due to their superior mechanical and thermal properties. Although numerous routes exist for producing HEA particles, mechanical alloying (MA)...</p><p>DOI: 10.1039/d6dd00138f</p>]]></description>
 </item>
 <item>
-<title>Topological Laplacian-Enhanced Multimodal Learning for Opioid Agonist -Antagonist Prediction</title>
-<link>https://doi.org/10.1039/d6dd00589f</link>
-<guid isPermaLink="false">10.1039/d6dd00589f</guid>
-<pubDate>Mon, 21 Dec 2026 19:23:12 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Dong Chen, Guowei Wei</p><p>Opioid receptor modulators are central to analgesia, opioid-use-disorder treatment, and receptor-subtype pharmacology. However, predicting which small molecules act as agonists or antagonists at specific opioid receptors remains challenging because activity...</p><p>DOI: 10.1039/d6dd00589f</p>]]></description>
-</item>
-<item>
 <title>JAREX: An Acquisition Function for Multi-Objective Algorithmic Process Characterization</title>
 <link>https://doi.org/10.1039/d6dd00618c</link>
 <guid isPermaLink="false">10.1039/d6dd00618c</guid>
 <pubDate>Mon, 21 Dec 2026 19:23:12 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Xinyang Li, Kevin Stone, Ajit Vikram</p><p>Pharmaceutical process characterization is central to Quality by Design because it defines how variations in process parameters affect the ability to meet product quality specifications, thereby supporting proven acceptable ranges...</p><p>DOI: 10.1039/d6dd00618c</p>]]></description>
+</item>
+<item>
+<title>Topological Laplacian-Enhanced Multimodal Learning for Opioid Agonist -Antagonist Prediction</title>
+<link>https://doi.org/10.1039/d6dd00589f</link>
+<guid isPermaLink="false">10.1039/d6dd00589f</guid>
+<pubDate>Mon, 21 Dec 2026 19:23:12 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Dong Chen, Guowei Wei</p><p>Opioid receptor modulators are central to analgesia, opioid-use-disorder treatment, and receptor-subtype pharmacology. However, predicting which small molecules act as agonists or antagonists at specific opioid receptors remains challenging because activity...</p><p>DOI: 10.1039/d6dd00589f</p>]]></description>
 </item>
 <item>
 <title>E(3)-VERDE: A 3D-Equivariant Neural Network for the Complete Ground- and Excited-State Redox Landscape of Organic Photocatalysts</title>
@@ -164,61 +164,5 @@
 <guid isPermaLink="false">10.1039/d6dd00388e</guid>
 <pubDate>Thu, 10 Dec 2026 02:43:10 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Zihang Li, Tianhao Su, Jianxin Zhong, Shunbo Hu, Tong-Yi Zhang</p><p>Three exfoliation routes applied to a shared library of 143 259 bulk structures reveal complementary chemical sampling and yield 73 105 deduplicated initial two-dimensional candidates.</p><p>DOI: 10.1039/d6dd00388e</p>]]></description>
-</item>
-<item>
-<title>Discovery of novel magnetic Y–Mn–B compounds via an advanced machine learning guided framework</title>
-<link>https://doi.org/10.1039/d6dd00654j</link>
-<guid isPermaLink="false">10.1039/d6dd00654j</guid>
-<pubDate>Wed, 09 Dec 2026 14:43:08 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Weiyi Xia, Wei-Shen Tee, Maxim Moraru, Ying Wai Li, Cai-Zhuang Wang</p><p>An MLIP-accelerated exa-AMD workflow uncovers five stable or near-stable Y–Mn–B phases and 84 metastable compounds, revealing that 1D chain borides Y 2 Mn 7 B 7 and YMn 4 B 4 recover robust Mn 3d ferromagnetism (∼1.1 µ B /Mn) where Fe analogs are quenched.</p><p>DOI: 10.1039/d6dd00654j</p>]]></description>
-</item>
-<item>
-<title>Bayesian optimization for constructing quantum control fields in optically-excited heterostructure nanomaterials</title>
-<link>https://doi.org/10.1039/d6dd00183a</link>
-<guid isPermaLink="false">10.1039/d6dd00183a</guid>
-<pubDate>Wed, 09 Dec 2026 14:30:04 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Marjuka F. Lazin, Christian R. Shelton, Simon N. Sandhofer, Bryan M. Wong</p><p>We present a high-dimensional machine learning framework based on Bayesian optimization (BO) for constructing optimal control fields to drive targeted quantum-state transitions in nanoscale heterostructures.</p><p>DOI: 10.1039/d6dd00183a</p>]]></description>
-</item>
-<item>
-<title>Regime-aware active learning for hybrid-functional bandgap prediction across a gap-unfiltered A 2 BB′O 6 double-perovskite space</title>
-<link>https://doi.org/10.1039/d6dd00610h</link>
-<guid isPermaLink="false">10.1039/d6dd00610h</guid>
-<pubDate>Wed, 09 Dec 2026 14:03:04 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Hatef Shahmohamadi, Jiří Hostaš, Daya Gaur, Maicon Pierre Lourenço, Dennis R. Salahub</p><p>Active learning over a gap-unfiltered double-perovskite space predicts bandgaps at hybrid-functional level; its most confident predictions match HSE06 references to 0.04 eV on average, guiding candidate choice for bandgap-specific applications.</p><p>DOI: 10.1039/d6dd00610h</p>]]></description>
-</item>
-<item>
-<title>Self-documenting chemical experiments through in situ recognition of laboratory actions</title>
-<link>https://doi.org/10.1039/d6dd00650g</link>
-<guid isPermaLink="false">10.1039/d6dd00650g</guid>
-<pubDate>Wed, 09 Dec 2026 13:48:17 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Carlo Baldassari, Alexandre A. Schoepfer, Federico Zipoli, Teodoro Laino, Jerome Waser</p><p>A framework combining dual in-hood video, ELN integration and action recognition enables self-documenting chemistry, reaching 84% retrospective accuracy and approximately 70% accuracy during prospective deployment.</p><p>DOI: 10.1039/d6dd00650g</p>]]></description>
-</item>
-<item>
-<title>Back cover</title>
-<link>https://doi.org/10.1039/d6dd90062c</link>
-<guid isPermaLink="false">10.1039/d6dd90062c</guid>
-<pubDate>Wed, 09 Dec 2026 13:29:44 +0000</pubDate>
-<description><![CDATA[<p>DOI: 10.1039/d6dd90062c</p>]]></description>
-</item>
-<item>
-<title>Front cover</title>
-<link>https://doi.org/10.1039/d6dd90059c</link>
-<guid isPermaLink="false">10.1039/d6dd90059c</guid>
-<pubDate>Wed, 09 Dec 2026 13:25:10 +0000</pubDate>
-<description><![CDATA[<p>DOI: 10.1039/d6dd90059c</p>]]></description>
-</item>
-<item>
-<title>Inside front cover</title>
-<link>https://doi.org/10.1039/d6dd90060g</link>
-<guid isPermaLink="false">10.1039/d6dd90060g</guid>
-<pubDate>Wed, 09 Dec 2026 13:23:08 +0000</pubDate>
-<description><![CDATA[<p>DOI: 10.1039/d6dd90060g</p>]]></description>
-</item>
-<item>
-<title>Contents list</title>
-<link>https://doi.org/10.1039/d6dd90061e</link>
-<guid isPermaLink="false">10.1039/d6dd90061e</guid>
-<pubDate>Wed, 09 Dec 2026 13:22:13 +0000</pubDate>
-<description><![CDATA[<p>DOI: 10.1039/d6dd90061e</p>]]></description>
 </item>
 </channel></rss>
