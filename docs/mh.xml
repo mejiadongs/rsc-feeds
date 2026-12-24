@@ -3,7 +3,14 @@
 <title>RSC - Materials Horizons</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/mh</link>
 <description>RSC - Materials Horizons (via Crossref)</description>
-<lastBuildDate>Thu, 24 Dec 2026 06:23:07 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 18:55:43 +0000</lastBuildDate>
+<item>
+<title>Materials for Radiation Dosimeters: From Gaseous Media to Wide-Bandgap Semiconductors and Halide Perovskites</title>
+<link>https://doi.org/10.1039/d6mh02364a</link>
+<guid isPermaLink="false">10.1039/d6mh02364a</guid>
+<pubDate>Thu, 24 Dec 2026 15:43:14 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Fei Liu, Mengling Xia, Guangda Niu, Yang Zhang, Jiaqi Liu</p><p>The detection of ionizing radiation is fundamentally governed by the interaction between high-energy photons and functional materials, where atomic composition, electronic structure, and defect chemistry collectively determine performance. This review...</p><p>DOI: 10.1039/d6mh02364a</p>]]></description>
+</item>
 <item>
 <title>Iodination-enhanced piezoelectricity in a single-component organosilicon ferroelectric compound for ultrasound-induced neuronal activation</title>
 <link>https://doi.org/10.1039/d6mh01797e</link>
@@ -145,18 +152,18 @@
 <description><![CDATA[<p><b>Authors:</b> Vincenzo Tedeschi, Alberto Picchi, Pietro Mancini, Alessandra Saponaro, Angela Punzi, Hanna Pryshchepa, Marco Carlotti, Benedetta Carlotti, Andrea Pucci, Gianluca Maria Farinola, Davide Blasi</p><p>Targeted halogenation modulates photoinduced symmetry breaking and sudden polarisation in Thiele hydrocarbons, yielding complementary optical properties that can be exploited in efficient double-layer luminescent solar concentrators.</p><p>DOI: 10.1039/d6mh01981a</p>]]></description>
 </item>
 <item>
-<title>Piezoionic Nanogenerator for Biomechanical Power Harvesting and Energy-Autonomous Sensing</title>
-<link>https://doi.org/10.1039/d6mh01977c</link>
-<guid isPermaLink="false">10.1039/d6mh01977c</guid>
-<pubDate>Mon, 14 Dec 2026 07:03:48 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Zhihao Ma, Qing Yin, Dong Wang, Derek Ho</p><p>Energy harvesting from biomechanical sources holds significant promise for energy-autonomous bio-integrated devices. However, high-efficiency energy conversion in the low-frequency range relevant to biomotion using soft materials remains a notorious challenge....</p><p>DOI: 10.1039/d6mh01977c</p>]]></description>
-</item>
-<item>
 <title>Guests encapsulated in metal–organic frameworks for rechargeable lithium-based batteries</title>
 <link>https://doi.org/10.1039/d6mh02366e</link>
 <guid isPermaLink="false">10.1039/d6mh02366e</guid>
 <pubDate>Mon, 14 Dec 2026 07:03:48 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Runhao Zhang, Mengxian Zheng, Zelong Zhuang, Chenxu Li, Lei Zhang, Jiajia Li, Jingwei Liu</p><p>Guests@MOFs provide modulatable platforms for rechargeable lithium-based batteries. This review summarizes structures, properties and encapsulation routes of guests@MOFs to highlight their applications in rechargeable lithium-based batteries.</p><p>DOI: 10.1039/d6mh02366e</p>]]></description>
+</item>
+<item>
+<title>Piezoionic Nanogenerator for Biomechanical Power Harvesting and Energy-Autonomous Sensing</title>
+<link>https://doi.org/10.1039/d6mh01977c</link>
+<guid isPermaLink="false">10.1039/d6mh01977c</guid>
+<pubDate>Mon, 14 Dec 2026 07:03:48 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Zhihao Ma, Qing Yin, Dong Wang, Derek Ho</p><p>Energy harvesting from biomechanical sources holds significant promise for energy-autonomous bio-integrated devices. However, high-efficiency energy conversion in the low-frequency range relevant to biomotion using soft materials remains a notorious challenge....</p><p>DOI: 10.1039/d6mh01977c</p>]]></description>
 </item>
 <item>
 <title>Endogenous albumin-inspired thiol-enhanced tough wet-tissue adhesive for instant wound closure</title>
