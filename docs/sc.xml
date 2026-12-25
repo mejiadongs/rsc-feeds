@@ -3,7 +3,14 @@
 <title>RSC - Chemical Science</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/sc</link>
 <description>RSC - Chemical Science (via Crossref)</description>
-<lastBuildDate>Thu, 24 Dec 2026 18:56:07 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 06:26:03 +0000</lastBuildDate>
+<item>
+<title>Electrochemical Upgrading of Biomass-derived Furans: Principles for Catalyst Design</title>
+<link>https://doi.org/10.1039/d6sc05928g</link>
+<guid isPermaLink="false">10.1039/d6sc05928g</guid>
+<pubDate>Fri, 25 Dec 2026 03:03:08 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Siwei Xu, Xixi Liu, Yaohao Bi, Jing Yang, Peng Zhou, Wei Qi, Chernyshev Victor M., Zehui Zhang</p><p>Biomass-derived furans can be converted to various valuable chemicals, including 2,5-dimethylfuran, 2,5-furandicarboxylic acid, 2-methylfuran, and furfuryl alcohol widely applied in energy, chemical, and polymer industries. Electrochemical valorization is driven by...</p><p>DOI: 10.1039/d6sc05928g</p>]]></description>
+</item>
 <item>
 <title>Red-Light Photocatalytic Labeling for Spatiotemporal Interactome Mapping in Living Systems</title>
 <link>https://doi.org/10.1039/d6sc06689e</link>
@@ -381,33 +388,5 @@
 <guid isPermaLink="false">10.1039/d6sc07424c</guid>
 <pubDate>Fri, 11 Dec 2026 09:22:53 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Qing-Cao Ma, Zi-Ye Zhan, Xue Yang, Xiao Yang, Xiao-Juan Li, Xu Bao</p><p>Urea-directed chiral phosphoric acid catalysis enables formal deracemization of allylic alcohols dehydration and enantioselective rehydration of a prochiral aza- o -QM, achieving &gt;99% ee.</p><p>DOI: 10.1039/d6sc07424c</p>]]></description>
-</item>
-<item>
-<title>LiAlCl 4 -mediated cluster-anion regulation of argyrodite Li 6 PS 5 Cl for high-performance all-solid-state lithium batteries</title>
-<link>https://doi.org/10.1039/d6sc07860e</link>
-<guid isPermaLink="false">10.1039/d6sc07860e</guid>
-<pubDate>Thu, 10 Dec 2026 14:34:19 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Aiping Peng, Youliang Wang, Chuanbao Tu, Ze Zhang, Xuewen Wang, Hai Zhang, Fan Wang, Wanxing Li, Shujiang Ding, Lingfeng Zhu, Zhenyu Yang, Pan Xu</p><p>LiAlCl 4 modifies the local anion environment and improves interparticle contact in argyrodite Li 6 PS 5 Cl. The modified electrolyte reaches a room-temperature ionic conductivity of 5.54 mS cm −1 .</p><p>DOI: 10.1039/d6sc07860e</p>]]></description>
-</item>
-<item>
-<title>Direct C–H amidation at C-2 and dearomative hydroamidation of indoles: divergent light-mediated reactions</title>
-<link>https://doi.org/10.1039/d6sc06888j</link>
-<guid isPermaLink="false">10.1039/d6sc06888j</guid>
-<pubDate>Thu, 10 Dec 2026 09:42:48 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Daniel U. Kleinjan, David T. Mooney, Ai-Lan Lee</p><p>A new strategy for direct C–H amidation of indoles at the C-2 position, without the need for directing groups, has been established. The complementary dearomative hydroamidation reaction can be accessed by switching to reductive quenching conditions.</p><p>DOI: 10.1039/d6sc06888j</p>]]></description>
-</item>
-<item>
-<title>Multi-scenario multi-objective optimization of coupled stack structure and operating conditions for vanadium redox flow batteries under a rated-power constraint</title>
-<link>https://doi.org/10.1039/d6sc07267d</link>
-<guid isPermaLink="false">10.1039/d6sc07267d</guid>
-<pubDate>Thu, 10 Dec 2026 09:42:01 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Longhui Ren, Weisha Cheng, Qiong Wang, Zhiyuan Jiang, Zhiguo Qu, Dengjia Wang, Yanfeng Liu</p><p>For vanadium redox flow batteries, optimisation favours five cells at lower current density for economic performance and supply stability. Six cells at higher current density are preferred for load adaptability and resource utilisation.</p><p>DOI: 10.1039/d6sc07267d</p>]]></description>
-</item>
-<item>
-<title>Unlocking a ternary sulfide superionic conductor with liquid-like dynamics via machine learning interatomic potential enabled structure search and phase diagram construction</title>
-<link>https://doi.org/10.1039/d6sc07094a</link>
-<guid isPermaLink="false">10.1039/d6sc07094a</guid>
-<pubDate>Thu, 10 Dec 2026 09:35:39 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Chaohong Guan, Yucheng Fu, Zhan Yu, Renyu Cai, Hong Zhu, Xiaoqin Zeng</p><p>Accelerating the exploration of crystal structure phase space by combined machine learning interatomic potential and swarm-intelligence algorithms.</p><p>DOI: 10.1039/d6sc07094a</p>]]></description>
 </item>
 </channel></rss>

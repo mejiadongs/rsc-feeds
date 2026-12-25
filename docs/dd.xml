@@ -3,7 +3,14 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Thu, 24 Dec 2026 18:56:24 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 06:26:34 +0000</lastBuildDate>
+<item>
+<title>MoE-PLMs: Benchmark-Guided Adaptive Fusion of Protein Language Models for Sequence-Based Thermostability Prediction</title>
+<link>https://doi.org/10.1039/d6dd00345a</link>
+<guid isPermaLink="false">10.1039/d6dd00345a</guid>
+<pubDate>Fri, 25 Dec 2026 01:03:01 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Liangxu Xie, Yifan Zhang, Yangyang Su, Dawei Zhang, Lei Xu, Xiaojun Xu, Shan Chang</p><p>Precise prediction of protein thermodynamic stability is foundational for the rational design of industrial enzymes and therapeutic antibodies, yet traditional physics-based and single-model deep learning approaches often struggle with the...</p><p>DOI: 10.1039/d6dd00345a</p>]]></description>
+</item>
 <item>
 <title>MatCollect, an automated materials curation and stability screening tool across multiple databases</title>
 <link>https://doi.org/10.1039/d6dd00735j</link>
@@ -40,18 +47,18 @@
 <description><![CDATA[<p><b>Authors:</b> Keshav Palanchu, Stijn DeBaerdemacker, Gobinda C. Saha</p><p>There is a growing interest in exploring high entropy alloys (HEAs) due to their superior mechanical and thermal properties. Although numerous routes exist for producing HEA particles, mechanical alloying (MA)...</p><p>DOI: 10.1039/d6dd00138f</p>]]></description>
 </item>
 <item>
-<title>JAREX: An Acquisition Function for Multi-Objective Algorithmic Process Characterization</title>
-<link>https://doi.org/10.1039/d6dd00618c</link>
-<guid isPermaLink="false">10.1039/d6dd00618c</guid>
-<pubDate>Mon, 21 Dec 2026 19:23:12 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Xinyang Li, Kevin Stone, Ajit Vikram</p><p>Pharmaceutical process characterization is central to Quality by Design because it defines how variations in process parameters affect the ability to meet product quality specifications, thereby supporting proven acceptable ranges...</p><p>DOI: 10.1039/d6dd00618c</p>]]></description>
-</item>
-<item>
 <title>Topological Laplacian-Enhanced Multimodal Learning for Opioid Agonist -Antagonist Prediction</title>
 <link>https://doi.org/10.1039/d6dd00589f</link>
 <guid isPermaLink="false">10.1039/d6dd00589f</guid>
 <pubDate>Mon, 21 Dec 2026 19:23:12 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Dong Chen, Guowei Wei</p><p>Opioid receptor modulators are central to analgesia, opioid-use-disorder treatment, and receptor-subtype pharmacology. However, predicting which small molecules act as agonists or antagonists at specific opioid receptors remains challenging because activity...</p><p>DOI: 10.1039/d6dd00589f</p>]]></description>
+</item>
+<item>
+<title>JAREX: An Acquisition Function for Multi-Objective Algorithmic Process Characterization</title>
+<link>https://doi.org/10.1039/d6dd00618c</link>
+<guid isPermaLink="false">10.1039/d6dd00618c</guid>
+<pubDate>Mon, 21 Dec 2026 19:23:12 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Xinyang Li, Kevin Stone, Ajit Vikram</p><p>Pharmaceutical process characterization is central to Quality by Design because it defines how variations in process parameters affect the ability to meet product quality specifications, thereby supporting proven acceptable ranges...</p><p>DOI: 10.1039/d6dd00618c</p>]]></description>
 </item>
 <item>
 <title>E(3)-VERDE: A 3D-Equivariant Neural Network for the Complete Ground- and Excited-State Redox Landscape of Organic Photocatalysts</title>
@@ -150,19 +157,5 @@
 <guid isPermaLink="false">10.1039/d6dd00858e</guid>
 <pubDate>Fri, 11 Dec 2026 16:02:58 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Qiaolin Gou, Qun Su, Hui Zhang, Mengzhe Dai, Yu Kang, Chang-Yu Hsieh, Huanxiang Liu, Jike Wang, Tingjun Hou</p><p>LiTEN-p K a transfers SPICE-pretrained physicochemical representations to molecular p K a prediction, jointly identifying ionization centers and predicting p K a without requiring externally supplied site information.</p><p>DOI: 10.1039/d6dd00858e</p>]]></description>
-</item>
-<item>
-<title>Gaussian Process Transfer Active Learning for Data-Efficient Gas Mixtures Adsorption Predictions in Metal Organic Frameworks (MOFs)</title>
-<link>https://doi.org/10.1039/d6dd00631k</link>
-<guid isPermaLink="false">10.1039/d6dd00631k</guid>
-<pubDate>Thu, 10 Dec 2026 19:03:16 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Ashiat Bakare, Etinosa Osaro, Krishnendu Mukherjee, Zhongyu Cheng, Alexander William Dowling, Yamil J Colon</p><p>Metal-organic frameworks (MOFs) are strong candidates for adsorption-based processes that are important for achieving global sustainable energy demands. The vast chemical and structural diversity of MOFs makes laboratory screening prohibitive,...</p><p>DOI: 10.1039/d6dd00631k</p>]]></description>
-</item>
-<item>
-<title>A multi-route high-throughput workflow for 2D materials discovery</title>
-<link>https://doi.org/10.1039/d6dd00388e</link>
-<guid isPermaLink="false">10.1039/d6dd00388e</guid>
-<pubDate>Thu, 10 Dec 2026 02:43:10 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Zihang Li, Tianhao Su, Jianxin Zhong, Shunbo Hu, Tong-Yi Zhang</p><p>Three exfoliation routes applied to a shared library of 143 259 bulk structures reveal complementary chemical sampling and yield 73 105 deduplicated initial two-dimensional candidates.</p><p>DOI: 10.1039/d6dd00388e</p>]]></description>
 </item>
 </channel></rss>
