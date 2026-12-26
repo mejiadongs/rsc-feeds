@@ -3,7 +3,7 @@
 <title>RSC - Physical Chemistry Chemical Physics</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/cp</link>
 <description>RSC - Physical Chemistry Chemical Physics (via Crossref)</description>
-<lastBuildDate>Fri, 25 Dec 2026 18:50:13 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 06:12:20 +0000</lastBuildDate>
 <item>
 <title>Unraveling ion pairing between an anionic peptide and micro-hydrated Ca 2+ /Cd 2+ : insights into selectivity of the Ca 2+ ion channel</title>
 <link>https://doi.org/10.1039/d6cp03288e</link>
@@ -187,18 +187,18 @@
 <description><![CDATA[<p><b>Authors:</b> Weipeng Xu, Xing Yu, Xiaohong Zheng, Xiaolong Zhu, Yan-Hong Zhou</p><p>We systematically investigate the spin-dependent transport properties of van der Waals multiferroic tunnel junctions composed of a bilayer Sc 2 CO 2 ferroelectric barrier and 1T-VSe 2 magnetic electrodes by...</p><p>DOI: 10.1039/d6cp03333d</p>]]></description>
 </item>
 <item>
-<title>Hydrogen Spillover on Carbon Nanotubes: Surface-Adsorbed vs. Buried Pt Particles and the Influence of Trace Pt Impurities on Long-Range Diffusion</title>
-<link>https://doi.org/10.1039/d6cp02980a</link>
-<guid isPermaLink="false">10.1039/d6cp02980a</guid>
-<pubDate>Tue, 22 Dec 2026 07:03:53 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Andres Frausto De Alba, Jaime Gustavo Rodríguez-Zavala, Ricardo Alberto Guirado Lopez</p><p>We present density functional theory calculations of hydrogen adsorption, dissociation, spillover, and diffusion in Pt-decorated single-walled carbon nanotubes (SWCNTs), with emphasis on the role of the local Pt–C interfacial structure...</p><p>DOI: 10.1039/d6cp02980a</p>]]></description>
-</item>
-<item>
 <title>A High-Temperature Molecular Dynamics-Based Docking Approach toward Efficient Optimization of Anti-Prion Compounds</title>
 <link>https://doi.org/10.1039/d6cp03938c</link>
 <guid isPermaLink="false">10.1039/d6cp03938c</guid>
 <pubDate>Tue, 22 Dec 2026 07:03:53 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Sakura Hyakuta, Takuya Nishinakagawa, Yuji O. Kamatari, Satoshi Mizuta, Daisuke Ishibashi, Takeshi Ishikawa</p><p>We introduced a high-temperature molecular dynamics (MD)-based docking approach for the efficient optimization of antiprion compounds targeting the cellular prion protein (PrP C ). In this method, multiple high-temperature MD...</p><p>DOI: 10.1039/d6cp03938c</p>]]></description>
+</item>
+<item>
+<title>Hydrogen Spillover on Carbon Nanotubes: Surface-Adsorbed vs. Buried Pt Particles and the Influence of Trace Pt Impurities on Long-Range Diffusion</title>
+<link>https://doi.org/10.1039/d6cp02980a</link>
+<guid isPermaLink="false">10.1039/d6cp02980a</guid>
+<pubDate>Tue, 22 Dec 2026 07:03:53 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Andres Frausto De Alba, Jaime Gustavo Rodríguez-Zavala, Ricardo Alberto Guirado Lopez</p><p>We present density functional theory calculations of hydrogen adsorption, dissociation, spillover, and diffusion in Pt-decorated single-walled carbon nanotubes (SWCNTs), with emphasis on the role of the local Pt–C interfacial structure...</p><p>DOI: 10.1039/d6cp02980a</p>]]></description>
 </item>
 <item>
 <title>Monohydration of sulfur and oxygen containing molecules of atmospheric relevance: A comparative study</title>
@@ -724,61 +724,5 @@
 <guid isPermaLink="false">10.1039/d6cp02927b</guid>
 <pubDate>Mon, 14 Dec 2026 09:03:21 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Feng Jiang, Lishan Liu, Hanyue Zhou, Xinrui Zhao, Peng Zhao, Chuanming Li, Jingquan Liu, Xiangxin Tian, Zeliang Gao</p><p>Thermal annealing precipitates Aurivillius Bi 2 WO 6 nanocrystals in borate glass, yielding a highly sensitive glass-ceramic X-ray detector with low detection limit.</p><p>DOI: 10.1039/d6cp02927b</p>]]></description>
-</item>
-<item>
-<title>C 3 B monolayer as a high-resolution platform for DNA nucleobase sensing: A comparative DFT-NEGF study with graphene, C 3 N, and C 6 BN</title>
-<link>https://doi.org/10.1039/d6cp04261a</link>
-<guid isPermaLink="false">10.1039/d6cp04261a</guid>
-<pubDate>Fri, 11 Dec 2026 22:43:12 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Sitansh Sharma, Vasudeo Babar, Abdul Rajjak Shaikh, Hosna Jabbari, Romina Oliva, Mohit Chawla, Luigi Cavallo</p><p>Developing high-sensitivity, two-dimensional biosensors for DNA sequencing remains a critical frontier in bio-nanoelectronics. Using density functional theory (DFT) coupled with non-equilibrium Green's function (NEGF) formalisms, we systematically investigate the sensing...</p><p>DOI: 10.1039/d6cp04261a</p>]]></description>
-</item>
-<item>
-<title>Symmetry and Topology in Wavepacket Dynamics near Conical Intersections</title>
-<link>https://doi.org/10.1039/d6cp02507b</link>
-<guid isPermaLink="false">10.1039/d6cp02507b</guid>
-<pubDate>Fri, 11 Dec 2026 17:23:08 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Christopher Daggett, Jonathan Rawlinson, Lukas Muechler</p><p>Whether topology directly shapes chemical dynamics remains an open question in theoretical chemistry. The issue arises because degeneracies of adiabatic electronic states can generate nontrivial topological structure, and such degeneracies...</p><p>DOI: 10.1039/d6cp02507b</p>]]></description>
-</item>
-<item>
-<title>The infrared spectra and aromaticity of the polycyclic aromatic hydrocarbon (PAH) helicene and circulene families: considerations of non-planar PAHs</title>
-<link>https://doi.org/10.1039/d6cp04306b</link>
-<guid isPermaLink="false">10.1039/d6cp04306b</guid>
-<pubDate>Fri, 11 Dec 2026 14:24:58 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Andrew J. Stoda, Nolan J. H. White, Vincent J. Esposito, Ryan C. Fortenberry</p><p>The smallest helicene and circulene PAHs exhibit IR emission spectra consistent with both that of planar PAHs as well as JWST IR emission spectra of the Orion Bar.</p><p>DOI: 10.1039/d6cp04306b</p>]]></description>
-</item>
-<item>
-<title>Suppressing under-barrier magnetic relaxation through second-sphere hydrogen-bond engineering in a Dy( iii ) single-molecule magnet</title>
-<link>https://doi.org/10.1039/d6cp03586h</link>
-<guid isPermaLink="false">10.1039/d6cp03586h</guid>
-<pubDate>Fri, 11 Dec 2026 10:42:42 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Ethan Lowe, Aditya Choudhary, Claire Wilson, Gopalan Rajaraman, Mark Murrie</p><p>A second-sphere design strategy improves single-molecule magnet performance by suppressing under-barrier relaxation rather than raising U eff .</p><p>DOI: 10.1039/d6cp03586h</p>]]></description>
-</item>
-<item>
-<title>Steric control of solid- and liquid-state ion organisation in pyridinium and 2,6-lutidinium bis(trifluoromethanesulfonyl)imide protic ionic liquids</title>
-<link>https://doi.org/10.1039/d6cp04028d</link>
-<guid isPermaLink="false">10.1039/d6cp04028d</guid>
-<pubDate>Fri, 11 Dec 2026 10:02:37 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Aloisia E. King, Adam H. Turner, Sanskrita Madhukailya, Kerri M. McKeever, Peter Nockemann, Terri-Louise Hughes, Daniel T. Bowron, Małgorzata Swadźba-Kwaśny, John D. Holbrey</p><p>Primary N–H⋯O interaction retained, but steric effects from methylsubstituents in lutidinium reorganise first shell ion-ion structure.</p><p>DOI: 10.1039/d6cp04028d</p>]]></description>
-</item>
-<item>
-<title>Conformational effects on oxygen 1s chemical shifts: accurate theory-experiment benchmarking of alcohols and phenol</title>
-<link>https://doi.org/10.1039/d6cp04476j</link>
-<guid isPermaLink="false">10.1039/d6cp04476j</guid>
-<pubDate>Fri, 11 Dec 2026 07:25:08 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Mahmoud Abu-samha, Peng Wang, Leif J. Sæthre, Knut J. Børve</p><p>Conformer-specific O1s chemical shifts in alcohols follow systematic patterns governed by local molecular geometry, allowing representative conformers to reproduce ensemble-averaged shifts with near-benchmark accuracy.</p><p>DOI: 10.1039/d6cp04476j</p>]]></description>
-</item>
-<item>
-<title>Chiral molecule crystallisation – structure and infrared spectroscopy of astrochemical propylene oxide</title>
-<link>https://doi.org/10.1039/d6cp03966a</link>
-<guid isPermaLink="false">10.1039/d6cp03966a</guid>
-<pubDate>Fri, 11 Dec 2026 07:03:23 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Afnan Alasmari, Courtney Ennis, Qinfen Gu, Keith F. White, Evan G. Robertson</p><p>The crystallisation of chiral astrochemical propylene oxide is examined by experimental PXRD and mid to far-IR spectroscopy of cryogenic ices in combination with periodic DFT calculations.</p><p>DOI: 10.1039/d6cp03966a</p>]]></description>
-</item>
-<item>
-<title>Reactivity and kinetic differences between crystalline and non-crystalline 3,4-DNP under shock loading</title>
-<link>https://doi.org/10.1039/d6cp03654f</link>
-<guid isPermaLink="false">10.1039/d6cp03654f</guid>
-<pubDate>Fri, 11 Dec 2026 02:42:56 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Teng Zhang, Jingwen Guan, Siyi Ma, Tuo Yang, Xiaojie Wang, Jianying Lu, Junying Wu, Danyang Liu, Lang Chen</p><p>More rings and stronger inter-ring cross-linking in a cluster make its steric-hindrance regions denser and more continuous, hindering oxidants from reaching in-ring sites and making ring opening and oxidative dissociation harder.</p><p>DOI: 10.1039/d6cp03654f</p>]]></description>
 </item>
 </channel></rss>
