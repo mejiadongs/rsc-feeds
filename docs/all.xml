@@ -3,7 +3,154 @@
 <title>RSC - All subscribed journals</title>
 <link>https://pubs.rsc.org</link>
 <description>RSC - All subscribed journals (via Crossref)</description>
-<lastBuildDate>Mon, 28 Dec 2026 06:58:23 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 22:41:47 +0000</lastBuildDate>
+<item>
+<title>[CP] Photodissociation dynamics of iodobenzene captured by ultrafast electron diffraction</title>
+<link>https://doi.org/10.1039/d6cp02754g</link>
+<guid isPermaLink="false">10.1039/d6cp02754g</guid>
+<pubDate>Mon, 28 Dec 2026 21:23:12 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Cuong Le, Yanwei Xiong, Jackson Lederer, Haoran Zhao, Sri Bhavya Muvva, Sajib Kumar Saha, Lauren Heald, Mehmood Saad, Madhu Trivikram Talluri, Loren Greenman, Daniel S. Slaughter, Martin Centurion</p><p>We investigate the photodissociation dynamics of iodobenzene induced by a 266 nm femtosecond laser pulse using kilo-electron-volt ultrafast electron diffraction (keV-UED) to retrieve the time-dependent structural changes. Analysis of time-resolved...</p><p>DOI: 10.1039/d6cp02754g</p>]]></description>
+</item>
+<item>
+<title>[DD] Lookahead Bayesian Optimisation for Molecular Growth in Self-Driving Laboratories</title>
+<link>https://doi.org/10.1039/d6dd01084a</link>
+<guid isPermaLink="false">10.1039/d6dd01084a</guid>
+<pubDate>Mon, 28 Dec 2026 17:03:15 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Connor Taylor</p><p>Self-driving laboratories can autonomously execute iterative design-make-test-analyse cycles, but molecular optimisation presents a distinctive challenge: selecting which compound to elaborate determines not only the next experiment, but also the chemical...</p><p>DOI: 10.1039/d6dd01084a</p>]]></description>
+</item>
+<item>
+<title>[SC] The curious case of COF-300: One framework, Seventeen years of structural reinterpretation</title>
+<link>https://doi.org/10.1039/d6sc07481b</link>
+<guid isPermaLink="false">10.1039/d6sc07481b</guid>
+<pubDate>Mon, 28 Dec 2026 15:23:08 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Tsukasa Irie, Saikat Das, Yuichi Negishi</p><p>Few frameworks have changed the meaning of their own structural description as profoundly as COF-300. Over seventeen years, this archetypal three-dimensional covalent organic framework has evolved from a powder-derived interpenetrated...</p><p>DOI: 10.1039/d6sc07481b</p>]]></description>
+</item>
+<item>
+<title>[NR] Atomically-connected Interface-engineered SnS2/textured-Si Heterojunction for Robust Self-powered Photodetection Via Synergistic Optical and Photocarrier Management</title>
+<link>https://doi.org/10.1039/d6nr03292c</link>
+<guid isPermaLink="false">10.1039/d6nr03292c</guid>
+<pubDate>Mon, 28 Dec 2026 15:23:07 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Sagar Pradhan, Subhamay Pramanik, SURANJAN GIRI Giri, Deepak Kumar Sahu, Puspendu Guha, Francis Leonard Deepak, Sumita Santra, Dipak Kumar Goswami, Samit K. Ray, Arnab Ghosh</p><p>The performance of Si-based photonic/optoelectronic devices is fundamentally limited by high optical reflectance, weak light–matter interaction, and the presence of a defect-rich native SiOx layer on Si, preventing the realization...</p><p>DOI: 10.1039/d6nr03292c</p>]]></description>
+</item>
+<item>
+<title>[DD] Vision-Language Models (VLMs) as Closed-Loop Sensors: A Low-Cost Automated Liquid Handler for Self-Driving Laboratories</title>
+<link>https://doi.org/10.1039/d6dd00296j</link>
+<guid isPermaLink="false">10.1039/d6dd00296j</guid>
+<pubDate>Mon, 28 Dec 2026 12:04:13 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Sayan Doloi, Amrita Joshi, Maloy Das, Zen Han Cho, Matthew Osvaldo, RAIHAN KENJI RIZQILLAH, Xingchi Xiao, Sarmad Feroze, Leonard Wei Tat Ng</p><p>Self-driving laboratories (SDLs) depend on precise automated liquid handling for high-throughput experimentation and closed-loop optimization. However, low-cost liquid handling platforms often lack reliable feedback mechanisms for autonomous verification and correction...</p><p>DOI: 10.1039/d6dd00296j</p>]]></description>
+</item>
+<item>
+<title>[DD] Bayesian Optimized Electrosynthesis of Azobenzenes in a Self-Optimizing Flow Set-up: from DoE-guidance to Gram-Scale Preparation</title>
+<link>https://doi.org/10.1039/d6dd00384b</link>
+<guid isPermaLink="false">10.1039/d6dd00384b</guid>
+<pubDate>Mon, 28 Dec 2026 12:03:54 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Alexander H. J. Lohmann, Taline Kerackian, Andreas Burger, Jens Pickenbrock, Darryl Nater, Shi Xuan Leong, Alán Aspuru-Guzik, Siegfried R. Waldvogel</p><p>The development of a self-optimizing platform for electrosynthesis in a closed-loop set-up is established, which operates on a specifically developed open-source software. With this system, the electro-reduction of nitrobenzenes to...</p><p>DOI: 10.1039/d6dd00384b</p>]]></description>
+</item>
+<item>
+<title>[NR] Surface-Functionalized Nanopockets with Immobilized Active Sites: An Electrochemical Buffering Approach for Efficient Oxygen Reduction in PEMFCs</title>
+<link>https://doi.org/10.1039/d6nr03761e</link>
+<guid isPermaLink="false">10.1039/d6nr03761e</guid>
+<pubDate>Mon, 28 Dec 2026 11:43:11 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Sidharth Barik, Mayank U Singh, Amisa Bhoi, Sreekumar Kurungot</p><p>Proton exchange membrane fuel cells (PEMFCs) face challenges toward commercialization due to the high cost of Pt/C catalysts, active-site degradation caused by ionomer poisoning, and reduced performance under oxygen-lean conditions....</p><p>DOI: 10.1039/d6nr03761e</p>]]></description>
+</item>
+<item>
+<title>[SC] Are metal-organic frameworks (MOFs) environmentally biodegradable?</title>
+<link>https://doi.org/10.1039/d6sc06812j</link>
+<guid isPermaLink="false">10.1039/d6sc06812j</guid>
+<pubDate>Mon, 28 Dec 2026 11:23:09 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Mary Cano-Sarabia, Sonia García-Jimeno, SAHEL FAJAL, Carlos Gomes De Souza, Gerard Pena, Inhar Imaz, Daniel Maspoch</p><p>Metal-organic frameworks (MOFs) are porous materials that are increasingly being employed in industrial and commercial areas such as catalysis, storage, separation and biomedicine. However, little is known about their environmental...</p><p>DOI: 10.1039/d6sc06812j</p>]]></description>
+</item>
+<item>
+<title>[SC] Alleviating Adsorption-induced Transport Limitations in Ni-MOF-74 for Ultra-High-Purity Cyclohexane Purification</title>
+<link>https://doi.org/10.1039/d6sc07203h</link>
+<guid isPermaLink="false">10.1039/d6sc07203h</guid>
+<pubDate>Mon, 28 Dec 2026 11:03:15 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Cheng-Yu Rong, Yi-Han Wang, Ming Xu, Zhi-Yuan Gu</p><p>Ultra-high-purity cyclohexane (Cy) is critical for high-end manufacturing, yet its production via adsorptive separation from benzene (Bz)/Cy mixtures remains challenging. Here, we report a mixed-ligand defect engineering strategy to alleviate...</p><p>DOI: 10.1039/d6sc07203h</p>]]></description>
+</item>
+<item>
+<title>[NR] Analysis of the differences and effects of metal-organic frameworks constructed with iron and copper metal nodes in terms of peroxidase-like activity and electrochemical detection of dopamine</title>
+<link>https://doi.org/10.1039/d6nr04318f</link>
+<guid isPermaLink="false">10.1039/d6nr04318f</guid>
+<pubDate>Mon, 28 Dec 2026 10:23:10 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Yuewu Zhao, Yani Chen, Heyang Li, Jine Wang, Zhen Li</p><p>Two kinds of metal-organic frameworks (MOF) material, Fe-TPA and Cu-TPA, were constructed by using Fe ions and Cu ions as metal nodes and coordinating with organic ligands respectively. The highly...</p><p>DOI: 10.1039/d6nr04318f</p>]]></description>
+</item>
+<item>
+<title>[CC] Cu/Fe-Mediated Three-Component Unsymmetrical 2,5-Bisulfenylation of Pyrroles</title>
+<link>https://doi.org/10.1039/d6cc07367k</link>
+<guid isPermaLink="false">10.1039/d6cc07367k</guid>
+<pubDate>Mon, 28 Dec 2026 09:25:48 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Xiaohe Lu, Fanghui Huang, Quan Lu, Yichen Li, Xiaoxiang Zhang, Zhuan Zhang, Taoyuan Liang</p><p>A Cu/Fe-mediated sequential three-component protocol for the unsymmetrical 2,5-bisulfenylation of pyrroles is disclosed. Readily available N-alkylpyrroles, ethyl arylsulfinates, and thiols undergo site-selective incorporation of two distinct sulfur substituents, providing 36...</p><p>DOI: 10.1039/d6cc07367k</p>]]></description>
+</item>
+<item>
+<title>[CC] Continuous Tuning of the Polarization Angle of Linearly Polarized Light by Stretching an Achiral Polyurethane Film</title>
+<link>https://doi.org/10.1039/d6cc06497c</link>
+<guid isPermaLink="false">10.1039/d6cc06497c</guid>
+<pubDate>Mon, 28 Dec 2026 08:44:06 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Kai Yang, Lixia Li, Wenjing Zheng, Lijing Han, Ruoyu Zhang</p><p>Mechanical stretching of chemically achiral polyurethane films produces strain-dependent chiroptical responses and tunable polarization-dependent transmission. Molecular modeling identifies candidate irregular helical conformations of the hard segments, providing a possible structural...</p><p>DOI: 10.1039/d6cc06497c</p>]]></description>
+</item>
+<item>
+<title>[CC] Photoinduced Catalyst-, Base- and Oxidant-Free Hydroalkylation of Azobenzenes with Alkyltrifluoroborates</title>
+<link>https://doi.org/10.1039/d6cc07098a</link>
+<guid isPermaLink="false">10.1039/d6cc07098a</guid>
+<pubDate>Mon, 28 Dec 2026 08:43:02 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Anping Luo, Wenjie Liu, Tianli Zou, Mei Hu, Yunfei Chen, Jun Wei, Xinyu Lu, Ji Lu, Xia Zhou, Bowen Lei</p><p>A catalyst-, base- and oxidant-free hydroalkylation of azobenzenes has been achieved via photoinduced direct electron transfer. Mechanistic studies reveal that photoexcited azobenzene can directly oxidize alkyltrifluoroborates. Upon light irradiation, 1°,...</p><p>DOI: 10.1039/d6cc07098a</p>]]></description>
+</item>
+<item>
+<title>[CP] Coupled chemical equilibria and electron transfer in aqueous zinc-iodine batteries: a physical chemistry perspective</title>
+<link>https://doi.org/10.1039/d6cp04195g</link>
+<guid isPermaLink="false">10.1039/d6cp04195g</guid>
+<pubDate>Mon, 28 Dec 2026 08:23:20 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Yang Wang, Yake Zhang, Tianhao Yu, Huayang Zhou, Shaojie Zhang, Zhukun Zhou</p><p>Aqueous zinc-iodine batteries are usually described by the nominal I2/I -couple, yet the charge they store and return is set by a network of chemical steps around each electron transfer:...</p><p>DOI: 10.1039/d6cp04195g</p>]]></description>
+</item>
+<item>
+<title>[CC] Stereochemistry-directed gelation of perfluorohexanone for shape-adaptive fire suppression</title>
+<link>https://doi.org/10.1039/d6cc07096e</link>
+<guid isPermaLink="false">10.1039/d6cc07096e</guid>
+<pubDate>Mon, 28 Dec 2026 08:03:15 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Pu Liu, Honghan Ji, Pengyi Jiao, Tifeng Jiao, Pengfei Duan</p><p>Fluorinated dual-chain-modified lysine-based gelators were synthesized to gel the volatile fire-extinguishing agent perfluorohexanone at room temperature. Notably, the enantiopure gelator exhibited a broader gelation window than the racemic counterpart, and...</p><p>DOI: 10.1039/d6cc07096e</p>]]></description>
+</item>
+<item>
+<title>[NR] Hydrogen-Bonded Organic Frameworks for Solar-Driven Energy Conversion and Environmental Sustainability</title>
+<link>https://doi.org/10.1039/d6nr04240f</link>
+<guid isPermaLink="false">10.1039/d6nr04240f</guid>
+<pubDate>Mon, 28 Dec 2026 08:03:03 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Akash Balakrishnan, Meenu Mariam Jacob, Emmanuel Sebastian Kunnel, Natarajan Rajamohan, Suverna Trivedi, Bo Weng</p><p>Hydrogen-bonded organic frameworks (HOFs) have recently emerged as a promising class of crystalline porous materials for photocatalytic applications owing to their permanent porosity, structural flexibility, high crystallinity, solution processability, and...</p><p>DOI: 10.1039/d6nr04240f</p>]]></description>
+</item>
+<item>
+<title>[EE] Coupling Zn2+ Coordination and Halogen-Bond-Assisted Polyiodide Recognition for Ah-Scale Aqueous Zinc-Iodine Batteries</title>
+<link>https://doi.org/10.1039/d6ee07775g</link>
+<guid isPermaLink="false">10.1039/d6ee07775g</guid>
+<pubDate>Mon, 28 Dec 2026 07:45:19 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Xin Liu, Haoji Wen, Zhangqiuyuan Peng, Yongxin Sun, Xue-Lin Yang, Jiaqian Qin, Jin Cao</p><p>Durable aqueous zinc-iodine batteries must simultaneously suppress polyiodide migration at the cathode and stabilize Zn deposition at the anode, despite the distinct chemistries governing these processes. Polyiodides must remain accessible,...</p><p>DOI: 10.1039/d6ee07775g</p>]]></description>
+</item>
+<item>
+<title>[CC] Interfacial Synergy Engineering of Interphase Protection and Interphase Formation for Long-Cycling Stable Sodium Metal Batteries</title>
+<link>https://doi.org/10.1039/d6cc07505c</link>
+<guid isPermaLink="false">10.1039/d6cc07505c</guid>
+<pubDate>Mon, 28 Dec 2026 07:43:42 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Yuan Qin, Wei Li, Boyang Huang, Jiyuan Xue, Xing Chen, Yiyong Zhang, Xue Li, Jing Zeng, Peng Zhang, Jinbao Zhao</p><p>An interfacial synergy engineering strategy is proposed to resolve severe interfacial instability in SMBs. TSPFED enables both electrolyte purification and robust interphase construction. Owing to this dual protection mechanism, Na||NFPP...</p><p>DOI: 10.1039/d6cc07505c</p>]]></description>
+</item>
+<item>
+<title>[EE] Harvesting water and electricity from the sky: radiative cooling as a self-replenishing water source for droplet triboelectric nanogenerators</title>
+<link>https://doi.org/10.1039/d6ee07195c</link>
+<guid isPermaLink="false">10.1039/d6ee07195c</guid>
+<pubDate>Mon, 28 Dec 2026 07:43:09 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Ying Ge, Peng Cui, Jingjing Zhang, Ke Yang, Zanying Huang, Yi Chen, Keqing Zhou, Zuliang Du, Gang Cheng, Jung Kyu Kim</p><p>Droplet-based triboelectric nanogenerators (D-TENGs) convert the kinetic energy of falling water into electricity. However, they rely on a single intermittent water source, rainfall, which confines them to brief operating windows....</p><p>DOI: 10.1039/d6ee07195c</p>]]></description>
+</item>
+<item>
+<title>[NR] Label-free interferometric scattering microscopy: recent advances</title>
+<link>https://doi.org/10.1039/d6nr03682a</link>
+<guid isPermaLink="false">10.1039/d6nr03682a</guid>
+<pubDate>Mon, 28 Dec 2026 07:23:01 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Se-Hwan Lee, Jin-Sung Park, Il-Buem Lee, Seok-Cheol Hong, Minhaeng Cho</p><p>Recent advances in label-free interferometric microscopy have enabled quantitative visualization of nanoscale objects with unprecedented spatial and temporal resolution. Initially developed for detecting and analyzing isolated nanoparticles (NPs) in well-controlled,...</p><p>DOI: 10.1039/d6nr03682a</p>]]></description>
+</item>
+<item>
+<title>[CC] Visible-light-mediated multicomponent thioesterification of cyclopropenes via tandem ring opening of cyclopropyl radicals</title>
+<link>https://doi.org/10.1039/d6cc06953c</link>
+<guid isPermaLink="false">10.1039/d6cc06953c</guid>
+<pubDate>Mon, 28 Dec 2026 07:22:56 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Sourabh Biswas, Sumit Garai, Vinjamuri Srinivasu, Palasetty Chandu, Manasi Mallick, Sureshkumar Devarajulu</p><p>A mild and efficient visible-light photocatalyzed vinylation protocol for the thioesterification of cyclopropenes via in situ generated carbonylthiyl radical is described herein. This multi-component strategy proceeds through a tandem sequential...</p><p>DOI: 10.1039/d6cc06953c</p>]]></description>
+</item>
 <item>
 <title>[CC] Azide-mediated Regioselective Domino Cyclisation of Enetriynes to Alkyne-Tethered [1,2,3]Triazolo[1,5-a]pyridines</title>
 <link>https://doi.org/10.1039/d6cc06795f</link>
@@ -768,6 +915,13 @@
 <description><![CDATA[<p><b>Authors:</b> David Haselberger, Maria Ott, Hauke Lilie, Dariush Hinderberger, Kay Saalwaechter</p><p>Bovine serum albumin (BSA) is a frequently used model protein commercially available from various suppliers. Due to differences in bound fatty-acid (FA) content, physicochemical properties may vary between aqueous BSA...</p><p>DOI: 10.1039/d6cp02781d</p>]]></description>
 </item>
 <item>
+<title>[TC] Nd 3+ -Sensitized Multilayer Upconversion Nanoparticles for Excitation-dependent Optical and Thermal Information Coding</title>
+<link>https://doi.org/10.1039/d6tc03300h</link>
+<guid isPermaLink="false">10.1039/d6tc03300h</guid>
+<pubDate>Tue, 22 Dec 2026 13:23:02 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Shengbin Cheng, Dong Cheng, Xin Su, Yunxin Liu</p><p>Upconversion nanoparticles (UCNPs) convert near-infrared excitation into shorter-wavelength emission, enabling wavelength-selective optical readout. Combining luminescence with a thermal response adds an independent readout dimension, but both outputs require composition and...</p><p>DOI: 10.1039/d6tc03300h</p>]]></description>
+</item>
+<item>
 <title>[CP] REACTION KINETICS OF THE METHYLIDYNE RADICAL (CH, X 2 Π) WITH ACRYLONITRILE (CH2CHCN, X 1 A′) UNDER SINGLE COLLISION CONDITIONS</title>
 <link>https://doi.org/10.1039/d6cp04337b</link>
 <guid isPermaLink="false">10.1039/d6cp04337b</guid>
@@ -936,6 +1090,13 @@
 <description><![CDATA[<p><b>Authors:</b> Ziwei Lu, Yaping Zhang, Zhentian Xu, Xiaohan Zhang, Xiangfei Liang</p><p>Although nitrogen-containing carbon dots are promising corrosion inhibitors, the effects of nitrogen precursor identity on their surface chemistry and interfacial protection remain unclear.</p><p>DOI: 10.1039/d6tc03244c</p>]]></description>
 </item>
 <item>
+<title>[TC] A Van der Waals 2D MOF grafted on a flexible Kapton® substrate</title>
+<link>https://doi.org/10.1039/d6tc03086f</link>
+<guid isPermaLink="false">10.1039/d6tc03086f</guid>
+<pubDate>Tue, 22 Dec 2026 09:42:46 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Enric Bertran, E. Carolina Sañudo, Eva Tormos Feliu, Stefanos Chaitoglou</p><p>In this work we report the surface deposition of a lanthanoid based 2D material on a functionalized, flexible Kapton® substrate. The Kapton® is chosen for its excellent mechanical and thermal...</p><p>DOI: 10.1039/d6tc03086f</p>]]></description>
+</item>
+<item>
 <title>[CP] Composite divide-and-conquer method combining density-matrix- and energy-based approaches for static electron correlation</title>
 <link>https://doi.org/10.1039/d6cp03314h</link>
 <guid isPermaLink="false">10.1039/d6cp03314h</guid>
@@ -1027,18 +1188,18 @@
 <description><![CDATA[<p><b>Authors:</b> Lucas Albouy, Majdi Hochlaf, Piotr Szymon Żuchowski, Muneerah M. Al mogren, Emilie-Laure Zins</p><p>Sulfur-and oxygen-containing molecules play a key role in the atmosphere. Monohydration can influence their spectroscopy and reactivity. In this work, we investigate the monohydration of H₂S, OCS, CS₂, H₂CS, dimethyl...</p><p>DOI: 10.1039/d6cp02647h</p>]]></description>
 </item>
 <item>
-<title>[TA] Understanding the effects of moisture-exposed precursors on the electrochemical performance of argyrodite Li 6 PS 5 Cl solid electrolytes for all-solid-state lithium batteries</title>
-<link>https://doi.org/10.1039/d6ta08910k</link>
-<guid isPermaLink="false">10.1039/d6ta08910k</guid>
-<pubDate>Tue, 22 Dec 2026 07:03:46 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Bitna Kim, Hunmin Oh, Byeong-Min Ahn, Jun-Hyeok Hong, Hyewon Jo, Woo-Jin Kang, Su Hwan Kim, Soyoung Kim, Jong Seong Bae, Je In Lee, Jun-Ho Park</p><p>Argyrodite-type Li6PS5Cl (LPSCl) is a promising sulfide solid electrolyte for all-solid-state lithium batteries; however, scalable manufacturing is constrained by its moisture sensitivity. Although LPSCl hydrolysis is well documented, the extent...</p><p>DOI: 10.1039/d6ta08910k</p>]]></description>
-</item>
-<item>
 <title>[TA] Nature-Derived Materials-Based Nanofluidic Membranes in Advancing Sustainable Blue Energy Technologies: State-of-the-Art, Computational Insights, and Opportunities.</title>
 <link>https://doi.org/10.1039/d6ta07420k</link>
 <guid isPermaLink="false">10.1039/d6ta07420k</guid>
 <pubDate>Tue, 22 Dec 2026 07:03:46 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Suchhanda Swain, Subhashree Mohapatra, Dinesh  Kumar Pala, Aswathy N R, Bikash Kumar Jena</p><p>The relentless pace of urban modernisation and the shifting global energy landscape pose an alarming threat to efforts to develop alternative, clean, and sustainable energy sources. Among various ambient resources,...</p><p>DOI: 10.1039/d6ta07420k</p>]]></description>
+</item>
+<item>
+<title>[TA] Understanding the effects of moisture-exposed precursors on the electrochemical performance of argyrodite Li 6 PS 5 Cl solid electrolytes for all-solid-state lithium batteries</title>
+<link>https://doi.org/10.1039/d6ta08910k</link>
+<guid isPermaLink="false">10.1039/d6ta08910k</guid>
+<pubDate>Tue, 22 Dec 2026 07:03:46 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Bitna Kim, Hunmin Oh, Byeong-Min Ahn, Jun-Hyeok Hong, Hyewon Jo, Woo-Jin Kang, Su Hwan Kim, Soyoung Kim, Jong Seong Bae, Je In Lee, Jun-Ho Park</p><p>Argyrodite-type Li6PS5Cl (LPSCl) is a promising sulfide solid electrolyte for all-solid-state lithium batteries; however, scalable manufacturing is constrained by its moisture sensitivity. Although LPSCl hydrolysis is well documented, the extent...</p><p>DOI: 10.1039/d6ta08910k</p>]]></description>
 </item>
 <item>
 <title>[CP] Sustained Immobilization of PFASs and Thermal Degradation Products by ZrO2@Al2O3 Composites</title>
@@ -1272,18 +1433,18 @@
 <description><![CDATA[<p><b>Authors:</b> Karolina Kowalska, Eugeniusz Zych</p><p>Hydrothermally synthesized oxygen-free LiLuF4:Pr3+ powder was subjected to advanced temperature-dependent luminescence spectroscopy over an unprecedented 5 -1100 K range. Under 444.1 nm excitation ( 3H4→ 3P2), the emission profile is...</p><p>DOI: 10.1039/d6tc03113g</p>]]></description>
 </item>
 <item>
-<title>[DD] JAREX: An Acquisition Function for Multi-Objective Algorithmic Process Characterization</title>
-<link>https://doi.org/10.1039/d6dd00618c</link>
-<guid isPermaLink="false">10.1039/d6dd00618c</guid>
-<pubDate>Mon, 21 Dec 2026 19:23:12 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Xinyang Li, Kevin Stone, Ajit Vikram</p><p>Pharmaceutical process characterization is central to Quality by Design because it defines how variations in process parameters affect the ability to meet product quality specifications, thereby supporting proven acceptable ranges...</p><p>DOI: 10.1039/d6dd00618c</p>]]></description>
-</item>
-<item>
 <title>[DD] Topological Laplacian-Enhanced Multimodal Learning for Opioid Agonist -Antagonist Prediction</title>
 <link>https://doi.org/10.1039/d6dd00589f</link>
 <guid isPermaLink="false">10.1039/d6dd00589f</guid>
 <pubDate>Mon, 21 Dec 2026 19:23:12 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Dong Chen, Guowei Wei</p><p>Opioid receptor modulators are central to analgesia, opioid-use-disorder treatment, and receptor-subtype pharmacology. However, predicting which small molecules act as agonists or antagonists at specific opioid receptors remains challenging because activity...</p><p>DOI: 10.1039/d6dd00589f</p>]]></description>
+</item>
+<item>
+<title>[DD] JAREX: An Acquisition Function for Multi-Objective Algorithmic Process Characterization</title>
+<link>https://doi.org/10.1039/d6dd00618c</link>
+<guid isPermaLink="false">10.1039/d6dd00618c</guid>
+<pubDate>Mon, 21 Dec 2026 19:23:12 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Xinyang Li, Kevin Stone, Ajit Vikram</p><p>Pharmaceutical process characterization is central to Quality by Design because it defines how variations in process parameters affect the ability to meet product quality specifications, thereby supporting proven acceptable ranges...</p><p>DOI: 10.1039/d6dd00618c</p>]]></description>
 </item>
 <item>
 <title>[CP] Electric field induced charge transfer dynamics in a model PT/TAP molecular interface system for efficient UV-visible-NIR solar energy harvesting: a DFT study</title>
@@ -1676,6 +1837,13 @@
 <guid isPermaLink="false">10.1039/d6tc03523j</guid>
 <pubDate>Mon, 21 Dec 2026 07:03:28 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Chenyu Li, Xiaoyan Fan, Qing Chang, Qiang Liu, Maorong Wang, Xia Wang, Qiang Cao</p><p>Selective domain inversion is a key technique for fabricating periodically poled lithium niobate (PPLN), an important structure for efficient nonlinear frequency conversion with broad applications in optical communications and quantum...</p><p>DOI: 10.1039/d6tc03523j</p>]]></description>
+</item>
+<item>
+<title>[TC] Interfacial Engineering of AlCoSe@rGO Core-Shell Nanocubes with MXene Quantum Dots for Solid-State Asymmetric Supercapacitors</title>
+<link>https://doi.org/10.1039/d6tc03029g</link>
+<guid isPermaLink="false">10.1039/d6tc03029g</guid>
+<pubDate>Sun, 20 Dec 2026 03:43:10 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Jin Young Kim, Jun Ho Choi, Emad S. Goda, Jeong Wan Park, Woongsik Jang, Dong Hwan Wang</p><p>Transition-metal chalcogenides with high theoretical capacity are promising candidates for advanced energy storage, yet structural instability during cycling limits their practical durability. Herein, we propose a Prussian blue analog (PBA)-derived...</p><p>DOI: 10.1039/d6tc03029g</p>]]></description>
 </item>
 <item>
 <title>[CP] First-Principles Study of Carbon-Hydrogen Interactions in YMgCo 4</title>
@@ -2355,6 +2523,13 @@
 <guid isPermaLink="false">10.1039/d6ta08779e</guid>
 <pubDate>Thu, 17 Dec 2026 10:02:47 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Izabela Kurowska, Kaan Yorganci, Nora Aranburu, Itxaso Calafel, Amaia Agirre, Leire Unanue, Itziar Otaegi, Nerea Casado, Ibon Odriozola, David Mecerreyes</p><p>Sequential curing separates reworkability and permanent high-strength bonding into successive states of the same simple epoxy formulation.</p><p>DOI: 10.1039/d6ta08779e</p>]]></description>
+</item>
+<item>
+<title>[TC] Progress in the preparation, performance regulation and applications of chiral gels</title>
+<link>https://doi.org/10.1039/d6tc03460h</link>
+<guid isPermaLink="false">10.1039/d6tc03460h</guid>
+<pubDate>Thu, 17 Dec 2026 09:58:37 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Longfei Chen, Xinhao Ren, Yougang Xiong, Piotr Michorczyk, Katarzyna Matras-Postołek, Jitong Li, Mingzhu Su, Wenhao Zuo, Jiaju Wu, Jiajia Kang, Guangmin Li, Gaoling Yang</p><p>This review classifies chiral supramolecular gels by the origin of chirality and examines how preparation and assembly govern their chiroptical properties. It highlights their applications in biomedicine and optoelectronics.</p><p>DOI: 10.1039/d6tc03460h</p>]]></description>
 </item>
 <item>
 <title>[TA] Elucidating the role of a boron-based surface protective layer in enhancing the capacity retention of Mn-based disordered rocksalt cathodes</title>
@@ -3692,6 +3867,13 @@
 <guid isPermaLink="false">10.1039/d6cs01339b</guid>
 <pubDate>Mon, 14 Dec 2026 14:04:12 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Weiwei Gao, Liangfang Zhang</p><p>Cellular nanoparticles integrate cell-derived membranes with engineered cores to create functional nano–bio interfaces. This review links membrane selection, core design, and coating strategies to biological performance and biomedical applications.</p><p>DOI: 10.1039/d6cs01339b</p>]]></description>
+</item>
+<item>
+<title>[TC] Extending the operational lifetime of quantum-dot light-emitting diodes through waveform-controlled electrical reconditioning</title>
+<link>https://doi.org/10.1039/d6tc03561b</link>
+<guid isPermaLink="false">10.1039/d6tc03561b</guid>
+<pubDate>Mon, 14 Dec 2026 14:02:57 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Yongshen Yu, Haolin Luo, Jieyu Bai, Zhongwei Xu, Fushan Li</p><p>In aged red quantum-dot LEDs, 10 min of pulsing between −1 and 0 V at 100 Hz extends mean LT 95 by 29.2% relative to time-matched open-circuit rest. At 50 Hz, the gain is about 5% for the same total time under reverse bias.</p><p>DOI: 10.1039/d6tc03561b</p>]]></description>
 </item>
 <item>
 <title>[TA] Synergistic Reconstruction of the Electric Double Layer and Solid Electrolyte Interphase for Durable Aqueous Zinc-Ion Batteries</title>
