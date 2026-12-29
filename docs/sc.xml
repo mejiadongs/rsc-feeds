@@ -3,7 +3,14 @@
 <title>RSC - Chemical Science</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/sc</link>
 <description>RSC - Chemical Science (via Crossref)</description>
-<lastBuildDate>Mon, 28 Dec 2026 22:41:31 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:24:21 +0000</lastBuildDate>
+<item>
+<title>Complementary Molecular Representations for Charge-Diverse Quantum-Property Prediction and Physically Informed Molecular Design</title>
+<link>https://doi.org/10.1039/d6sc08366h</link>
+<guid isPermaLink="false">10.1039/d6sc08366h</guid>
+<pubDate>Tue, 29 Dec 2026 03:03:33 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Jie Zhu, Hao Li, Xiayun Huang, Zhihong Nie</p><p>Quantum machine learning offers an efficient route to electronic-structure prediction. Yet molecular discovery requires reliable and physically interpretable models that extend beyond predominantly neutral benchmarks to charge-bearing molecules relevant to...</p><p>DOI: 10.1039/d6sc08366h</p>]]></description>
+</item>
 <item>
 <title>The curious case of COF-300: One framework, Seventeen years of structural reinterpretation</title>
 <link>https://doi.org/10.1039/d6sc07481b</link>
@@ -318,61 +325,5 @@
 <guid isPermaLink="false">10.1039/d6sc07820f</guid>
 <pubDate>Tue, 15 Dec 2026 01:23:07 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Xuan Lin, Jin Hu, Chunwen Pan, Xuefeng Wang</p><p>Quadruple bonding between carbon and transition metals remains experimentally elusive. Here we report the evidence that carbon is able to form quadruple bonding interactions with cobalt and iron in the...</p><p>DOI: 10.1039/d6sc07820f</p>]]></description>
-</item>
-<item>
-<title>Mode of action of chiral luminescent probes for α 1 -AGP: from protein determination in diluted serum to drug inhibition assays</title>
-<link>https://doi.org/10.1039/d6sc07452a</link>
-<guid isPermaLink="false">10.1039/d6sc07452a</guid>
-<pubDate>Mon, 14 Dec 2026 21:03:02 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Huishan Li, Sally Lok-Wan Ng, Wei Han, Artemijs Krimovs, Robert Pal, David Parker</p><p>The enantiomeric europium( iii ) complexes, SS -[EuL 1 ] + and RR -[EuL 1 ] + serve as selective chiroptical probes for α-1-acid glycoprotein (α 1 -AGP-1) in the presence of human serum albumin.</p><p>DOI: 10.1039/d6sc07452a</p>]]></description>
-</item>
-<item>
-<title>Electrostatic tuning of benzoyllysine influences binding to reader AF9 YEATS domain and erasure by deacylase enzymes Hst2/Sirt2</title>
-<link>https://doi.org/10.1039/d6sc06314d</link>
-<guid isPermaLink="false">10.1039/d6sc06314d</guid>
-<pubDate>Mon, 14 Dec 2026 16:03:23 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jake R. Wilkinson, Christopher R. Travis, Joseph W. Treacy, Uttam Ghosh, K. N. Houk, Marcey L. Waters</p><p>A thioamide isostere of benzoyllysine containing a para -nitro group provides enhanced binding affinity and resistance to removal by Hst2/Sirt2 while offering selectivity over erasers Sirt1/3 and reader AF9 YEATS.</p><p>DOI: 10.1039/d6sc06314d</p>]]></description>
-</item>
-<item>
-<title>Multichannel charge-transfer MOF featuring deep-blue emission and zero thermal quenching at 150 °C</title>
-<link>https://doi.org/10.1039/d6sc06838c</link>
-<guid isPermaLink="false">10.1039/d6sc06838c</guid>
-<pubDate>Mon, 14 Dec 2026 13:28:54 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Xiao-Gang Yang, Hui-Lin Wang, Min Li, Hua-Rui Wang, Xue-Li Zhu, Shuang Wang, Jia-Chen Liu, Guo-Ping Yang, Lu-Fang Ma</p><p>A mixture of LLCT and MLCT enables the deep-blue fluorescence of a tetranuclear zinc( ii ) MOF. The long-lived phosphorescence stems from ICT providing buffering, insulating the fluorescence from thermal interference.</p><p>DOI: 10.1039/d6sc06838c</p>]]></description>
-</item>
-<item>
-<title>Engineering a membrane-cytosol dual-dimensional DNA sensing platform for accurate molecular subtyping of breast cancer cells</title>
-<link>https://doi.org/10.1039/d6sc06782d</link>
-<guid isPermaLink="false">10.1039/d6sc06782d</guid>
-<pubDate>Mon, 14 Dec 2026 12:10:29 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Li Wang, Xiaoman Zhao, Qiaomei Wei, Xixi Chen, Tingting Chen, Xia Chu</p><p>A membrane-cytosol dual-dimensional DNA sensing platform for accurate molecular subtyping of breast cancer.</p><p>DOI: 10.1039/d6sc06782d</p>]]></description>
-</item>
-<item>
-<title>Unlocking the fast excited-state charge dynamics in naphthalimide-based covalent organic frameworks via a lock-and-key strategy for efficient H 2 O 2 photosynthesis</title>
-<link>https://doi.org/10.1039/d6sc07359j</link>
-<guid isPermaLink="false">10.1039/d6sc07359j</guid>
-<pubDate>Mon, 14 Dec 2026 12:03:56 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Qiang Ma, Ke Zuo, Guang-en Fu, Wenkai Zhao, Junyi Han, Jianing Wang, Boxiang Zhuang, Jiahao Guo, Mengyao Chen, Yalu Duan, Mengwei Chen, Pengfei Guan, Tao Zhang</p><p>Precise orbital engineering of a naphthalimide-based COF using the “lock-and-key” strategy facilitated efficient charge separation, thereby achieving an exceptional H 2 O 2 production rate of 49.8 mmol g −1 h −1 .</p><p>DOI: 10.1039/d6sc07359j</p>]]></description>
-</item>
-<item>
-<title>Molecular design strategies for photosensitizers: advancing precision and therapeutic outcomes in photodynamic therapy</title>
-<link>https://doi.org/10.1039/d6sc06630e</link>
-<guid isPermaLink="false">10.1039/d6sc06630e</guid>
-<pubDate>Mon, 14 Dec 2026 11:23:32 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Dan Zhou, Liping Zhang, Guogang Shan</p><p>This review examines molecular engineering strategies to improve photosensitizers for fluorescence imaging-guided photodynamic therapy, focusing on excited-state dynamics, aggregation regulation and multimodal theranostics.</p><p>DOI: 10.1039/d6sc06630e</p>]]></description>
-</item>
-<item>
-<title>Remote atroposelective Pictet–Spengler desymmetrization enables the total synthesis of ealamine F</title>
-<link>https://doi.org/10.1039/d6sc07349b</link>
-<guid isPermaLink="false">10.1039/d6sc07349b</guid>
-<pubDate>Mon, 14 Dec 2026 10:42:46 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Sujin Lee, Eunjoo Shin, Bohui Kim, Jayoung Song, Yongseok Kwon</p><p>A chiral phosphoric acid catalyzes a desymmetrizing Pictet–Spengler reaction that sets axial chirality ∼5 Å from the reacting site, giving axially chiral isoquinolines in up to 99 : 1 er and enabling the total synthesis of ealamine F.</p><p>DOI: 10.1039/d6sc07349b</p>]]></description>
-</item>
-<item>
-<title>Beyond strain-release functionalization: deconstructive strategies in bicyclo[1.1.0]butane chemistry</title>
-<link>https://doi.org/10.1039/d6sc08132k</link>
-<guid isPermaLink="false">10.1039/d6sc08132k</guid>
-<pubDate>Mon, 14 Dec 2026 07:22:57 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Sanjay Singh, Changyoung Jung, Sungwoo Hong</p><p>This perspective highlights deconstructive and deconstruction–reconstruction strategies that transform bicyclo[1.1.0]butanes into structurally diverse molecular frameworks through central and lateral C–C bond cleavage.</p><p>DOI: 10.1039/d6sc08132k</p>]]></description>
 </item>
 </channel></rss>
