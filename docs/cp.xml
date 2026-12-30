@@ -3,7 +3,35 @@
 <title>RSC - Physical Chemistry Chemical Physics</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/cp</link>
 <description>RSC - Physical Chemistry Chemical Physics (via Crossref)</description>
-<lastBuildDate>Wed, 30 Dec 2026 06:49:05 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 19:42:31 +0000</lastBuildDate>
+<item>
+<title>Quantifying Chemical Strains in Crystals and Other Components of NCM622 Cathodes by Coupled Operando XRD and DIC</title>
+<link>https://doi.org/10.1039/d6cp03682a</link>
+<guid isPermaLink="false">10.1039/d6cp03682a</guid>
+<pubDate>Wed, 30 Dec 2026 09:05:35 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Hao Guo, Zihan Wang, Kaikai Li, Tongyi Zhang</p><p>Composite battery electrodes deform through both active crystalline particles and inactive domains such as binder, carbon, pores, and interfacial phases, yet separating these strain contributions remains challenging because lattice and...</p><p>DOI: 10.1039/d6cp03682a</p>]]></description>
+</item>
+<item>
+<title>Balancing breakdown strength and polarization via Ca/Zr co-substitution in BNKT thin films for high-field energy storage</title>
+<link>https://doi.org/10.1039/d6cp03786k</link>
+<guid isPermaLink="false">10.1039/d6cp03786k</guid>
+<pubDate>Wed, 30 Dec 2026 08:03:04 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Chun Cheng, Shuai Zhang, Hengchang Nie, Zhiyan Guo, Liang Shi</p><p>High recoverable energy density in lead-free ferroelectric thin films requires both a large polarization difference and high breakdown strength. Bi0.5Na0.5TiO3 (BNT)-based materials possess high intrinsic polarization, but pronounced ferroelectric hysteresis...</p><p>DOI: 10.1039/d6cp03786k</p>]]></description>
+</item>
+<item>
+<title>Distinct Pathways of Proton-Coupled Electron Transfer in Photolyase MmCPDII and Cryptochrome CraCRY</title>
+<link>https://doi.org/10.1039/d6cp02977a</link>
+<guid isPermaLink="false">10.1039/d6cp02977a</guid>
+<pubDate>Wed, 30 Dec 2026 07:44:06 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Katharina Spies, Tomáš Kubař, Natacha Gillet</p><p>Photolyases and cryptochromes share a photo-activation step in which a flavin cofactor is reduced by a tryptophan triad. Experiments on the class-II photolyase from archaeon Methanosarcina mazei (MmCPDII) and the...</p><p>DOI: 10.1039/d6cp02977a</p>]]></description>
+</item>
+<item>
+<title>Locating NaMg dimers on helium nanodroplets using Coulomb explosion imaging</title>
+<link>https://doi.org/10.1039/d6cp04998b</link>
+<guid isPermaLink="false">10.1039/d6cp04998b</guid>
+<pubDate>Wed, 30 Dec 2026 07:43:27 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Emil Hansen, Julie Olsen, Henrik H Kristensen, Jai Khatri, Lorenz Kranabetter, Henrik Stapelfeldt, Markus Koch</p><p>We form NaMg molecules on helium nanodroplets by sequential pickup of Na and Mg atoms. Because Na is heliophobic whereas Mg is heliophilic, the key question is whether NaMg resides...</p><p>DOI: 10.1039/d6cp04998b</p>]]></description>
+</item>
 <item>
 <title>Effects of Nuclear Motion on Molecular HHG Spectra: A Coupled Nuclear-Electron Quantum Dynamics Approach</title>
 <link>https://doi.org/10.1039/d6cp04248a</link>
@@ -264,18 +292,18 @@
 <description><![CDATA[<p><b>Authors:</b> Lulu Fu, Jingjing Hu, Fei Liu, Zhi Fan</p><p>Achieving balanced charge transport in organic photovoltaics requires precise control over field-dependent ambipolar transport in non-fullerene acceptors (NFAs). However, the molecular mechanisms by which regioselective substitution regulates these fieldresponsive charge...</p><p>DOI: 10.1039/d6cp03278h</p>]]></description>
 </item>
 <item>
-<title>Functionalization-and Strain-Regulated Contact Characteristics in Ti 3 C 2 X 2 /SiH van der Waals Heterostructures</title>
-<link>https://doi.org/10.1039/d6cp02205g</link>
-<guid isPermaLink="false">10.1039/d6cp02205g</guid>
-<pubDate>Tue, 22 Dec 2026 01:43:27 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Xinyu Xie, Dongqing Zou, Wei Chao, Feng Gao, Yuliang Liu, Wenkai Zhao</p><p>The electrode contact bottleneck is one of the key factors limiting the practical applications of two-dimensional (2D) semiconductor devices. However, the interfacial contact characteristics between silicane (SiH), a high-mobility 2D...</p><p>DOI: 10.1039/d6cp02205g</p>]]></description>
-</item>
-<item>
 <title>Engineering Au–NHC Electronic Coupling for Molecular and Supramolecular Control of Chemical Interface Damping in Single Gold Nanorods</title>
 <link>https://doi.org/10.1039/d6cp03879d</link>
 <guid isPermaLink="false">10.1039/d6cp03879d</guid>
 <pubDate>Tue, 22 Dec 2026 01:43:27 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Geun Wan Kim, Mukunthan Ramasamy, Ji Won Ha</p><p>Chemical interface damping (CID) provides an additional pathway for plasmon energy dissipation at metal–molecule interfaces, yet its active control remains challenging. Here, we investigate CID in gold nanorods functionalized with...</p><p>DOI: 10.1039/d6cp03879d</p>]]></description>
+</item>
+<item>
+<title>Functionalization-and Strain-Regulated Contact Characteristics in Ti 3 C 2 X 2 /SiH van der Waals Heterostructures</title>
+<link>https://doi.org/10.1039/d6cp02205g</link>
+<guid isPermaLink="false">10.1039/d6cp02205g</guid>
+<pubDate>Tue, 22 Dec 2026 01:43:27 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Xinyu Xie, Dongqing Zou, Wei Chao, Feng Gao, Yuliang Liu, Wenkai Zhao</p><p>The electrode contact bottleneck is one of the key factors limiting the practical applications of two-dimensional (2D) semiconductor devices. However, the interfacial contact characteristics between silicane (SiH), a high-mobility 2D...</p><p>DOI: 10.1039/d6cp02205g</p>]]></description>
 </item>
 <item>
 <title>Charge-Compensation-Driven Passivation of Nitrogen Vacancy Induced States in Ta3N5 via Elemental Doping of MoS2 : A Hybrid DFT Study</title>
@@ -355,18 +383,18 @@
 <description><![CDATA[<p><b>Authors:</b> Nan Mu, Ruyu Wang, Yanyu Liu, Wei Zhou</p><p>Owing to intrinsic out-of-plane polarization, two-dimensional ferroelectric In 2 Se 3 exhibits promising tunable electrocatalytic performance.</p><p>DOI: 10.1039/d6cp03657k</p>]]></description>
 </item>
 <item>
-<title>Calculated stabilities of oxicam complexes with physiologically relevant ions</title>
-<link>https://doi.org/10.1039/d6cp03476d</link>
-<guid isPermaLink="false">10.1039/d6cp03476d</guid>
-<pubDate>Mon, 21 Dec 2026 14:43:34 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Ran Friedman</p><p>Tetracycline and fluoroquinolone antibiotics chelate metal ions and form complexes that are inactive. Oxicams are non-steroidal anti-inflammatory drugs whose structures suggest ability to bind multivalent metal ions as well. Crystallographic...</p><p>DOI: 10.1039/d6cp03476d</p>]]></description>
-</item>
-<item>
 <title>A Generalized and Analytical n-Dimensional Framework of Simultaneous Non-linear Nucleation and Growth Kinetics</title>
 <link>https://doi.org/10.1039/d6cp03773a</link>
 <guid isPermaLink="false">10.1039/d6cp03773a</guid>
 <pubDate>Mon, 21 Dec 2026 14:43:34 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Keisuke Yazawa</p><p>A nucleation – growth model is one of the key foundations of materials science, directly relates to the performance of functional devices. This study provides a comprehensive theoretical framework of...</p><p>DOI: 10.1039/d6cp03773a</p>]]></description>
+</item>
+<item>
+<title>Calculated stabilities of oxicam complexes with physiologically relevant ions</title>
+<link>https://doi.org/10.1039/d6cp03476d</link>
+<guid isPermaLink="false">10.1039/d6cp03476d</guid>
+<pubDate>Mon, 21 Dec 2026 14:43:34 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Ran Friedman</p><p>Tetracycline and fluoroquinolone antibiotics chelate metal ions and form complexes that are inactive. Oxicams are non-steroidal anti-inflammatory drugs whose structures suggest ability to bind multivalent metal ions as well. Crystallographic...</p><p>DOI: 10.1039/d6cp03476d</p>]]></description>
 </item>
 <item>
 <title>Structure and Energetics of CoCp2 Intercalation in SnS2 from Density Functional Theory</title>
