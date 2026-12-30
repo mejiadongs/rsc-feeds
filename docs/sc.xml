@@ -3,7 +3,28 @@
 <title>RSC - Chemical Science</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/sc</link>
 <description>RSC - Chemical Science (via Crossref)</description>
-<lastBuildDate>Tue, 29 Dec 2026 20:08:52 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 06:49:14 +0000</lastBuildDate>
+<item>
+<title>An Iron Catalyst for the Reductive Cyclopropanation of Alkenes Using gem-Dihaloalkanes</title>
+<link>https://doi.org/10.1039/d6sc06951g</link>
+<guid isPermaLink="false">10.1039/d6sc06951g</guid>
+<pubDate>Wed, 30 Dec 2026 02:03:37 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Lei Yang, Sergei Tcyrulnikov, Kristen Berger, Deepesh Kumar, Jacob Werth, Sarah Buzsaki, Taegyo Lee, Christopher Uyeda</p><p>Catalytic reductive cyclopropanation reactions using gem-dihaloalkanes are attractive methods for the transfer of nonstabilized carbenes. Several transition metal catalysts have been identified for these reactions. However, among them, those based...</p><p>DOI: 10.1039/d6sc06951g</p>]]></description>
+</item>
+<item>
+<title>De novo design of acid-activated HOCl-responsive selfimmobilizing fluorescent probe for imaging lysosomal HOCl during hepatic ischemia-reperfusion injury</title>
+<link>https://doi.org/10.1039/d6sc07214c</link>
+<guid isPermaLink="false">10.1039/d6sc07214c</guid>
+<pubDate>Wed, 30 Dec 2026 01:43:46 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Hao Wang, Yuxiao Zhu, Zilu Li, Xin Wang, Bing Xue, Pan Jia, Zhihao Wang, Caiyun Liu, Wei Shu, Baocun Zhu, Ping Li</p><p>The elaborate role of lysosomal HOCl during hepatic ischemia-reperfusion injury (HIRI) remains unclear owing to the lack of satisfactory in situ imaging methods. Because of the dynamically evolving lysosomal microenvironment...</p><p>DOI: 10.1039/d6sc07214c</p>]]></description>
+</item>
+<item>
+<title>Revisiting polythiazole bathiapeptide biosynthesis via an improved transformation-associated recombination cloning system</title>
+<link>https://doi.org/10.1039/d6sc05903a</link>
+<guid isPermaLink="false">10.1039/d6sc05903a</guid>
+<pubDate>Wed, 30 Dec 2026 01:23:30 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Chuanhai Wu, Zhongrui Li, Xilun Wu, Jian-Wei Tang, Weizhi Song, Tsz Ki Chan, Yaping Chen, Jiaxin Xie, Xueying Tian, Jessie James Malit, Sheng Chen, Hugh Nakamura, Pei-Yuan Qian</p><p>Polythiazole-containing nonribosomal peptides represent an important family of bioactive natural products with diverse structures and significant therapeutic potential. Among them, the Bacillus-derived bathiapeptides exhibit potent cytotoxicity. However, the biosynthetic mechanism...</p><p>DOI: 10.1039/d6sc05903a</p>]]></description>
+</item>
 <item>
 <title>Biomolecular condensates impose diffusion limitations on protein phosphorylation</title>
 <link>https://doi.org/10.1039/d6sc05115d</link>
@@ -297,40 +318,5 @@
 <guid isPermaLink="false">10.1039/d6sc06065j</guid>
 <pubDate>Wed, 16 Dec 2026 08:23:44 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Yushi Chen, Zhencheng Li, Hua Bao</p><p>Solar interfacial desalination uses localized absorption of sunlight at the air water interface to generate vapor and has been widely promoted as a high efficiency and low carbon solution for...</p><p>DOI: 10.1039/d6sc06065j</p>]]></description>
-</item>
-<item>
-<title>Enhanced abiotic RNA homopolymer formation in recirculated microdroplet reactions</title>
-<link>https://doi.org/10.1039/d6sc04660f</link>
-<guid isPermaLink="false">10.1039/d6sc04660f</guid>
-<pubDate>Tue, 15 Dec 2026 16:23:12 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Samantha E. Pryor, Morgan F. Schaller, Jacob T. Shelley</p><p>RNA oligomer formation in microdroplets was demonstrated for two of the four nucleobases, A and U, but not for C and G. Nucleobase hydrogen bonding was explored as a potential selection mechanism for microdroplet-generated RNA oligomers.</p><p>DOI: 10.1039/d6sc04660f</p>]]></description>
-</item>
-<item>
-<title>El Agente Gráfico: a semantic execution runtime for scientific agents</title>
-<link>https://doi.org/10.1039/d6sc06851k</link>
-<guid isPermaLink="false">10.1039/d6sc06851k</guid>
-<pubDate>Tue, 15 Dec 2026 15:51:04 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jiaru Bai, Abdulrahman Aldossary, Thomas Swanick, Marcel Müller, Yeonghun Kang, Changhyeok Choi, Naruki Yoshikawa, Zijian Zhang, Jin Won Lee, Tsz Wai Ko, Aiwei Yin, Mohammad Ghazi Vakili, Chris Crebolder, Varinia Bernales, Alán Aspuru-Guzik</p><p>El Agente Gráfico replaces free-text handoffs with typed object exchange, uniting computational and physical workflows while tracking state and provenance.</p><p>DOI: 10.1039/d6sc06851k</p>]]></description>
-</item>
-<item>
-<title>Coherent recrossing challenges mechanistic interpretations from surface hopping</title>
-<link>https://doi.org/10.1039/d6sc07301h</link>
-<guid isPermaLink="false">10.1039/d6sc07301h</guid>
-<pubDate>Tue, 15 Dec 2026 15:00:44 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Juan Alberto Guzman Abrego, Anik Mukhopadhyay, Rafael S. Mattos, Josene M. Toldo, Mario Barbatti</p><p>In multistate recrossing, multiple spawning predicts state-pair-selective coherences that affect populations. Decoherence-corrected fewest switches retains coherence across more pairs, while Landau–Zener neglects it.</p><p>DOI: 10.1039/d6sc07301h</p>]]></description>
-</item>
-<item>
-<title>Divergent access to aza-sulfur( vi ) functionality from aryl sulfonium salts via energy transfer catalysis</title>
-<link>https://doi.org/10.1039/d6sc07761g</link>
-<guid isPermaLink="false">10.1039/d6sc07761g</guid>
-<pubDate>Tue, 15 Dec 2026 11:41:16 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Joshua T. Baxter, Felix N. Cripps, Adrian Hall, Michael C. Willis</p><p>An energy-transfer enabled approach to access diverse aza-sulfur functional groups of medicinal and synthetic chemistry interest, including sulfonimidoyl fluorides, sulfonamides, and sulfonimidamides all from aryl sulfonium salts is reported.</p><p>DOI: 10.1039/d6sc07761g</p>]]></description>
-</item>
-<item>
-<title>Evidence of Formal C≣M Quadruple Bonds in CM(CO) 3 + (M = Co, Fe) Complex Cations</title>
-<link>https://doi.org/10.1039/d6sc07820f</link>
-<guid isPermaLink="false">10.1039/d6sc07820f</guid>
-<pubDate>Tue, 15 Dec 2026 01:23:07 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Xuan Lin, Jin Hu, Chunwen Pan, Xuefeng Wang</p><p>Quadruple bonding between carbon and transition metals remains experimentally elusive. Here we report the evidence that carbon is able to form quadruple bonding interactions with cobalt and iron in the...</p><p>DOI: 10.1039/d6sc07820f</p>]]></description>
 </item>
 </channel></rss>

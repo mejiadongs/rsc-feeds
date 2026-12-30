@@ -3,7 +3,7 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Tue, 29 Dec 2026 20:09:09 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 06:49:41 +0000</lastBuildDate>
 <item>
 <title>Certified discovery: statistically valid materials screening claims from a small DFT verification budget</title>
 <link>https://doi.org/10.1039/d6dd00905k</link>
@@ -82,18 +82,18 @@
 <description><![CDATA[<p><b>Authors:</b> Keshav Palanchu, Stijn DeBaerdemacker, Gobinda C. Saha</p><p>There is a growing interest in exploring high entropy alloys (HEAs) due to their superior mechanical and thermal properties. Although numerous routes exist for producing HEA particles, mechanical alloying (MA)...</p><p>DOI: 10.1039/d6dd00138f</p>]]></description>
 </item>
 <item>
-<title>Topological Laplacian-Enhanced Multimodal Learning for Opioid Agonist -Antagonist Prediction</title>
-<link>https://doi.org/10.1039/d6dd00589f</link>
-<guid isPermaLink="false">10.1039/d6dd00589f</guid>
-<pubDate>Mon, 21 Dec 2026 19:23:12 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Dong Chen, Guowei Wei</p><p>Opioid receptor modulators are central to analgesia, opioid-use-disorder treatment, and receptor-subtype pharmacology. However, predicting which small molecules act as agonists or antagonists at specific opioid receptors remains challenging because activity...</p><p>DOI: 10.1039/d6dd00589f</p>]]></description>
-</item>
-<item>
 <title>JAREX: An Acquisition Function for Multi-Objective Algorithmic Process Characterization</title>
 <link>https://doi.org/10.1039/d6dd00618c</link>
 <guid isPermaLink="false">10.1039/d6dd00618c</guid>
 <pubDate>Mon, 21 Dec 2026 19:23:12 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Xinyang Li, Kevin Stone, Ajit Vikram</p><p>Pharmaceutical process characterization is central to Quality by Design because it defines how variations in process parameters affect the ability to meet product quality specifications, thereby supporting proven acceptable ranges...</p><p>DOI: 10.1039/d6dd00618c</p>]]></description>
+</item>
+<item>
+<title>Topological Laplacian-Enhanced Multimodal Learning for Opioid Agonist -Antagonist Prediction</title>
+<link>https://doi.org/10.1039/d6dd00589f</link>
+<guid isPermaLink="false">10.1039/d6dd00589f</guid>
+<pubDate>Mon, 21 Dec 2026 19:23:12 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Dong Chen, Guowei Wei</p><p>Opioid receptor modulators are central to analgesia, opioid-use-disorder treatment, and receptor-subtype pharmacology. However, predicting which small molecules act as agonists or antagonists at specific opioid receptors remains challenging because activity...</p><p>DOI: 10.1039/d6dd00589f</p>]]></description>
 </item>
 <item>
 <title>E(3)-VERDE: A 3D-Equivariant Neural Network for the Complete Ground- and Excited-State Redox Landscape of Organic Photocatalysts</title>
@@ -164,19 +164,5 @@
 <guid isPermaLink="false">10.1039/d6dd00632a</guid>
 <pubDate>Wed, 16 Dec 2026 03:03:20 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Boris N. Slautin, Utkarsh Pratiush, Yu Liu, Kamyar Barakati, Sergei V. Kalinin</p><p>We combine symbolic regression and LLM-based physical evaluation to generate and refine analytical hypotheses during autonomous scanning probe microscopy. The approach is demonstrated using ferroelectric domain switching in PZT.</p><p>DOI: 10.1039/d6dd00632a</p>]]></description>
-</item>
-<item>
-<title>From AI agents for materials science to agentic materials science: evaluating autonomy, evidence and decision rights</title>
-<link>https://doi.org/10.1039/d6dd00774k</link>
-<guid isPermaLink="false">10.1039/d6dd00774k</guid>
-<pubDate>Tue, 15 Dec 2026 11:57:43 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Shuai Lv, Muyuan Peng, Yufan Yao, Yihong Zhang, Lizhong Fu, Yan Yu, Jing Peng, Changzheng Wu, Shizhe Jiao, Wei Hu</p><p>This review proposes DAC criteria, MAS-6 profiles, and the AME matrix to assess scientific autonomy in materials AI agents. It highlights the limits of architectural complexity and the need for grounded, world-model-enabled systems.</p><p>DOI: 10.1039/d6dd00774k</p>]]></description>
-</item>
-<item>
-<title>AI-guided discovery for low-resource peptide engineering using evolutionary scale modeling</title>
-<link>https://doi.org/10.1039/d6dd00832a</link>
-<guid isPermaLink="false">10.1039/d6dd00832a</guid>
-<pubDate>Tue, 15 Dec 2026 07:03:37 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Leo Andrekson, Robin Rydbergh, Rocío Mercado, Michaela Wenzel</p><p>SCARSE couples ESM2 embeddings with Gaussian process regression for peptide property prediction in low-data regimes, enriching top candidates up to 7-fold and forecasting active-learning success from as few as 50 labeled peptides.</p><p>DOI: 10.1039/d6dd00832a</p>]]></description>
 </item>
 </channel></rss>

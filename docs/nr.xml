@@ -3,7 +3,21 @@
 <title>RSC - Nanoscale</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/nr</link>
 <description>RSC - Nanoscale (via Crossref)</description>
-<lastBuildDate>Tue, 29 Dec 2026 20:08:39 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 06:48:56 +0000</lastBuildDate>
+<item>
+<title>Current Dependent Shape Evolution of Electrochemically Etched Silicon Nanostructures</title>
+<link>https://doi.org/10.1039/d6nr04868d</link>
+<guid isPermaLink="false">10.1039/d6nr04868d</guid>
+<pubDate>Wed, 30 Dec 2026 03:23:10 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Saddam Khan, Subhajit Roy Chowdhury, Suman Santra, Sudipta Chakrabarty, Shayari Basu, Syed Minhaz Hossain</p><p>Understanding the evolution of crystallite size and shape anisotropy is essential for elucidating the structural and optoelectronic properties of silicon nanostructures. This work investigates the influence of etching current density...</p><p>DOI: 10.1039/d6nr04868d</p>]]></description>
+</item>
+<item>
+<title>Atomistic Insights into Solvent-Mediated Dynamic Reconstruction Diffusion in Gel Electrolytes for Zinc-Ion Batteries</title>
+<link>https://doi.org/10.1039/d6nr03296f</link>
+<guid isPermaLink="false">10.1039/d6nr03296f</guid>
+<pubDate>Wed, 30 Dec 2026 02:23:37 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Zheyuan Liu, Wenbin Zhang, Yushuang Lin, Dehuan Shi, Tongmin Xu, Dewu Lin, Chengkai Yang</p><p>Zn²⁺ transport in gel polymer electrolytes (GPEs) involves dynamic coordination between polymer sites and the aqueous phase. Here, ab initio molecular dynamics reveals solvent-mediated dynamic reconstruction diffusion (SDRD) at the...</p><p>DOI: 10.1039/d6nr03296f</p>]]></description>
+</item>
 <item>
 <title>Interface Reconstruction Strategy for Stabilizing Confined NiSi(Pt) through Localized Silicidation Regulation</title>
 <link>https://doi.org/10.1039/d6nr03723b</link>
@@ -283,159 +297,5 @@
 <guid isPermaLink="false">10.1039/d5nr04644k</guid>
 <pubDate>Wed, 16 Dec 2026 02:43:07 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Yunsung Jang, Aasim F. Hussain, Akshita Santra, Alexander E. Marras</p><p>DLENS uses machine learning to extract nanoparticle structural parameters from small-angle scattering (SAS) data by predicting Gaussian probability distributions of the parameter values.</p><p>DOI: 10.1039/d5nr04644k</p>]]></description>
-</item>
-<item>
-<title>Unveiling Multidimensional Mechanical Properties of MXenes with Termination via Machine Learning</title>
-<link>https://doi.org/10.1039/d6nr02407f</link>
-<guid isPermaLink="false">10.1039/d6nr02407f</guid>
-<pubDate>Tue, 15 Dec 2026 23:43:36 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Di Zhao, Mengqing Hu, Ming Zhou, Mingli Li, Lei Zhang, Irfan Ali Soomro, Feixue Han, Liang Wang, Porun Liu, Yuan Mei, Huijun Zhao, Yun Wang</p><p>The mechanical properties of MXenes are governed by coupled structural, compositional, electronic, and surface-chemical factors, making their dominant descriptors difficult to isolate. Here, Elastic Net, Random Forest, XGBoost, and support...</p><p>DOI: 10.1039/d6nr02407f</p>]]></description>
-</item>
-<item>
-<title>In situ reduction-driven structural evolution of Cu–S catalysts for enhanced CO 2 electroreduction to formate</title>
-<link>https://doi.org/10.1039/d6nr04046b</link>
-<guid isPermaLink="false">10.1039/d6nr04046b</guid>
-<pubDate>Tue, 15 Dec 2026 23:23:26 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Longyun Lin, Chao Qu, Ziqian Shi, Tingting You, Nan Yang, Xiaoyang Fan, Yukun Gao, Penggang Yin</p><p>In situ reduction promotes the formation of *OCHO while suppressing the *COOH pathway.</p><p>DOI: 10.1039/d6nr04046b</p>]]></description>
-</item>
-<item>
-<title>Programmable Assembly of Protein-DNA Nanostructures via Chemically-induced CRISPR-dCas12a Dimerization</title>
-<link>https://doi.org/10.1039/d6nr03199d</link>
-<guid isPermaLink="false">10.1039/d6nr03199d</guid>
-<pubDate>Tue, 15 Dec 2026 19:03:39 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jesus Ortiz-Saucedo, Mario A Alanis-Garcia, Armando Hernandez-Garcia</p><p>We report a strategy to assemble protein-DNA nanostructures using CRISPR-dCas12a ribonucleoproteins (RNPs) genetically fused to the heterodimerization domains FKBP and FRB. Guided solely by gRNA design, these RNPs are positioned...</p><p>DOI: 10.1039/d6nr03199d</p>]]></description>
-</item>
-<item>
-<title>Decoding interferometric scattering (iSCAT) contrast fluctuations of cell bound nanoparticles by multispectral detection</title>
-<link>https://doi.org/10.1039/d6nr02419j</link>
-<guid isPermaLink="false">10.1039/d6nr02419j</guid>
-<pubDate>Tue, 15 Dec 2026 16:13:44 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Saatwik Suman, Ritesh Bag, Koustav Kundu, Westerly Gooley, Aidan Oi, Akash Prabu, Björn M. Reinhard</p><p>Multispectral iSCAT imaging of 40 nm silver nanoparticles on living cells reveals correlated and anti-correlated contrast fluctuation patterns.</p><p>DOI: 10.1039/d6nr02419j</p>]]></description>
-</item>
-<item>
-<title>Temperature-dependent magnetic properties of NiFe and CoFe films for heat-assisted magnetic recording write poles</title>
-<link>https://doi.org/10.1039/d6nr00530f</link>
-<guid isPermaLink="false">10.1039/d6nr00530f</guid>
-<pubDate>Tue, 15 Dec 2026 16:04:28 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Yun Kim, Dingbin Huang, Silu Guo, Haoyue Sun, Xiaotian Xu, Javier Garcia-Barriocanal, Deyuan Lyu, Qi Jia, Yu Han Huang, Andre Mkhoyan, Jian-Ping Wang, Joseph Roth, Xuan Zheng, Chris J. Rea, Neil Zuckerman, Xiaojia Wang</p><p>This study investigates temperature-dependent magnetic properties of representative HAMR write-pole materials to provide insights for advancing the performance of HAMR.</p><p>DOI: 10.1039/d6nr00530f</p>]]></description>
-</item>
-<item>
-<title>Suppression of interparticle rearrangement in micro-silicon anodes through a Li + -conducting protective layer for sulfide all-solid-state batteries</title>
-<link>https://doi.org/10.1039/d6nr03731c</link>
-<guid isPermaLink="false">10.1039/d6nr03731c</guid>
-<pubDate>Tue, 15 Dec 2026 13:58:45 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jinhyung Kim, Mingyum Kim, Ryeowon Kang, Haein Park, SeungEun Yu, Chanho Lee, Wooseop Jo, Seo Eun Lee, Sangjin Lee, Patrick Joohyun Kim, Junghyun Choi, Tae Hoon Lee, Dongsoo Lee</p><p>A Li + -conducting polymer protective layer mitigates electrochemical sintering and improves the cycling stability of silicon anodes in all-solid-state batteries.</p><p>DOI: 10.1039/d6nr03731c</p>]]></description>
-</item>
-<item>
-<title>Pentagon-rich carbon from solution plasma and annealing, with conductivity tuned over more than three orders of magnitude by the precursor liquid</title>
-<link>https://doi.org/10.1039/d6nr04470k</link>
-<guid isPermaLink="false">10.1039/d6nr04470k</guid>
-<pubDate>Tue, 15 Dec 2026 12:04:33 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Chanda Arnaiz Pavillon, Seulgee Lee, Jiwon Park, Nutthira Pakkang, Chayanaphat Chokradjaroen, Chiya Numako, Yasuyuki Sawada, Li Yang, Nagahiro Saito</p><p>A calibrated X-ray pair-distribution ruler finds one pentagon fraction, within error, in carbons made by solution plasma and annealing from aniline, NMP and their mixtures, while the liquid moves pellet conductivity across four orders of magnitude.</p><p>DOI: 10.1039/d6nr04470k</p>]]></description>
-</item>
-<item>
-<title>Back cover</title>
-<link>https://doi.org/10.1039/d6nr90215d</link>
-<guid isPermaLink="false">10.1039/d6nr90215d</guid>
-<pubDate>Tue, 15 Dec 2026 11:55:49 +0000</pubDate>
-<description><![CDATA[<p>DOI: 10.1039/d6nr90215d</p>]]></description>
-</item>
-<item>
-<title>Front cover</title>
-<link>https://doi.org/10.1039/d6nr90213h</link>
-<guid isPermaLink="false">10.1039/d6nr90213h</guid>
-<pubDate>Tue, 15 Dec 2026 11:55:38 +0000</pubDate>
-<description><![CDATA[<p>DOI: 10.1039/d6nr90213h</p>]]></description>
-</item>
-<item>
-<title>Contents list</title>
-<link>https://doi.org/10.1039/d6nr90214f</link>
-<guid isPermaLink="false">10.1039/d6nr90214f</guid>
-<pubDate>Tue, 15 Dec 2026 11:55:31 +0000</pubDate>
-<description><![CDATA[<p>DOI: 10.1039/d6nr90214f</p>]]></description>
-</item>
-<item>
-<title>Nanoscale profiles: contributors to the 2026 Emerging Investigators collection</title>
-<link>https://doi.org/10.1039/d6nr90191c</link>
-<guid isPermaLink="false">10.1039/d6nr90191c</guid>
-<pubDate>Tue, 15 Dec 2026 11:50:32 +0000</pubDate>
-<description><![CDATA[<p>Our Emerging Investigators collection gathers some of the best research being conducted by nanoscientists in the early stages of their independent career. Congratulations to all of the researchers featured.</p><p>DOI: 10.1039/d6nr90191c</p>]]></description>
-</item>
-<item>
-<title>Engineering active sites and charge separation of BiOCl a I b ultrathin nanosheets for efficient enrofloxacin photodegradation</title>
-<link>https://doi.org/10.1039/d6nr03897b</link>
-<guid isPermaLink="false">10.1039/d6nr03897b</guid>
-<pubDate>Tue, 15 Dec 2026 11:22:59 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Cheng Liu, Qi Chen, Jiayang Zheng, Yachao Zhu, Keliang Wang, Yujun Guo, Guangning Wu, Ling Wu</p><p>Dual-halogen BiOCl a I b ultrathin nanosheets are developed for boosting enrofloxacin photodegradation by engineering active sites and optimizing charge carrier mobility.</p><p>DOI: 10.1039/d6nr03897b</p>]]></description>
-</item>
-<item>
-<title>Toward GHz operation of nanoscale VO 2 current oscillators</title>
-<link>https://doi.org/10.1039/d6nr02632j</link>
-<guid isPermaLink="false">10.1039/d6nr02632j</guid>
-<pubDate>Tue, 15 Dec 2026 11:02:54 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Zsigmond Pollner, László Pósa, Tímea Nóra Török, Zoltán Balogh, Ádám Szlávik, Mihály Sebők, Heungsoo Kim, Alberto Piqué, János Volk, Juerg Leuthold, András Halbritter, Miklós Csontos</p><p>Current oscillators were built from planar VO 2 memristors with nanometer-scale active volumes, fabricated by controlled electromigration. They were experimentally demonstrated to operate at 641 MHz frequency and 1.5 pJ per cycle energy consumption.</p><p>DOI: 10.1039/d6nr02632j</p>]]></description>
-</item>
-<item>
-<title>Cuproptosis enhances the POLQ/BRCA1-mediated synthetic lethality to overcome acquired resistance to osimertinib in lung cancer</title>
-<link>https://doi.org/10.1039/d6nr02471h</link>
-<guid isPermaLink="false">10.1039/d6nr02471h</guid>
-<pubDate>Tue, 15 Dec 2026 09:49:05 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Junnan Li, Mingdian Lei, Yuxuan Li, Guanda Jiao, Zanxian Xia, Hui Zou, Qi Zhao, Lipeng Zhu</p><p>(A) Preparation procedure of HA@Cu@ART@siRNA nanoparticle. (B) Schematic illustration for tumor killing and overcoming osimertinib resistance by HA@Cu@ART@siRNA nanoparticle.</p><p>DOI: 10.1039/d6nr02471h</p>]]></description>
-</item>
-<item>
-<title>Synergistic enhancement of microwave absorption and corrosion resistance in NRGO/MgFe 2 O 4 hierarchical composites via nitrogen-doped carbon shell regulation</title>
-<link>https://doi.org/10.1039/d6nr04251a</link>
-<guid isPermaLink="false">10.1039/d6nr04251a</guid>
-<pubDate>Tue, 15 Dec 2026 09:22:49 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Bin Wang, Kunlong Yun, Xiaoqing Zhao, Ruiwen Shu</p><p>The rapid intensification of electromagnetic pollution and the urgent need for application in harsh environments have placed greater demands on microwave absorbers featuring high-efficiency wave attenuation and excellent corrosion resistance.</p><p>DOI: 10.1039/d6nr04251a</p>]]></description>
-</item>
-<item>
-<title>Aggregation-Controlled Exciton Coupling and Charge Transfer in Porphyrin/TiO₂ Nanohybrids</title>
-<link>https://doi.org/10.1039/d6nr03183h</link>
-<guid isPermaLink="false">10.1039/d6nr03183h</guid>
-<pubDate>Tue, 15 Dec 2026 09:03:39 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Sakshi Chawla, Indira Sarkar, Ambika Prasad Kar, Ramandeep Kaur, Arijit Kumar De</p><p>The development of bio-inspired light-harvesting and photocatalytic systems depends on understanding how to modulate exciton dynamics in molecular assemblies or nanohybrids. The rational design of these materials depends on a...</p><p>DOI: 10.1039/d6nr03183h</p>]]></description>
-</item>
-<item>
-<title>Beyond static chirality: reconfigurable chirality in inorganic nanostructures</title>
-<link>https://doi.org/10.1039/d6nr04685a</link>
-<guid isPermaLink="false">10.1039/d6nr04685a</guid>
-<pubDate>Tue, 15 Dec 2026 09:03:07 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Mirae Kim, Jai Hong, Junyoung Kwon</p><p>Comparing reconfigurable chirality in inorganic nanostructures by what the stimulus changes shows that a reversal of chiroptical sign alone does not establish inversion of structural handedness.</p><p>DOI: 10.1039/d6nr04685a</p>]]></description>
-</item>
-<item>
-<title>Wrinkle Patterning via Template-Guided Self-Assembly in Thermosensitive Polymers and Metal Overlayers</title>
-<link>https://doi.org/10.1039/d6nr03824g</link>
-<guid isPermaLink="false">10.1039/d6nr03824g</guid>
-<pubDate>Tue, 15 Dec 2026 08:42:45 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Xia Liu, Berke Erbas, Mohammadreza Rostami, Giovanni Boero, Juergen Brugger</p><p>Self-organized surface wrinkles with micrometer-scale periodicity are highly attractive for applications in optics, sensing, and bioengineering. However, their typically stochastic orientation resulting from isotropic stress limits their integration into functional...</p><p>DOI: 10.1039/d6nr03824g</p>]]></description>
-</item>
-<item>
-<title>Pt nanoparticles supported on lignite-derived nitrogen-doped graphitized porous carbon for acidic hydrogen evolution</title>
-<link>https://doi.org/10.1039/d6nr03521c</link>
-<guid isPermaLink="false">10.1039/d6nr03521c</guid>
-<pubDate>Tue, 15 Dec 2026 07:48:53 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Shuhan Yang, Biao Zeng, Shuai Wang, Hang Li, Gumin Yao, Fei Ma</p><p>Lignite-derived N-doped porous carbon supports highly dispersed Pt nanoparticles for acidic hydrogen evolution. Pt/N8-JPC requires an overpotential of 18 mV at 10 mA cm −2 and shows a potential shift of only 1.8 mV after 50 h.</p><p>DOI: 10.1039/d6nr03521c</p>]]></description>
-</item>
-<item>
-<title>Strain engineering of magnetic anisotropy and skyrmions in La 0.67 Ba 0.33 MnO 3 films</title>
-<link>https://doi.org/10.1039/d6nr02382g</link>
-<guid isPermaLink="false">10.1039/d6nr02382g</guid>
-<pubDate>Tue, 15 Dec 2026 07:42:32 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Jiahui Cai, Wenxiao Shi, Hailin Huang, Jine Zhang, Mengqin Wang, Ziqi Han, Haodong Liu, Kai Huang, Yujia He, Qibiao Luo, Tao Chen, Chunhua Ren, Ying Li, Yuansha Chen, Jirong Sun, Baogen Shen</p><p>In La 0.67 Ba 0.33 MnO 3 films, −1.2% compressive strain promotes perpendicular magnetic anisotropy and stabilizes skyrmions. Film thickness tunes their stability through the balance of anisotropy, interfacial DMI, exchange, and dipolar interactions.</p><p>DOI: 10.1039/d6nr02382g</p>]]></description>
-</item>
-<item>
-<title>Nanoslip inversion under shear</title>
-<link>https://doi.org/10.1039/d6nr02951e</link>
-<guid isPermaLink="false">10.1039/d6nr02951e</guid>
-<pubDate>Tue, 15 Dec 2026 07:23:17 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Yeeun Song, Youngho Han, Nikhil Bhalla, Doojin Lee</p><p>Shear reorganises interfacial hydration layers and regulates hydrodynamic nanoslip. Under flow, hydrophilic gold unexpectly exhibits greater apparent nanoslip than hydrophobic gold.</p><p>DOI: 10.1039/d6nr02951e</p>]]></description>
-</item>
-<item>
-<title>Amorphization of a MOF-derived cobalt catalyst for robust and efficient oxidation of HMF to FDCA</title>
-<link>https://doi.org/10.1039/d6nr03238a</link>
-<guid isPermaLink="false">10.1039/d6nr03238a</guid>
-<pubDate>Tue, 15 Dec 2026 01:43:18 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Youtao Yao, Haoyue Ma, Tongtong Shou, Yixiao Wang, Xuening Wu, Cheng Chen, Francis Verpoort, Junfei Gu, Yongkun Zhao, Yinsheng Xu, Zongkui Kou</p><p>A MOF-derived Co catalyst synthesized via an innovative amorphization strategy enables robust and efficient oxidation of HMF to FDCA.</p><p>DOI: 10.1039/d6nr03238a</p>]]></description>
 </item>
 </channel></rss>
