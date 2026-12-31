@@ -3,7 +3,7 @@
 <title>RSC - Digital Discovery</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/dd</link>
 <description>RSC - Digital Discovery (via Crossref)</description>
-<lastBuildDate>Wed, 30 Dec 2026 19:42:43 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 06:48:44 +0000</lastBuildDate>
 <item>
 <title>Recovering quantitative atomic force microscopy data from published figures: a ground-truth-validated pipeline</title>
 <link>https://doi.org/10.1039/d6dd00432f</link>
@@ -157,19 +157,5 @@
 <guid isPermaLink="false">10.1039/d6dd00612d</guid>
 <pubDate>Thu, 17 Dec 2026 02:22:58 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Moritz Pawlowsky, Antony Vamvakeros, Alexander Weiss, Anja Bielefeld, Samuel J Cooper, Ronan Docherty</p><p>Vision transformers (ViTs) - especially feature foundation models like DINOv2 - learn rich representations useful for many downstream tasks. However, architectural choices (such as positional encoding) can lead to these...</p><p>DOI: 10.1039/d6dd00612d</p>]]></description>
-</item>
-<item>
-<title>The reverse Pourbaix explorer: a condition-first screening tool of aqueous stability on the materials project</title>
-<link>https://doi.org/10.1039/d6dd00845c</link>
-<guid isPermaLink="false">10.1039/d6dd00845c</guid>
-<pubDate>Wed, 16 Dec 2026 09:23:11 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Leo Karlsson, Min-Hsueh Chiu, Tyler S. Mathis, Brendan Foley, Mathias S. Nissen, Peter Beck, Patrick Huck, Kristin A. Persson, Alexander Bagger</p><p>The reverse Pourbaix explorer on the materials project flips Pourbaix analysis: choose a pH and potential, retrieve every material predicted stable there, then narrow candidates by conductivity and open catalyst adsorption energies.</p><p>DOI: 10.1039/d6dd00845c</p>]]></description>
-</item>
-<item>
-<title>LLM-guided hypothesis learning from autonomous scanning probe microscopy experiments</title>
-<link>https://doi.org/10.1039/d6dd00632a</link>
-<guid isPermaLink="false">10.1039/d6dd00632a</guid>
-<pubDate>Wed, 16 Dec 2026 03:03:20 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Boris N. Slautin, Utkarsh Pratiush, Yu Liu, Kamyar Barakati, Sergei V. Kalinin</p><p>We combine symbolic regression and LLM-based physical evaluation to generate and refine analytical hypotheses during autonomous scanning probe microscopy. The approach is demonstrated using ferroelectric domain switching in PZT.</p><p>DOI: 10.1039/d6dd00632a</p>]]></description>
 </item>
 </channel></rss>
