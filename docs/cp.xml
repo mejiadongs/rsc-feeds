@@ -3,7 +3,7 @@
 <title>RSC - Physical Chemistry Chemical Physics</title>
 <link>https://pubs.rsc.org/en/journals/journalissues/cp</link>
 <description>RSC - Physical Chemistry Chemical Physics (via Crossref)</description>
-<lastBuildDate>Fri, 01 Jan 2027 20:01:12 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 06:44:11 +0000</lastBuildDate>
 <item>
 <title>Defect Chemistry and Electronic Structure of α-Pu 2 O 3 : A Hybrid DFT Study of Charged Vacancies, Interstitials, and Antisites</title>
 <link>https://doi.org/10.1039/d6cp02430k</link>
@@ -306,18 +306,18 @@
 <description><![CDATA[<p><b>Authors:</b> Lulu Fu, Jingjing Hu, Fei Liu, Zhi Fan</p><p>Achieving balanced charge transport in organic photovoltaics requires precise control over field-dependent ambipolar transport in non-fullerene acceptors (NFAs). However, the molecular mechanisms by which regioselective substitution regulates these fieldresponsive charge...</p><p>DOI: 10.1039/d6cp03278h</p>]]></description>
 </item>
 <item>
-<title>Engineering Au–NHC Electronic Coupling for Molecular and Supramolecular Control of Chemical Interface Damping in Single Gold Nanorods</title>
-<link>https://doi.org/10.1039/d6cp03879d</link>
-<guid isPermaLink="false">10.1039/d6cp03879d</guid>
-<pubDate>Tue, 22 Dec 2026 01:43:27 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Geun Wan Kim, Mukunthan Ramasamy, Ji Won Ha</p><p>Chemical interface damping (CID) provides an additional pathway for plasmon energy dissipation at metal–molecule interfaces, yet its active control remains challenging. Here, we investigate CID in gold nanorods functionalized with...</p><p>DOI: 10.1039/d6cp03879d</p>]]></description>
-</item>
-<item>
 <title>Functionalization-and Strain-Regulated Contact Characteristics in Ti 3 C 2 X 2 /SiH van der Waals Heterostructures</title>
 <link>https://doi.org/10.1039/d6cp02205g</link>
 <guid isPermaLink="false">10.1039/d6cp02205g</guid>
 <pubDate>Tue, 22 Dec 2026 01:43:27 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Xinyu Xie, Dongqing Zou, Wei Chao, Feng Gao, Yuliang Liu, Wenkai Zhao</p><p>The electrode contact bottleneck is one of the key factors limiting the practical applications of two-dimensional (2D) semiconductor devices. However, the interfacial contact characteristics between silicane (SiH), a high-mobility 2D...</p><p>DOI: 10.1039/d6cp02205g</p>]]></description>
+</item>
+<item>
+<title>Engineering Au–NHC Electronic Coupling for Molecular and Supramolecular Control of Chemical Interface Damping in Single Gold Nanorods</title>
+<link>https://doi.org/10.1039/d6cp03879d</link>
+<guid isPermaLink="false">10.1039/d6cp03879d</guid>
+<pubDate>Tue, 22 Dec 2026 01:43:27 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Geun Wan Kim, Mukunthan Ramasamy, Ji Won Ha</p><p>Chemical interface damping (CID) provides an additional pathway for plasmon energy dissipation at metal–molecule interfaces, yet its active control remains challenging. Here, we investigate CID in gold nanorods functionalized with...</p><p>DOI: 10.1039/d6cp03879d</p>]]></description>
 </item>
 <item>
 <title>Charge-Compensation-Driven Passivation of Nitrogen Vacancy Induced States in Ta3N5 via Elemental Doping of MoS2 : A Hybrid DFT Study</title>
@@ -397,18 +397,18 @@
 <description><![CDATA[<p><b>Authors:</b> Nan Mu, Ruyu Wang, Yanyu Liu, Wei Zhou</p><p>Owing to intrinsic out-of-plane polarization, two-dimensional ferroelectric In 2 Se 3 exhibits promising tunable electrocatalytic performance.</p><p>DOI: 10.1039/d6cp03657k</p>]]></description>
 </item>
 <item>
-<title>Calculated stabilities of oxicam complexes with physiologically relevant ions</title>
-<link>https://doi.org/10.1039/d6cp03476d</link>
-<guid isPermaLink="false">10.1039/d6cp03476d</guid>
-<pubDate>Mon, 21 Dec 2026 14:43:34 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Ran Friedman</p><p>Tetracycline and fluoroquinolone antibiotics chelate metal ions and form complexes that are inactive. Oxicams are non-steroidal anti-inflammatory drugs whose structures suggest ability to bind multivalent metal ions as well. Crystallographic...</p><p>DOI: 10.1039/d6cp03476d</p>]]></description>
-</item>
-<item>
 <title>A Generalized and Analytical n-Dimensional Framework of Simultaneous Non-linear Nucleation and Growth Kinetics</title>
 <link>https://doi.org/10.1039/d6cp03773a</link>
 <guid isPermaLink="false">10.1039/d6cp03773a</guid>
 <pubDate>Mon, 21 Dec 2026 14:43:34 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Keisuke Yazawa</p><p>A nucleation – growth model is one of the key foundations of materials science, directly relates to the performance of functional devices. This study provides a comprehensive theoretical framework of...</p><p>DOI: 10.1039/d6cp03773a</p>]]></description>
+</item>
+<item>
+<title>Calculated stabilities of oxicam complexes with physiologically relevant ions</title>
+<link>https://doi.org/10.1039/d6cp03476d</link>
+<guid isPermaLink="false">10.1039/d6cp03476d</guid>
+<pubDate>Mon, 21 Dec 2026 14:43:34 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Ran Friedman</p><p>Tetracycline and fluoroquinolone antibiotics chelate metal ions and form complexes that are inactive. Oxicams are non-steroidal anti-inflammatory drugs whose structures suggest ability to bind multivalent metal ions as well. Crystallographic...</p><p>DOI: 10.1039/d6cp03476d</p>]]></description>
 </item>
 <item>
 <title>Structure and Energetics of CoCp2 Intercalation in SnS2 from Density Functional Theory</title>
@@ -479,54 +479,5 @@
 <guid isPermaLink="false">10.1039/d6cp02839j</guid>
 <pubDate>Sat, 19 Dec 2026 10:03:37 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Jennifer Schnabel, Tobias Bode, DEBOLINA MUKHERJEE, Bjoern Bredenkoetter, Marko Bertmer, Eike Brunner, Dirk Volkmer</p><p>Implementing functional groups in metal-organic frameworks (MOFs) giving rise to pendular motion calls for a strategic congruence of rigid lattice architectures and clapper-like molecular rotors acting as pendulum rotors which...</p><p>DOI: 10.1039/d6cp02839j</p>]]></description>
-</item>
-<item>
-<title>NH 3 -induced pressure broadening of selected mid-infrared absorption features of CO, N 2 O, NO, and NO 2</title>
-<link>https://doi.org/10.1039/d6cp03513b</link>
-<guid isPermaLink="false">10.1039/d6cp03513b</guid>
-<pubDate>Fri, 18 Dec 2026 16:37:51 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Nafi Farzana, Sibin Joseph, Midhun Suresh Kumar, Pranay Morajkar, Bo Shu, Ravi Fernandes, Zhechao Qu</p><p>NH 3 -induced pressure-broadening coefficients are reported for selected CO, N 2 O, NO, and NO 2 features, providing transition-specific line-shape data for quantitative TDLAS in NH 3 -rich environments.</p><p>DOI: 10.1039/d6cp03513b</p>]]></description>
-</item>
-<item>
-<title>Bridge-controlled excited-state energetics and ultrafast charge transfer in porphyrin–naphthalenetetracarboxylic dianhydride donor–acceptor complexes</title>
-<link>https://doi.org/10.1039/d6cp04008j</link>
-<guid isPermaLink="false">10.1039/d6cp04008j</guid>
-<pubDate>Fri, 18 Dec 2026 10:49:31 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Anirban Sadhu, Kousik Giri</p><p>Charge transfer in Zn–porphyrin–NTCDA donor–acceptor complexes is strongly influenced by the molecular linker, with phenylene exhibiting the fastest charge transfer, followed by 1,4-diethynylphenylene (DEP) and ethynyl linkers.</p><p>DOI: 10.1039/d6cp04008j</p>]]></description>
-</item>
-<item>
-<title>From thermodynamic coverage to molecular structure: low-data reconstruction of water density and radial distribution functions</title>
-<link>https://doi.org/10.1039/d6cp04535a</link>
-<guid isPermaLink="false">10.1039/d6cp04535a</guid>
-<pubDate>Fri, 18 Dec 2026 10:13:43 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Alexis Torres-Carbajal</p><p>Low-data thermodynamic coverage enables reconstruction of liquid-water density and full radial distribution functions across temperature and pressure, recovering the characteristic molecular structure at unseen states.</p><p>DOI: 10.1039/d6cp04535a</p>]]></description>
-</item>
-<item>
-<title>Chiral polydopamine layers for stereoselective recognition of cetirizine by electrochemical impedance spectroscopy</title>
-<link>https://doi.org/10.1039/d5cp04353k</link>
-<guid isPermaLink="false">10.1039/d5cp04353k</guid>
-<pubDate>Fri, 18 Dec 2026 10:07:52 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Ishani Saini, Anuj K Saini, Jyotsnamayee Nayak, Rajender Kumar</p><p>A PDA–glucosamine modified Au electrode was prepared, which enables stereoselective recognition of cetirizine, showing strong interaction with l -cetirizine and weak interaction with its racemic form, allowing sensitive electrochemical discrimination.</p><p>DOI: 10.1039/d5cp04353k</p>]]></description>
-</item>
-<item>
-<title>Low-energy electrons induce selective fragmentation and new bond formation in 4-bromo-2 H -1,2,3-triazole–water clusters</title>
-<link>https://doi.org/10.1039/d6cp03391a</link>
-<guid isPermaLink="false">10.1039/d6cp03391a</guid>
-<pubDate>Fri, 18 Dec 2026 09:46:51 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Dipayan Chakraborty, Michael Gatt, Gabriel Schöpfer, Milan Ončák, Stephan Denifl, Jaroslav Kočišek</p><p>The clustering redirects low-energy electron attachment to bromotriazole by suppressing ring-opening fragmentation and promoting the formation of solvated bromide and intermolecular bonds.</p><p>DOI: 10.1039/d6cp03391a</p>]]></description>
-</item>
-<item>
-<title>Identification of pyrazofurin-derived potential DKC1 inhibitors via virtual screening, molecular dynamics, and steered molecular dynamics</title>
-<link>https://doi.org/10.1039/d6cp04819f</link>
-<guid isPermaLink="false">10.1039/d6cp04819f</guid>
-<pubDate>Fri, 18 Dec 2026 08:23:03 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Qizhi Che, Qiaoxin Huang, Jiaxin Lei, Yuxin Xie, Di Li, Hongjing Dai, Xiaohua Chen</p><p>This study identifies five pyrazofurin-derived compounds as potential DKC1 inhibitors, providing theoretical guidance for the development of novel therapeutic agents against colorectal cancer.</p><p>DOI: 10.1039/d6cp04819f</p>]]></description>
-</item>
-<item>
-<title>Fast kinetics of benzyldimethyldodecyl ammonium chloride in water with potential in both radiation therapy and the future of the energy industry</title>
-<link>https://doi.org/10.1039/d6cp02145j</link>
-<guid isPermaLink="false">10.1039/d6cp02145j</guid>
-<pubDate>Fri, 18 Dec 2026 03:43:02 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Cody Landry, Alexander Morrison, Matthew Kreitzer, Khashayar Ghandi</p><p>Using complementary muon and electron radiolysis techniques on ps–10 μs timescale, we studied benzyldimethyldodecyl ammonium chloride ionic liquid for nuclear waste reprocessing, nuclear medicine (radiation therapy), and as an anticorrosion agent.</p><p>DOI: 10.1039/d6cp02145j</p>]]></description>
 </item>
 </channel></rss>

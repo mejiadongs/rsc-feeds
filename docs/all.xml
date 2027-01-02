@@ -3,7 +3,7 @@
 <title>RSC - All subscribed journals</title>
 <link>https://pubs.rsc.org</link>
 <description>RSC - All subscribed journals (via Crossref)</description>
-<lastBuildDate>Fri, 01 Jan 2027 20:01:28 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 06:44:32 +0000</lastBuildDate>
 <item>
 <title>[EE] Overcoming Catholyte Instability to Enable Operation of All-Solid-State Sodium-Sulfur Batteries Under Practical Conditions</title>
 <link>https://doi.org/10.1039/d6ee08249a</link>
@@ -1874,18 +1874,18 @@
 <description><![CDATA[<p><b>Authors:</b> Wenbo Liu, Jiaqing Wang, Zizheng Li, Fang Zhang, Huajun Tian</p><p>Dual-functional cation regulation yields spherical NCA90-TaYb. It widens Li + pathways, suppresses Li + /Ni 2+ disorder, and forms stable CEI. The 0.942 Ah pouch cell retains 83.22% after 200 cycles at 0.5 C, guiding Ni-rich cathode design.</p><p>DOI: 10.1039/d6ta09647f</p>]]></description>
 </item>
 <item>
-<title>[CP] Engineering Au–NHC Electronic Coupling for Molecular and Supramolecular Control of Chemical Interface Damping in Single Gold Nanorods</title>
-<link>https://doi.org/10.1039/d6cp03879d</link>
-<guid isPermaLink="false">10.1039/d6cp03879d</guid>
-<pubDate>Tue, 22 Dec 2026 01:43:27 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Geun Wan Kim, Mukunthan Ramasamy, Ji Won Ha</p><p>Chemical interface damping (CID) provides an additional pathway for plasmon energy dissipation at metal–molecule interfaces, yet its active control remains challenging. Here, we investigate CID in gold nanorods functionalized with...</p><p>DOI: 10.1039/d6cp03879d</p>]]></description>
-</item>
-<item>
 <title>[CP] Functionalization-and Strain-Regulated Contact Characteristics in Ti 3 C 2 X 2 /SiH van der Waals Heterostructures</title>
 <link>https://doi.org/10.1039/d6cp02205g</link>
 <guid isPermaLink="false">10.1039/d6cp02205g</guid>
 <pubDate>Tue, 22 Dec 2026 01:43:27 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Xinyu Xie, Dongqing Zou, Wei Chao, Feng Gao, Yuliang Liu, Wenkai Zhao</p><p>The electrode contact bottleneck is one of the key factors limiting the practical applications of two-dimensional (2D) semiconductor devices. However, the interfacial contact characteristics between silicane (SiH), a high-mobility 2D...</p><p>DOI: 10.1039/d6cp02205g</p>]]></description>
+</item>
+<item>
+<title>[CP] Engineering Au–NHC Electronic Coupling for Molecular and Supramolecular Control of Chemical Interface Damping in Single Gold Nanorods</title>
+<link>https://doi.org/10.1039/d6cp03879d</link>
+<guid isPermaLink="false">10.1039/d6cp03879d</guid>
+<pubDate>Tue, 22 Dec 2026 01:43:27 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Geun Wan Kim, Mukunthan Ramasamy, Ji Won Ha</p><p>Chemical interface damping (CID) provides an additional pathway for plasmon energy dissipation at metal–molecule interfaces, yet its active control remains challenging. Here, we investigate CID in gold nanorods functionalized with...</p><p>DOI: 10.1039/d6cp03879d</p>]]></description>
 </item>
 <item>
 <title>[CP] Charge-Compensation-Driven Passivation of Nitrogen Vacancy Induced States in Ta3N5 via Elemental Doping of MoS2 : A Hybrid DFT Study</title>
@@ -2014,18 +2014,18 @@
 <description><![CDATA[<p><b>Authors:</b> Karolina Kowalska, Eugeniusz Zych</p><p>Hydrothermally synthesized oxygen-free LiLuF4:Pr3+ powder was subjected to advanced temperature-dependent luminescence spectroscopy over an unprecedented 5 -1100 K range. Under 444.1 nm excitation ( 3H4→ 3P2), the emission profile is...</p><p>DOI: 10.1039/d6tc03113g</p>]]></description>
 </item>
 <item>
-<title>[DD] JAREX: An Acquisition Function for Multi-Objective Algorithmic Process Characterization</title>
-<link>https://doi.org/10.1039/d6dd00618c</link>
-<guid isPermaLink="false">10.1039/d6dd00618c</guid>
-<pubDate>Mon, 21 Dec 2026 19:23:12 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Xinyang Li, Kevin Stone, Ajit Vikram</p><p>Pharmaceutical process characterization is central to Quality by Design because it defines how variations in process parameters affect the ability to meet product quality specifications, thereby supporting proven acceptable ranges...</p><p>DOI: 10.1039/d6dd00618c</p>]]></description>
-</item>
-<item>
 <title>[DD] Topological Laplacian-Enhanced Multimodal Learning for Opioid Agonist -Antagonist Prediction</title>
 <link>https://doi.org/10.1039/d6dd00589f</link>
 <guid isPermaLink="false">10.1039/d6dd00589f</guid>
 <pubDate>Mon, 21 Dec 2026 19:23:12 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Dong Chen, Guowei Wei</p><p>Opioid receptor modulators are central to analgesia, opioid-use-disorder treatment, and receptor-subtype pharmacology. However, predicting which small molecules act as agonists or antagonists at specific opioid receptors remains challenging because activity...</p><p>DOI: 10.1039/d6dd00589f</p>]]></description>
+</item>
+<item>
+<title>[DD] JAREX: An Acquisition Function for Multi-Objective Algorithmic Process Characterization</title>
+<link>https://doi.org/10.1039/d6dd00618c</link>
+<guid isPermaLink="false">10.1039/d6dd00618c</guid>
+<pubDate>Mon, 21 Dec 2026 19:23:12 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Xinyang Li, Kevin Stone, Ajit Vikram</p><p>Pharmaceutical process characterization is central to Quality by Design because it defines how variations in process parameters affect the ability to meet product quality specifications, thereby supporting proven acceptable ranges...</p><p>DOI: 10.1039/d6dd00618c</p>]]></description>
 </item>
 <item>
 <title>[CP] Electric field induced charge transfer dynamics in a model PT/TAP molecular interface system for efficient UV-visible-NIR solar energy harvesting: a DFT study</title>
@@ -2175,18 +2175,18 @@
 <description><![CDATA[<p><b>Authors:</b> Nan Mu, Ruyu Wang, Yanyu Liu, Wei Zhou</p><p>Owing to intrinsic out-of-plane polarization, two-dimensional ferroelectric In 2 Se 3 exhibits promising tunable electrocatalytic performance.</p><p>DOI: 10.1039/d6cp03657k</p>]]></description>
 </item>
 <item>
-<title>[CP] Calculated stabilities of oxicam complexes with physiologically relevant ions</title>
-<link>https://doi.org/10.1039/d6cp03476d</link>
-<guid isPermaLink="false">10.1039/d6cp03476d</guid>
-<pubDate>Mon, 21 Dec 2026 14:43:34 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Ran Friedman</p><p>Tetracycline and fluoroquinolone antibiotics chelate metal ions and form complexes that are inactive. Oxicams are non-steroidal anti-inflammatory drugs whose structures suggest ability to bind multivalent metal ions as well. Crystallographic...</p><p>DOI: 10.1039/d6cp03476d</p>]]></description>
-</item>
-<item>
 <title>[CP] A Generalized and Analytical n-Dimensional Framework of Simultaneous Non-linear Nucleation and Growth Kinetics</title>
 <link>https://doi.org/10.1039/d6cp03773a</link>
 <guid isPermaLink="false">10.1039/d6cp03773a</guid>
 <pubDate>Mon, 21 Dec 2026 14:43:34 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Keisuke Yazawa</p><p>A nucleation – growth model is one of the key foundations of materials science, directly relates to the performance of functional devices. This study provides a comprehensive theoretical framework of...</p><p>DOI: 10.1039/d6cp03773a</p>]]></description>
+</item>
+<item>
+<title>[CP] Calculated stabilities of oxicam complexes with physiologically relevant ions</title>
+<link>https://doi.org/10.1039/d6cp03476d</link>
+<guid isPermaLink="false">10.1039/d6cp03476d</guid>
+<pubDate>Mon, 21 Dec 2026 14:43:34 +0000</pubDate>
+<description><![CDATA[<p><b>Authors:</b> Ran Friedman</p><p>Tetracycline and fluoroquinolone antibiotics chelate metal ions and form complexes that are inactive. Oxicams are non-steroidal anti-inflammatory drugs whose structures suggest ability to bind multivalent metal ions as well. Crystallographic...</p><p>DOI: 10.1039/d6cp03476d</p>]]></description>
 </item>
 <item>
 <title>[CC] O₂ activation pathways and catalyst design principles for aerobic oxidative desulfurization</title>
@@ -2495,257 +2495,5 @@
 <guid isPermaLink="false">10.1039/d6ta09495c</guid>
 <pubDate>Sat, 19 Dec 2026 01:03:57 +0000</pubDate>
 <description><![CDATA[<p><b>Authors:</b> Yaolu Zhou, Sai Wang, Xiangju Meng, Qi Sun</p><p>Emerging contaminant removal demands selective discrimination of chemically diverse pollutants, often at trace concentrations in complex aqueous environments. Covalent organic framework (COF) membranes offer opportunities to address these challenges by...</p><p>DOI: 10.1039/d6ta09495c</p>]]></description>
-</item>
-<item>
-<title>[NH] Nitrogen-induced strain in highly mismatched core-shell-shell nanowires: a Raman spectroscopy investigation</title>
-<link>https://doi.org/10.1039/d6nh00270f</link>
-<guid isPermaLink="false">10.1039/d6nh00270f</guid>
-<pubDate>Fri, 18 Dec 2026 19:03:20 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Riccardo Pallucchi, Akant  Sagar Sharma, Paolo De Vincenzi, Nadine Denis, Francesca Santangeli, Ada Krasnovsky, Alexander Vogel, Naiyin Wang, Hark Hoe Tan, Ilaria Zardo, Fumitaro Ishikawa, Riccardo Rurali, Marta De Luca</p><p>Investigating strain mechanisms in III-V core-multishell nanowires (NWs) is crucial for predicting band structure properties and tuning the optoelectronic performance of semiconducting devices. In dilute nitride heterostructured NWs, conventional strain...</p><p>DOI: 10.1039/d6nh00270f</p>]]></description>
-</item>
-<item>
-<title>[CP] NH 3 -induced pressure broadening of selected mid-infrared absorption features of CO, N 2 O, NO, and NO 2</title>
-<link>https://doi.org/10.1039/d6cp03513b</link>
-<guid isPermaLink="false">10.1039/d6cp03513b</guid>
-<pubDate>Fri, 18 Dec 2026 16:37:51 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Nafi Farzana, Sibin Joseph, Midhun Suresh Kumar, Pranay Morajkar, Bo Shu, Ravi Fernandes, Zhechao Qu</p><p>NH 3 -induced pressure-broadening coefficients are reported for selected CO, N 2 O, NO, and NO 2 features, providing transition-specific line-shape data for quantitative TDLAS in NH 3 -rich environments.</p><p>DOI: 10.1039/d6cp03513b</p>]]></description>
-</item>
-<item>
-<title>[SC] In situ Spectroelectrochemical photoluminescence as an independent test of Mott-Schottky-Based Heterojunction Assignments</title>
-<link>https://doi.org/10.1039/d6sc06679h</link>
-<guid isPermaLink="false">10.1039/d6sc06679h</guid>
-<pubDate>Fri, 18 Dec 2026 16:03:06 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Claudia-Rosa Santiago-Ramírez, Abu Bakar Siddique, Nicolás Antonio Ulloa-Castillo, Raúl RLP Lucio-Porto, Roxana RBP Berlanga-Pérez, David Avellaneda Avellaneda, Miguel-Angel Gracia-Pinilla</p><p>Composite photocatalysts are routinely classified as heterojunctions from ex situ observables, most commonly Mott-Schottky (M-S) intercepts and Tauc gaps used to construct band diagrams. Here that inference is tested directly...</p><p>DOI: 10.1039/d6sc06679h</p>]]></description>
-</item>
-<item>
-<title>[TA] Stabilization of Cu-doped La 0.3 Sr 1.7 Fe 1.5 Mo 0.5 O 6−δ decorated with bimetallic nanoparticles for the improvement of syngas production</title>
-<link>https://doi.org/10.1039/d6ta05926k</link>
-<guid isPermaLink="false">10.1039/d6ta05926k</guid>
-<pubDate>Fri, 18 Dec 2026 15:02:58 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Agata Ducka, Patryk Błaszczak, Muhammad Imran Asghar, Beata Bochentyn, Piotr Jasiński</p><p>A Cu-doped double perovskite series, La 0.3 Sr 1.7 Fe 1.5−0.75 x Mo 0.5−0.25 x Cu x O 6− δ (LSFCM, x = 0.10, 0.15, 0.2) was synthesized and studied for enhanced redox stability and catalytic performance in RWGS reaction. Novel quasi-core-shell NPs were formed.</p><p>DOI: 10.1039/d6ta05926k</p>]]></description>
-</item>
-<item>
-<title>[TA] Quantifying the sub-bandgap photothermal feedback of metallic lead in degrading halide perovskite solar cells: a spectral design map</title>
-<link>https://doi.org/10.1039/d6ta09683b</link>
-<guid isPermaLink="false">10.1039/d6ta09683b</guid>
-<pubDate>Fri, 18 Dec 2026 15:02:58 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Dongwook Lee, Jiwon Seo</p><p>Metallic lead (Pb 0 ) is a commonly reported product of halide-perovskite degradation, yet whether it feeds back on the decay that creates it has not been quantified.</p><p>DOI: 10.1039/d6ta09683b</p>]]></description>
-</item>
-<item>
-<title>[TC] Pyrene-based blue-emitting materials for organic light-emitting diodes: challenges, design strategies, and structure–property insights</title>
-<link>https://doi.org/10.1039/d6tc03492f</link>
-<guid isPermaLink="false">10.1039/d6tc03492f</guid>
-<pubDate>Fri, 18 Dec 2026 14:18:22 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Vignesh Rajendran, Chinmay, K. R. Justin Thomas</p><p>This review presents the pivotal role of pyrene-based luminophores in advancing blue organic light-emitting diodes.</p><p>DOI: 10.1039/d6tc03492f</p>]]></description>
-</item>
-<item>
-<title>[TA] Synthesis of Sn/hard carbon composites by carbothermal reduction of organotin compounds for sodium-ion battery anodes</title>
-<link>https://doi.org/10.1039/d6ta07782j</link>
-<guid isPermaLink="false">10.1039/d6ta07782j</guid>
-<pubDate>Fri, 18 Dec 2026 13:50:17 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> David Schuster, Philipp Materna, Johanna Lang, Clara Roller, Glen Smales, Heike M. A. Ehmann, Julian M. Rosalie, Max Schmallegger, Susanne Kerschberger, Ana Bogovic, Pia Winter, Sebastijan Kovačič, Bernd Fuchsbichler, Christian Slugovc</p><p>Organotin precursor structure controls Sn nanoparticle size in pDCPD-derived hard carbon, enabling high volumetric capacity and stable cycling.</p><p>DOI: 10.1039/d6ta07782j</p>]]></description>
-</item>
-<item>
-<title>[CC] Phosphatidylglycerol-inspired lipid nanoparticles tune tissue-cell tropism for mRNA delivery</title>
-<link>https://doi.org/10.1039/d6cc06406j</link>
-<guid isPermaLink="false">10.1039/d6cc06406j</guid>
-<pubDate>Fri, 18 Dec 2026 13:23:17 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Lingyu Wei, Jiajun Huang, Bai-Hua Chen, Ling Zeng, Yu Qin, Baozhou Zhang, Jiale Tang, Yingsen Tang, Huaiwu Lu, Jinjin Chen</p><p>A phosphatidylglycerol (PG)-inspired lipid library was prepared by varying the hydrophobic arms around a vicinal-diol headgroup. Two lead formulations favoured splenic and hepatic mRNA expression, respectively, with functional delivery to...</p><p>DOI: 10.1039/d6cc06406j</p>]]></description>
-</item>
-<item>
-<title>[DD] Are superintelligent LLMs going to surpass synthetic chemists?</title>
-<link>https://doi.org/10.1039/d6dd00708b</link>
-<guid isPermaLink="false">10.1039/d6dd00708b</guid>
-<pubDate>Fri, 18 Dec 2026 12:23:06 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Karol Molga, Bartosz Andrzej Grzybowski</p><p>The prospect of superintelligent large language models (LLMs) surpassing synthetic chemists has become a popular narrative, including in retrosynthetic planning. Our evaluation suggests this claim is premature. While LLMs can...</p><p>DOI: 10.1039/d6dd00708b</p>]]></description>
-</item>
-<item>
-<title>[NH] Engineering Intelligent Biosensing Interfaces: AI-Enabled Nanomaterials, Adaptive Surface Chemistry, and Advanced Diagnostics</title>
-<link>https://doi.org/10.1039/d6nh00458j</link>
-<guid isPermaLink="false">10.1039/d6nh00458j</guid>
-<pubDate>Fri, 18 Dec 2026 11:22:39 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Sonam Kumari, Ganga Ram Chaudhary, Giovanna Marrazza, Ajeet Kaushik, Sandeep Kumar</p><p>Biosensor performance depends not only on the characteristic properties of the detection materials, but also on the molecular structure of their interfaces. Surface functionalization plays a key role in controlling...</p><p>DOI: 10.1039/d6nh00458j</p>]]></description>
-</item>
-<item>
-<title>[NR] Deep Learning Based Angle-Insensitive Hyperspectral Imaging with Broadband Gradient Plasmonic Nano-island Filter</title>
-<link>https://doi.org/10.1039/d6nr01206j</link>
-<guid isPermaLink="false">10.1039/d6nr01206j</guid>
-<pubDate>Fri, 18 Dec 2026 11:02:56 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Han Ye, Haixin Chen, Han-lei Xu, Huameng Li, Hongru Li, Shouhuan Zhou, Guoliang Deng, Hao Zhou</p><p>This study presents a computational hyperspectral imaging system that integrates a broadband gradient plasmonic nano-island filter (BGF) as an angle-insensitive spectral encoding element with a one-dimensional residual network (1D-ResNet18) for...</p><p>DOI: 10.1039/d6nr01206j</p>]]></description>
-</item>
-<item>
-<title>[CP] Bridge-controlled excited-state energetics and ultrafast charge transfer in porphyrin–naphthalenetetracarboxylic dianhydride donor–acceptor complexes</title>
-<link>https://doi.org/10.1039/d6cp04008j</link>
-<guid isPermaLink="false">10.1039/d6cp04008j</guid>
-<pubDate>Fri, 18 Dec 2026 10:49:31 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Anirban Sadhu, Kousik Giri</p><p>Charge transfer in Zn–porphyrin–NTCDA donor–acceptor complexes is strongly influenced by the molecular linker, with phenylene exhibiting the fastest charge transfer, followed by 1,4-diethynylphenylene (DEP) and ethynyl linkers.</p><p>DOI: 10.1039/d6cp04008j</p>]]></description>
-</item>
-<item>
-<title>[EE] Down-conversion composite hole-transport layers for efficient and stable wide-bandgap and all-perovskite tandem solar cells</title>
-<link>https://doi.org/10.1039/d6ee07009d</link>
-<guid isPermaLink="false">10.1039/d6ee07009d</guid>
-<pubDate>Fri, 18 Dec 2026 10:22:44 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Dongqin Bi, Zihan Zhao, Qili Song, Wenjie Liang, Wenbin Wu, Kun Shi, Jinxian Yang</p><p>Broader contextDeveloping efficient and durable photovoltaic technologies is essential to meeting growing energy demand while reducing reliance on fossil fuels. All-perovskite tandem solar cells (TSCs) offer a way to achieve...</p><p>DOI: 10.1039/d6ee07009d</p>]]></description>
-</item>
-<item>
-<title>[CS] Photocatalytic cancer therapy (PCCT): definition, mechanism, and design strategies</title>
-<link>https://doi.org/10.1039/d6cs00156d</link>
-<guid isPermaLink="false">10.1039/d6cs00156d</guid>
-<pubDate>Fri, 18 Dec 2026 10:14:57 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Cong Hu, Yixing Zhao, Jianhua Xiong, Xinyan Fu, Liwen Chen, Xiaoqiang Chen, Mingle Li, Xiaojun Peng</p><p>Photocatalytic cancer therapy (PCCT) is a cancer treatment approach that disrupts cellular redox homeostasis by photocatalytically converting biomolecules in the tumor microenvironment.</p><p>DOI: 10.1039/d6cs00156d</p>]]></description>
-</item>
-<item>
-<title>[CP] From thermodynamic coverage to molecular structure: low-data reconstruction of water density and radial distribution functions</title>
-<link>https://doi.org/10.1039/d6cp04535a</link>
-<guid isPermaLink="false">10.1039/d6cp04535a</guid>
-<pubDate>Fri, 18 Dec 2026 10:13:43 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Alexis Torres-Carbajal</p><p>Low-data thermodynamic coverage enables reconstruction of liquid-water density and full radial distribution functions across temperature and pressure, recovering the characteristic molecular structure at unseen states.</p><p>DOI: 10.1039/d6cp04535a</p>]]></description>
-</item>
-<item>
-<title>[CP] Chiral polydopamine layers for stereoselective recognition of cetirizine by electrochemical impedance spectroscopy</title>
-<link>https://doi.org/10.1039/d5cp04353k</link>
-<guid isPermaLink="false">10.1039/d5cp04353k</guid>
-<pubDate>Fri, 18 Dec 2026 10:07:52 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Ishani Saini, Anuj K Saini, Jyotsnamayee Nayak, Rajender Kumar</p><p>A PDA–glucosamine modified Au electrode was prepared, which enables stereoselective recognition of cetirizine, showing strong interaction with l -cetirizine and weak interaction with its racemic form, allowing sensitive electrochemical discrimination.</p><p>DOI: 10.1039/d5cp04353k</p>]]></description>
-</item>
-<item>
-<title>[SC] Aluminium-mediated heterocoupling of isocyanide with diverse unsaturated substrates</title>
-<link>https://doi.org/10.1039/d6sc06235k</link>
-<guid isPermaLink="false">10.1039/d6sc06235k</guid>
-<pubDate>Fri, 18 Dec 2026 10:05:52 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Cuijuan Zhang, Yue Li, Yang Li, Songyang Li, Zesi Wang, Jiaxiang Chu</p><p>An isocyanide homocoupling product facilitates heterocoupling of isocyanide with unsaturated substrates. It undergoes substitution of Al-bound AdNC unit by monounsaturated substrates and engages in [4 + 2] cycloadditions with cumulated substrates.</p><p>DOI: 10.1039/d6sc06235k</p>]]></description>
-</item>
-<item>
-<title>[CC] Working-state structures and interfacial environments in Cu-catalyzed CO 2 reduction to multicarbon products</title>
-<link>https://doi.org/10.1039/d6cc04078k</link>
-<guid isPermaLink="false">10.1039/d6cc04078k</guid>
-<pubDate>Fri, 18 Dec 2026 10:02:59 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Zhihan Li, Meng Zhang, Zhongyi Liu</p><p>This review examines how Cu reconstruction and interfacial environments regulate *CO availability, C–C coupling and product branching, linking working-state structures to multicarbon selectivity in CO 2 electroreduction.</p><p>DOI: 10.1039/d6cc04078k</p>]]></description>
-</item>
-<item>
-<title>[TA] Recent Advances in Nanostructure Engineering of Cathode Catalysts for Proton Exchange Membrane Fuel Cells</title>
-<link>https://doi.org/10.1039/d6ta04321f</link>
-<guid isPermaLink="false">10.1039/d6ta04321f</guid>
-<pubDate>Fri, 18 Dec 2026 10:02:53 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Ruyue Gao, Haiyang Fan, Feifei Shi, Kun Li, Yi Li, Yu Zhang, Yarong Liu, Xiao Feng, Wenxiu Yang, Bo Wang</p><p>Performance optimization of cathodic oxygen reduction reaction (ORR) catalysts for proton exchange membrane fuel cells (PEMFCs) lies at the core of enhancing the efficiency and durability of fuel cell systems....</p><p>DOI: 10.1039/d6ta04321f</p>]]></description>
-</item>
-<item>
-<title>[CC] A sustainable bismuth MOF (SU-101)-integrated textile membrane for efficient SO 2 and H 2 S removal</title>
-<link>https://doi.org/10.1039/d6cc04356a</link>
-<guid isPermaLink="false">10.1039/d6cc04356a</guid>
-<pubDate>Fri, 18 Dec 2026 09:51:43 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Zhuoran Zhong, Elissa O. Shehayeb, Patrick Damacet, Lia S. Hansen, Caitlin O'Neil, Camille L. Slagle, Brandon Blount, Gregory W. Peterson, Katherine A. Mirica</p><p>A sustainable hydrothermal method was employed to integrate SU-101 MOF onto textiles. The resulting SU-101/textile composites retained high crystallinity and stability, achieving efficient SO 2 and H 2 S adsorption for toxic gas mitigation.</p><p>DOI: 10.1039/d6cc04356a</p>]]></description>
-</item>
-<item>
-<title>[CP] Low-energy electrons induce selective fragmentation and new bond formation in 4-bromo-2 H -1,2,3-triazole–water clusters</title>
-<link>https://doi.org/10.1039/d6cp03391a</link>
-<guid isPermaLink="false">10.1039/d6cp03391a</guid>
-<pubDate>Fri, 18 Dec 2026 09:46:51 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Dipayan Chakraborty, Michael Gatt, Gabriel Schöpfer, Milan Ončák, Stephan Denifl, Jaroslav Kočišek</p><p>The clustering redirects low-energy electron attachment to bromotriazole by suppressing ring-opening fragmentation and promoting the formation of solvated bromide and intermolecular bonds.</p><p>DOI: 10.1039/d6cp03391a</p>]]></description>
-</item>
-<item>
-<title>[SC] Confining efficient Pt/Cu/O V electron transport domains for self-accelerating Fenton-like reactions</title>
-<link>https://doi.org/10.1039/d6sc08010c</link>
-<guid isPermaLink="false">10.1039/d6sc08010c</guid>
-<pubDate>Fri, 18 Dec 2026 09:43:11 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Man Yang, Yongquan Zhu, Chenjing Zhang, Zeyu Zhang, Jie Cui, Wengang Liu, Shaodong Sun</p><p>Confined Pt/Cu/O V electron-relay domains couple pollutant-derived electrons with peroxymonosulfate (PMS) activation: O V capture electron-rich pollutants, Pt speeds electron transport, Cu activates PMS, enabling self-accelerating degradation.</p><p>DOI: 10.1039/d6sc08010c</p>]]></description>
-</item>
-<item>
-<title>[TA] Molybdenum–cobalt zinc nitride for durable and efficient water splitting</title>
-<link>https://doi.org/10.1039/d6ta08253j</link>
-<guid isPermaLink="false">10.1039/d6ta08253j</guid>
-<pubDate>Fri, 18 Dec 2026 09:43:00 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Venkatesan Jayaraman, Prakash Govindaraj, Lorenzo Forzanini, Amarnath T. Sivagurunathan, Ana Gutierrez-Blanco, Hern Kim, Do-Heyoung Kim, Sixto Giménez</p><p>Molybdenum incorporation into anti-perovskite CoZnN optimizes intermediate adsorption energetics via d-band center tuning, enabling high-performance, durable bifunctional alkaline water splitting in liquid and anion exchange membrane electrolyzers.</p><p>DOI: 10.1039/d6ta08253j</p>]]></description>
-</item>
-<item>
-<title>[SC] Grotthuss proton transport enables selective nitrate-to-ammonia electrocatalysis</title>
-<link>https://doi.org/10.1039/d6sc07609b</link>
-<guid isPermaLink="false">10.1039/d6sc07609b</guid>
-<pubDate>Fri, 18 Dec 2026 09:03:03 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Wanchao Song, Mengxuan Wang, Zhihan Zhang, Hua Zou, Guoshuai Liu, Shijie You</p><p>A bioinspired Cu–H x MoO 3 electrocatalyst for selective nitrate-to-ammonia conversion.</p><p>DOI: 10.1039/d6sc07609b</p>]]></description>
-</item>
-<item>
-<title>[NH] Voltage-domain compensation of device nonlinearity for analog computing in memristive neural networks</title>
-<link>https://doi.org/10.1039/d6nh00374e</link>
-<guid isPermaLink="false">10.1039/d6nh00374e</guid>
-<pubDate>Fri, 18 Dec 2026 08:43:01 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Dayeon Yu, Jinwoo Park, Hyungjin Kim</p><p>Voltage-domain compensation corrects nonlinear I – V characteristics in memristor crossbars by modulating only input voltages, preserving pretrained weights and improving inference accuracy by 17.34%p at k max = 100.</p><p>DOI: 10.1039/d6nh00374e</p>]]></description>
-</item>
-<item>
-<title>[CP] Identification of pyrazofurin-derived potential DKC1 inhibitors via virtual screening, molecular dynamics, and steered molecular dynamics</title>
-<link>https://doi.org/10.1039/d6cp04819f</link>
-<guid isPermaLink="false">10.1039/d6cp04819f</guid>
-<pubDate>Fri, 18 Dec 2026 08:23:03 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Qizhi Che, Qiaoxin Huang, Jiaxin Lei, Yuxin Xie, Di Li, Hongjing Dai, Xiaohua Chen</p><p>This study identifies five pyrazofurin-derived compounds as potential DKC1 inhibitors, providing theoretical guidance for the development of novel therapeutic agents against colorectal cancer.</p><p>DOI: 10.1039/d6cp04819f</p>]]></description>
-</item>
-<item>
-<title>[MH] A modular periosteum–bone scaffold integrating hierarchical biomimicry and biological regulation for critical-sized bone defect repair</title>
-<link>https://doi.org/10.1039/d6mh02438f</link>
-<guid isPermaLink="false">10.1039/d6mh02438f</guid>
-<pubDate>Fri, 18 Dec 2026 08:03:02 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Luoqiang Tian, Zhuoshi Li, Qiwen Wan, Keting Liu, Jiajun Liu, Xiao Yang, Xiangfeng Li, Xuening Chen, Xiangdong Zhu</p><p>A modular periosteum–bone scaffold integrates compartment-specific structural biomimicry with localized tannic acid functionalization to support periosteum-associated tissue remodeling and enhance cranial bone regeneration.</p><p>DOI: 10.1039/d6mh02438f</p>]]></description>
-</item>
-<item>
-<title>[CC] A modular synthetic route to aryl-functionalized polyyne surfaceenhanced Raman spectroscopy reporters</title>
-<link>https://doi.org/10.1039/d6cc06498a</link>
-<guid isPermaLink="false">10.1039/d6cc06498a</guid>
-<pubDate>Fri, 18 Dec 2026 07:22:43 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Samantha G. Ono, Hannah J. O'Toole, Justin J O'Sullivan, Saurabh Sivakumar, Kylie M Luo, Ambarish Kulkarni, Marie Heffern, Randy Carney</p><p>Polyyne Raman reporters occupy a biologically-silent spectral window, but chemical space beyond chain length is limited. We report a modular route to aryl-capped polyyne SERS tags bearing gold-anchoring and antibody-conjugation...</p><p>DOI: 10.1039/d6cc06498a</p>]]></description>
-</item>
-<item>
-<title>[MH] Bioinspired Asymmetric Film for On-Demand Thermal Environmental Management</title>
-<link>https://doi.org/10.1039/d6mh02252a</link>
-<guid isPermaLink="false">10.1039/d6mh02252a</guid>
-<pubDate>Fri, 18 Dec 2026 07:04:02 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Ziqiang Hu, Weiwei Zhao, Yunlong Tang, Wenjie Yu, Dongxu Zhang, Jinbo Zhao, Jingkai Liu, Jin Han, Xiaoqing Liu</p><p>Passive radiative cooling offers a promising zero-energy solution for thermal management, yet conventional designs suffer from overcooling, and existing dual-mode systems lack thermal buffering against diurnal temperature variations. Inspired by...</p><p>DOI: 10.1039/d6mh02252a</p>]]></description>
-</item>
-<item>
-<title>[NR] Low-temperature pre-nitridation-induced morphological evolution: catalyst-free synthesis of dual-scale hexagonal boron nitride nanosheets</title>
-<link>https://doi.org/10.1039/d6nr03531k</link>
-<guid isPermaLink="false">10.1039/d6nr03531k</guid>
-<pubDate>Fri, 18 Dec 2026 03:43:13 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Zhongxiong Bai, Yifan Xie, Ping Wu, Jinguang Yang, Shiping Zhang, Li Wang</p><p>Catalyst-free synthesis of dual-scale h-BN nanosheets via low-temperature pre-nitridation of B 2 O 3 .</p><p>DOI: 10.1039/d6nr03531k</p>]]></description>
-</item>
-<item>
-<title>[CP] Fast kinetics of benzyldimethyldodecyl ammonium chloride in water with potential in both radiation therapy and the future of the energy industry</title>
-<link>https://doi.org/10.1039/d6cp02145j</link>
-<guid isPermaLink="false">10.1039/d6cp02145j</guid>
-<pubDate>Fri, 18 Dec 2026 03:43:02 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Cody Landry, Alexander Morrison, Matthew Kreitzer, Khashayar Ghandi</p><p>Using complementary muon and electron radiolysis techniques on ps–10 μs timescale, we studied benzyldimethyldodecyl ammonium chloride ionic liquid for nuclear waste reprocessing, nuclear medicine (radiation therapy), and as an anticorrosion agent.</p><p>DOI: 10.1039/d6cp02145j</p>]]></description>
-</item>
-<item>
-<title>[NR] Hollow structural materials in third-generation solar cells</title>
-<link>https://doi.org/10.1039/d6nr02997c</link>
-<guid isPermaLink="false">10.1039/d6nr02997c</guid>
-<pubDate>Fri, 18 Dec 2026 02:22:56 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Rui Lin, Rui Li, Toru Murayama, Lanhua Yi, Jiawei Wan</p><p>Hollow nanostructures have drawn great attention in solar cells by virtue of their intrinsic merits of improved light scattering, excellent electrical conductivity, and large specific surface area. In this contribution,...</p><p>DOI: 10.1039/d6nr02997c</p>]]></description>
-</item>
-<item>
-<title>[TA] Orbital Engineering of FeNi Dual Sites on Fe3C/rGO Heterostructures for Superior Bifunctional Oxygen Electrocatalysis in Zinc–Air Batteries</title>
-<link>https://doi.org/10.1039/d6ta08731k</link>
-<guid isPermaLink="false">10.1039/d6ta08731k</guid>
-<pubDate>Fri, 18 Dec 2026 02:03:00 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Yanhong Gong, Yisi Liu, Chaohang Zhang, Ziqin Li, Xinglong Song, Yue Du, Dongbin Xiong, Lina Zhou, Faqi Zhan</p><p>Developing highly efficient, low-cost, and durable bifunctional electrocatalysts for the oxygen reduction reaction (ORR) and oxygen evolution reaction (OER) is paramount for rechargeable zinc–air batteries (ZABs). Herein, a structural engineering...</p><p>DOI: 10.1039/d6ta08731k</p>]]></description>
-</item>
-<item>
-<title>[TA] Reaction-Specific Complementary Catalysis by Fe3C Nanoparticles and Zn Single Atoms for Efficient Sulfur Redox in Li–S Batteries</title>
-<link>https://doi.org/10.1039/d6ta09055a</link>
-<guid isPermaLink="false">10.1039/d6ta09055a</guid>
-<pubDate>Fri, 18 Dec 2026 01:22:57 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Yuesheng Sun, Ziqi Wen, Rui Chang, Gexi Wang, Xianghua Yao, Xiangdong Ding, Youlong Xu</p><p>Different sulfur species and sulfur redox steps have distinct requirements for the catalytic characteristics and adsorption affinity of active sites, thus making it difficult for a single type of active...</p><p>DOI: 10.1039/d6ta09055a</p>]]></description>
-</item>
-<item>
-<title>[CC] Low-Temperature Reverse Water–Gas Shift over a Pt/V 2 O 5 -Derived Catalyst: Kinetic Evidence for CO 2 -Induced Reoxidation</title>
-<link>https://doi.org/10.1039/d6cc05724a</link>
-<guid isPermaLink="false">10.1039/d6cc05724a</guid>
-<pubDate>Fri, 18 Dec 2026 00:22:51 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Soichiro Mihara, Matsuyama Takehiro, Akinobu Nakada, Hiroki Miura, Tetsuya Shishido</p><p>Pt/ 2 O 5 exhibited highly selective CO formation in the reverse water–gas shift reaction below 300 °C. H 2 pretreatment converted 2 O 5 into a 2 O 3 -like reduced phase. The small H 2 /D 2 kinetic isotope effect,...</p><p>DOI: 10.1039/d6cc05724a</p>]]></description>
-</item>
-<item>
-<title>[TC] Laser Induced Dual-Scale Porous Graphene for High-Sensitivity Sensors</title>
-<link>https://doi.org/10.1039/d6tc02594c</link>
-<guid isPermaLink="false">10.1039/d6tc02594c</guid>
-<pubDate>Fri, 18 Dec 2026 00:03:15 +0000</pubDate>
-<description><![CDATA[<p><b>Authors:</b> Lishuang Lin, Haifeng Gao, Ruiqiang Chen, Dhandapani Kuzhandaivel, Huiqi Yang, Md Salman Farsee, Longhui Zheng, Zimin Hong, Lixin Wu</p><p>With the rapid development of intelligent wearable technology in health monitoring and human-machine interaction, the insufficient sensitivity of sensors, which are core components, has become a key bottleneck restricting their...</p><p>DOI: 10.1039/d6tc02594c</p>]]></description>
 </item>
 </channel></rss>
